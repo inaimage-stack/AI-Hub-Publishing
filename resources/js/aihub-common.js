@@ -426,7 +426,41 @@
     }, true);
   }
 
+  // 필터 레이어 적용된 필터 줄: 한 줄을 넘칠 때만 펼침 버튼 노출, 누르면 전체 줄바꿈
+  function filterTagsMore() {
+    document.querySelectorAll('.find-sheet-applied.has-tags').forEach(function (wrap) {
+      var btn = wrap.querySelector('.find-tags-more');
+      var row = wrap.querySelector('.find-tag-row');
+      var list = row && row.querySelector('.find-tag-list');
+      if (!btn || !list) return;
+      var label = btn.querySelector('.sr-only');
+      var sync = function () {
+        if (wrap.classList.contains('is-open')) return;
+        if (!row.clientWidth) return;
+        var gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+        var need = (list.previousElementSibling ? list.previousElementSibling.offsetWidth + gap : 0) + list.scrollWidth;
+        btn.hidden = need <= row.clientWidth;
+        wrap.classList.toggle('is-over', !btn.hidden);
+      };
+      btn.addEventListener('click', function () {
+        var open = !wrap.classList.contains('is-open');
+        wrap.classList.toggle('is-open', open);
+        btn.setAttribute('aria-expanded', String(open));
+        if (label) label.textContent = open ? '적용된 필터 접기' : '적용된 필터 모두 보기';
+        if (!open) { row.scrollLeft = 0; sync(); }
+      });
+      if (window.ResizeObserver) new ResizeObserver(sync).observe(row);
+      window.addEventListener('resize', sync);
+      new MutationObserver(function () {
+        if (!list.children.length) { wrap.classList.remove('is-open', 'is-over'); btn.hidden = true; return; }
+        sync();
+      }).observe(list, { childList: true });
+      sync();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    filterTagsMore();
     carousels();
     mypgTab();
     filterCheckAll();

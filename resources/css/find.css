@@ -461,12 +461,14 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
 .find-sheet-applied.has-tags .find-tag-row { flex: 1; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 .find-sheet-applied.has-tags .find-tag-row::-webkit-scrollbar { display: none; }
 .find-sheet-applied.has-tags .find-tag-list { flex-wrap: nowrap; }
-.find-sheet-applied.has-tags.is-open .find-tag-row, .find-sheet-applied.has-tags.is-open .find-tag-list { flex-wrap: wrap; }
+.find-sheet-applied.has-tags.is-open .find-tag-row { flex-wrap: wrap; overflow-x: visible; }
+.find-sheet-applied.has-tags.is-open .find-tag-list { display: contents; }
+.find-tags-more[hidden] { display: none; }
 .find-tags-more { position: absolute; right: 0; top: var(--krds-padding-6); display: flex; align-items: center; justify-content: flex-end; width: 6.4rem; height: 4.2rem; padding-right: var(--krds-padding-6); background: linear-gradient(to right, transparent, var(--krds-light-color-surface-secondary-subtler) 2.4rem); }
-.find-tags-more::before { content: ""; width: 3.2rem; height: 3.2rem; border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-max); background: var(--krds-light-color-surface-white) var(--ico-ico-angle, none); }
+.find-tags-more::before { content: ""; width: 3.2rem; height: 3.2rem; border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-max); background-color: var(--krds-light-color-surface-white); }
 .find-tags-more::after { content: ""; position: absolute; right: calc(var(--krds-padding-6) + .8rem); width: 1.6rem; height: 1.6rem; background-color: var(--krds-light-color-text-basic); -webkit-mask: var(--ico-ico-angle) no-repeat center / contain; mask: var(--ico-ico-angle) no-repeat center / contain; transition: transform .2s; }
 .find-tags-more[aria-expanded=true]::after { transform: rotate(180deg); }
-.find-sheet-applied.has-tags .find-tag-row { padding-right: 4.8rem; }
+.find-sheet-applied.has-tags.is-over .find-tag-row { padding-right: 4.8rem; }
 
 /* ---------- 결과 0건 ---------- */
 .find-empty { display: flex; flex-direction: column; align-items: center; gap: var(--krds-gap-8); padding: var(--krds-padding-8) 0 var(--krds-gap-11); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); text-align: center; }
@@ -517,7 +519,7 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
 .fpkg { display: flex; flex-direction: column; gap: var(--krds-gap-7); padding-bottom: var(--krds-gap-11); }
 
 /* 목록: find-card 재사용 + 위 구분선, 버튼은 위 정렬 */
-.fpkg-list { display: flex; flex-direction: column; gap: var(--krds-gap-9); padding-top: var(--krds-padding-8); border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); }
+.fpkg-list { display: flex; flex-direction: column; gap: var(--krds-gap-9); padding-top: var(--krds-gap-9); border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); }
 .fpkg-item .body { align-items: flex-start; gap: var(--krds-gap-7); }
 .fpkg .krds-pagination { margin-top: 0; }
 
