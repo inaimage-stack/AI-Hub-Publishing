@@ -1,0 +1,54 @@
+/* AI Hub 토큰: Figma 변수(fCpmtJGZi9SdQxH0pMn7TY) 중 KRDS 키트와 다른 값만 덮어씀 */
+:root {
+  /* primitive · primary */
+  --krds-color-light-primary-95: #00183b;
+  --krds-color-light-primary-90: #00244f;
+  --krds-color-light-primary-80: #003873;
+  --krds-color-light-primary-70: #004d98;
+  --krds-color-light-primary-60: #0062c0;
+  --krds-color-light-primary-50: #117ce9;
+  --krds-color-light-primary-40: #4d9af7;
+  --krds-color-light-primary-30: #82b9ff;
+  --krds-color-light-primary-20: #b5d6ff;
+  --krds-color-light-primary-10: #dcebff;
+  --krds-color-light-primary-5: #f0f6ff;
+
+  /* primitive · secondary */
+  --krds-color-light-secondary-95: #051333;
+  --krds-color-light-secondary-90: #041946;
+  --krds-color-light-secondary-80: #03205d;
+  --krds-color-light-secondary-70: #022879;
+  --krds-color-light-secondary-60: #1947a6;
+  --krds-color-light-secondary-50: #3160be;
+  --krds-color-light-secondary-40: #688cd1;
+  --krds-color-light-secondary-30: #8da9dd;
+  --krds-color-light-secondary-20: #b8c7e2;
+  --krds-color-light-secondary-10: #d5deee;
+  --krds-color-light-secondary-5: #eef2f9;
+
+  /* primitive · point */
+  --krds-color-light-point-95: #220802;
+  --krds-color-light-point-90: #350e03;
+  --krds-color-light-point-80: #5d1a04;
+  --krds-color-light-point-70: #8e2c07;
+  --krds-color-light-point-60: #ca4008;
+  --krds-color-light-point-50: #ff5a1f;
+  --krds-color-light-point-40: #fa764d;
+  --krds-color-light-point-30: #fb997b;
+  --krds-color-light-point-20: #fcbaa6;
+  --krds-color-light-point-10: #fcdcd2;
+  --krds-color-light-point-5: #fcefeb;
+
+  /* mode · light (키트에 없는 변수) */
+  --krds-light-color-action-tab-active: var(--krds-color-light-secondary-70);
+  --krds-light-color-surface-primary-subtle: var(--krds-color-light-primary-10);
+  --krds-light-color-element-logo-text: #575756;
+
+  /* responsive · mobile */
+  --krds-mobile-font-size-display-xlarge: 4.4rem;
+  --krds-mobile-font-size-display-large: 3.8rem;
+
+  /* 레이아웃: Figma 콘텐츠 폭 1280 (KRDS 기본 1200) */
+  --krds-contents-size: 1280px;
+  --krds-contents-wrap-size: 1328px;
+}

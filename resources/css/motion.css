@@ -1,0 +1,110 @@
+@charset "utf-8";
+/* AI Hub 모션 — 외부 퍼블리싱(byBLACK 261203) 모션 기준 */
+
+:root {
+  /* 시간 */
+  --motion-fast: 0.2s;     /* 색·테두리 */
+  --motion-base: 0.3s;     /* 아이콘 회전·밑줄·카드 */
+  --motion-slow: 0.4s;     /* 아코디언·시트·고정 탭 */
+  --motion-panel: 0.5s;    /* 검색 패널 펼침 */
+  --motion-reveal: 0.9s;   /* 스크롤 등장 */
+  --motion-spin: 0.9s;     /* 초기화·닫기 아이콘 360° */
+  --motion-roll: 1.6s;     /* 숫자 롤링 */
+  --motion-step: 0.09s;    /* 목록 순차 간격 */
+
+  /* 곡선 */
+  --motion-ease-out: cubic-bezier(0, 0, 0.58, 1);
+  --motion-ease-in: cubic-bezier(0.42, 0, 1, 1);
+  --motion-ease-expand: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* 스크롤 등장 */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity var(--motion-reveal) ease, transform var(--motion-reveal) ease; }
+.reveal.is-revealed { opacity: 1; transform: none; }
+.reveal-seq-2 { transition-delay: 0.35s; }
+
+/* 자식 순차 등장 */
+@keyframes motion-reveal-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+.reveal-stagger { --step: 0.25s; }
+.reveal-stagger > * { opacity: 0; }
+.reveal-stagger.is-revealed > * { animation: motion-reveal-up var(--motion-reveal) ease both; animation-delay: calc(var(--i, 0) * var(--step)); }
+
+/* 목록 갱신(탭·페이지 전환) */
+@keyframes motion-row-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.stagger-in > * { animation: motion-row-in 0.45s var(--motion-ease-out) both; }
+
+/* 숫자 롤링 */
+.roll { display: inline-flex; overflow: hidden; vertical-align: top; }
+.roll .d { display: inline-block; height: 1lh; overflow: hidden; }
+.roll .d > span { display: flex; flex-direction: column; transition: transform var(--motion-roll) var(--motion-ease-expand); }
+.roll .d > span > i { display: block; height: 1lh; font-style: normal; text-align: center; }
+
+/* 아이콘 */
+.motion-spin .ic { transition: transform var(--motion-spin) var(--motion-ease-out); }
+.motion-spin:hover .ic,
+.motion-spin:focus-visible .ic { transform: rotate(360deg); }               /* 초기화·닫기 */
+.motion-flip .ic { transition: transform var(--motion-base) var(--motion-ease-out); }
+[aria-expanded="true"].motion-flip .ic,
+.is-open > .motion-flip .ic { transform: rotate(180deg); }                   /* 펼침 화살표 */
+.motion-plus .ic { transition: transform var(--motion-base) var(--motion-ease-out); }
+.motion-plus:hover .ic { transform: rotate(90deg); }                         /* 관련 누리집 + */
+
+/* 탭 밑줄 */
+.motion-tab { position: relative; }
+.motion-tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: currentColor; transform: scaleX(0); transition: transform var(--motion-base) var(--motion-ease-out); }
+.motion-tab.is-active::after,
+.motion-tab[aria-selected="true"]::after { transform: scaleX(1); }
+
+/* 링크 밑줄 */
+.motion-underline { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size var(--motion-base) var(--motion-ease-out); }
+.motion-underline:hover,
+.motion-underline:focus-visible { background-size: 100% 1px; }
+
+/* 카드 */
+.motion-card { transition: translate var(--motion-base) var(--motion-ease-out), box-shadow var(--motion-base) var(--motion-ease-out), background-color var(--motion-base) var(--motion-ease-out), border-color var(--motion-base) var(--motion-ease-out); }
+.motion-card:hover { translate: 0 -14px; }                                  /* 그림자·색은 우리 토큰으로 */
+.motion-zoom { overflow: hidden; }
+.motion-zoom img { transition: transform 0.6s var(--motion-ease-out); }
+.motion-card:hover .motion-zoom img { transform: scale(1.1); }
+
+.roll.fit .d > span > i { text-align: left; }
+.roll.fit, .roll.fit .d { overflow: visible; }
+.roll.fit .d { clip-path: inset(0 -0.2em); }
+
+/* 아코디언(높이는 JS가 설정) */
+.motion-acc { overflow: hidden; transition: height var(--motion-slow) var(--motion-ease-out); }
+.motion-acc.is-closed { height: 0; }
+
+/* +/− 아이콘 교차(아코디언 머리) */
+.motion-pm { position: relative; }
+.motion-pm .ic { position: absolute; inset: 0; transition: opacity var(--motion-base) var(--motion-ease-out), transform var(--motion-base) var(--motion-ease-out); }
+[aria-expanded="true"] > .motion-pm .i-plus { opacity: 0; transform: rotate(90deg); }
+[aria-expanded="false"] > .motion-pm .i-minus { opacity: 0; transform: rotate(-90deg); }
+
+/* 좌측 메뉴 순차 등장 */
+.motion-lnb .motion-lnb-in { opacity: 0; transform: translateY(16px); transition: opacity 0.45s var(--motion-ease-out), transform 0.45s var(--motion-ease-out); transition-delay: calc(var(--i, 0) * var(--motion-step)); }
+.motion-lnb.is-in .motion-lnb-in { opacity: 1; transform: none; }
+
+/* 시트 손잡이 */
+.motion-handle { cursor: grab; touch-action: none; }
+
+/* 펼침 패널(검색 등) */
+.motion-panel { overflow: hidden; height: 0; transition: height var(--motion-panel) var(--motion-ease-expand); }
+.motion-panel .motion-seq { opacity: 0; transform: translateY(-16px); transition: opacity 0.45s var(--motion-ease-out), transform 0.45s var(--motion-ease-out); }
+.motion-panel.is-open .motion-seq { opacity: 1; transform: none; transition-delay: calc(0.18s + var(--i, 0) * var(--motion-step)); }
+
+/* 바텀시트·사이드 시트 + 딤 */
+.motion-dim { opacity: 0; transition: opacity var(--motion-slow) var(--motion-ease-out); }
+.motion-dim.is-on { opacity: 1; }
+.motion-sheet { transform: translateY(100%); visibility: hidden; transition: transform var(--motion-slow) var(--motion-ease-out), visibility 0s linear var(--motion-slow); }
+.motion-sheet.is-on { transform: none; visibility: visible; transition: transform var(--motion-slow) var(--motion-ease-out); }
+
+/* 스크롤 시 고정 탭 */
+.motion-fold { transform: translateY(-100%); visibility: hidden; transition: transform var(--motion-slow) var(--motion-ease-out), visibility 0s var(--motion-slow); }
+.motion-fold.is-on { transform: none; visibility: visible; transition: transform var(--motion-slow) var(--motion-ease-out), visibility 0s; }
+
+/* 동작 줄이기 설정 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+  .reveal, .reveal-stagger > *, .motion-panel .motion-seq, .motion-lnb .motion-lnb-in { opacity: 1 !important; transform: none !important; }
+}

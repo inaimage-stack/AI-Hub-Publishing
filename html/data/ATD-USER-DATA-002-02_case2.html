@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자율주행 통합 학습 데이터 패키지 | AI Hub</title>
+<!-- ATD-USER-DATA-002-02 -->
+<link rel="stylesheet" href="../../resources/css/krds/common.css">
+<link rel="stylesheet" href="../../resources/css/krds/component.css">
+<link rel="stylesheet" href="../../resources/css/aihub-tokens.css">
+<link rel="stylesheet" href="../../resources/css/motion.css">
+<link rel="stylesheet" href="../../resources/css/aihub.css">
+<link rel="stylesheet" href="../../resources/css/aihub-icons.css">
+<link rel="stylesheet" href="../../resources/css/components.css">
+<link rel="stylesheet" href="../../resources/css/data.css">
+</head>
+<body>
+<div id="wrap">
+
+<!-- 건너뛰기 -->
+<div id="krds-skip-link"><a href="#container">본문 바로가기</a></div>
+
+<!-- 공식 누리집 -->
+<div id="krds-masthead" role="region" aria-label="공식 누리집 안내">
+	<div class="toggle-wrap">
+		<div class="toggle-head">
+			<div class="inner">
+				<span class="nuri-txt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- 헤더 -->
+<header id="krds-header">
+	<div class="header-in">
+		<div class="header-container">
+			<div class="inner">
+				<div class="header-branding">
+					<h2 class="logo"><a href="../main/ATD-USER-MAIN-001.html"><span class="sr-only">AI Hub</span></a></h2>
+					<div class="header-actions">
+						<button type="button" class="btn-navi sch open-modal" data-target="sch-layer" aria-haspopup="dialog" title="통합검색 레이어 열기">검색</button>
+						<a href="../memb/ATD-USER-MEMB-001.html" class="btn-navi login">로그인</a>
+						<a href="../memb/ATD-USER-MEMB-004.html" class="btn-navi join">회원가입</a>
+						<button type="button" class="btn-navi all" aria-controls="mobile-nav">전체메뉴</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- 메인메뉴 : PC -->
+		<nav class="krds-main-menu">
+			<div class="inner">
+				<ul class="gnb-menu">
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">데이터 찾기</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">데이터 찾기
+											<a href="../find/ATD-USER-FIND-001.html" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (데이터 찾기)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="../find/ATD-USER-FIND-001.html">데이터 찾기</a></li>
+											<li><a href="../find/ATD-USER-FIND-002.html">데이터 패키지</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">리더보드</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">리더보드
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (리더보드)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">리더보드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">개발지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">개발지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (개발지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">API 가이드</a></li>
+											<li><a href="#">외부 데이터 플랫폼</a></li>
+											<li><a href="#">저작권 조회</a></li>
+											<li><a href="#">AI 데이터 거래소</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">이용안내</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">이용안내
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (이용안내)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">AI Hub 소개</a></li>
+											<li><a href="#">안심존 안내</a></li>
+											<li><a href="#">데이터 이용정책</a></li>
+											<li><a href="#">연락처 안내</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">고객지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">고객지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (고객지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">FAQ</a></li>
+											<li><a href="#">문의하기</a></li>
+											<li><a href="#">민원접수</a></li>
+											<li><a href="#">데이터 후보 등록신청</a></li>
+											<li><a href="#">성과조사</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">커뮤니티</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">커뮤니티
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (커뮤니티)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">공지사항</a></li>
+											<li><a href="#">이벤트</a></li>
+											<li><a href="#">사업공고</a></li>
+											<li><a href="#">활용사례</a></li>
+											<li><a href="#">품질가이드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</div>
+
+	<!-- 메인메뉴 : 모바일 -->
+	<div id="mobile-nav" class="krds-main-menu-mobile">
+		<div class="gnb-wrap">
+			<div class="gnb-header">
+				<div class="gnb-login">
+					<a href="../memb/ATD-USER-MEMB-001.html" class="krds-btn large text"><i class="svg-icon ico-log"></i> 로그인</a>
+					<a href="../memb/ATD-USER-MEMB-004.html" class="krds-btn large text"><i class="svg-icon ico-join"></i> 회원가입</a>
+				</div>
+			</div>
+			<div class="gnb-body">
+				<div class="gnb-menu">
+					<div class="menu-wrap">
+						<ul>
+							<li><a href="#mGnb-anchor1" class="gnb-main-trigger">데이터 찾기</a></li>
+							<li><a href="#mGnb-anchor2" class="gnb-main-trigger">리더보드</a></li>
+							<li><a href="#mGnb-anchor3" class="gnb-main-trigger">개발지원</a></li>
+							<li><a href="#mGnb-anchor4" class="gnb-main-trigger">이용안내</a></li>
+							<li><a href="#mGnb-anchor5" class="gnb-main-trigger">고객지원</a></li>
+							<li><a href="#mGnb-anchor6" class="gnb-main-trigger">커뮤니티</a></li>
+						</ul>
+					</div>
+					<div class="submenu-wrap">
+						<div class="gnb-sub-list" id="mGnb-anchor1">
+							<h2 class="sub-title">데이터 찾기</h2>
+							<ul>
+								<li><a href="../find/ATD-USER-FIND-001.html" class="gnb-sub-trigger">데이터 찾기</a></li>
+								<li><a href="../find/ATD-USER-FIND-002.html" class="gnb-sub-trigger">데이터 패키지</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor2">
+							<h2 class="sub-title">리더보드</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">리더보드</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor3">
+							<h2 class="sub-title">개발지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">API 가이드</a></li>
+								<li><a href="#" class="gnb-sub-trigger">외부 데이터 플랫폼</a></li>
+								<li><a href="#" class="gnb-sub-trigger">저작권 조회</a></li>
+								<li><a href="#" class="gnb-sub-trigger">AI 데이터 거래소</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor4">
+							<h2 class="sub-title">이용안내</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">AI Hub 소개</a></li>
+								<li><a href="#" class="gnb-sub-trigger">안심존 안내</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 이용정책</a></li>
+								<li><a href="#" class="gnb-sub-trigger">연락처 안내</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor5">
+							<h2 class="sub-title">고객지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">FAQ</a></li>
+								<li><a href="#" class="gnb-sub-trigger">문의하기</a></li>
+								<li><a href="#" class="gnb-sub-trigger">민원접수</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 후보 등록신청</a></li>
+								<li><a href="#" class="gnb-sub-trigger">성과조사</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor6">
+							<h2 class="sub-title">커뮤니티</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">공지사항</a></li>
+								<li><a href="#" class="gnb-sub-trigger">이벤트</a></li>
+								<li><a href="#" class="gnb-sub-trigger">사업공고</a></li>
+								<li><a href="#" class="gnb-sub-trigger">활용사례</a></li>
+								<li><a href="#" class="gnb-sub-trigger">품질가이드</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="gnb-bottom">
+					<a href="#" class="krds-btn medium text">이용약관 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">개인정보처리방침 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+			</div>
+			<button type="button" class="krds-btn medium icon" id="close-nav">
+				<span class="sr-only">전체메뉴 닫기</span>
+				<i class="svg-icon ico-popup-close"></i>
+			</button>
+		</div>
+	</div>
+</header>
+
+<!-- 본문 -->
+<main id="container">
+	<div class="inner">
+			<nav class="krds-breadcrumb-wrap page-breadcrumb" aria-label="현재 경로">
+				<ol class="breadcrumb">
+					<li class="home"><a href="../main/ATD-USER-MAIN-001.html" class="txt">홈</a></li>
+					<li><a href="../find/ATD-USER-FIND-001.html" class="txt">데이터 찾기</a></li>
+					<li><a href="../find/ATD-USER-FIND-002.html" class="txt">데이터 패키지</a></li>
+					<li><a href="ATD-USER-DATA-002-01.html" class="txt" aria-current="page">데이터 패키지 상세</a></li>
+				</ol>
+			</nav>
+
+			<div class="dd pk">
+			<div class="dd-head reveal-stagger">
+				<div class="dd-info">
+					<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary pk-badge">데이터 패키지</span></div>
+					<h1 class="dd-tit">자율주행 통합 학습 데이터 패키지</h1>
+					<p class="dd-desc">자율주행 인지 모델 학습에 필요한 영상·라이다·노면 데이터를 목적에 맞게 묶은 패키지입니다.</p>
+					<div class="dd-cls">
+						<dl class="row">
+							<div class="item"><dt>포함 데이터셋</dt><dd>5개</dd></div>
+							<div class="item"><dt>데이터 분야</dt><dd>교통물류</dd></div>
+							<div class="item"><dt>제공 형식</dt><dd>Parquet · ZIP</dd></div>
+						</dl>
+					</div>
+					<dl class="dd-stats">
+						<div class="item"><dt>갱신년월</dt><dd>2026.03</dd></div>
+						<div class="item"><dt>조회수</dt><dd>8,412</dd></div>
+						<div class="item"><dt>다운로드 수</dt><dd>1,236</dd></div>
+						<div class="item"><dt>용량</dt><dd>4.1GB</dd></div>
+					</dl>
+				</div>
+				<div class="dd-panel" role="region" aria-label="데이터 이용">
+					<div class="dc-st aihub-alert information dc-alert">
+						<div class="dc-alert-body">
+							<p class="tit">바로 승인되는 데이터만 신청</p>
+							<p>개별 승인 · 안심존 데이터는 각 데이터셋 상세에서 신청합니다.</p>
+						</div>
+					</div>
+					<div class="dd-panel-main">
+						<button type="button" class="krds-btn medium primary open-modal" data-target="modal-login" aria-haspopup="dialog">패키지 이용신청</button>
+					</div>
+					<div class="dd-panel-sub">
+						<a href="javascript:void(0);" class="krds-btn medium tertiary">문의하기</a>
+					</div>
+				</div>
+			</div>
+			<div class="krds-tab-area layer dd-tabs">
+				<div class="tab line full">
+					<ul role="tablist">
+						<li id="dd-tab-1" role="tab" aria-selected="false" aria-controls="dd-panel-1"><button type="button" class="btn-tab">파일 다운로드</button></li>
+						<li id="dd-tab-2" role="tab" aria-selected="true" aria-controls="dd-panel-2" class="active"><button type="button" class="btn-tab">정보</button></li>
+					</ul>
+				</div>
+				<div class="tab-conts-wrap">
+					<section id="dd-panel-1" aria-labelledby="dd-tab-1" class="tab-conts">
+						<div class="dd-pc">
+						<p class="aihub-alert information dd-alert">이용신청이 승인된 데이터셋의 파일을 받을 수 있습니다. 안심존 데이터는 안심존에서 이용합니다.</p>
+						<section class="dd-sec pk-sec" aria-labelledby="pk-ds-tit">
+							<div class="dd-sec-head">
+								<h2 id="pk-ds-tit" class="dd-sec-tit">포함 데이터셋 <span class="num">5</span></h2>
+								<div class="pk-expand-all">
+									<button type="button" class="krds-btn text medium" onclick="document.querySelectorAll('.pk-files:not(.active) > .btn-conts-expand').forEach(function(b){b.click();});">모두 펼치기</button>
+									<span class="bar" aria-hidden="true"></span>
+									<button type="button" class="krds-btn text medium" onclick="document.querySelectorAll('.pk-files.active > .btn-conts-expand').forEach(function(b){b.click();});">모두 접기</button><!-- 확인용: 모두 펼치기·접기 -->
+								</div>
+							</div>
+							<div class="dd-sec-body">
+								<p class="dd-sec-desc">포함 데이터셋 5개의 파일을 데이터셋별로 받습니다. Parquet 미리보기는 각 데이터셋 상세에서 볼 수 있습니다.</p>
+								<ul class="pk-list">
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 및 ADAS 학습 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">데이터셋 상세<span class="sr-only">: 자율주행 및 ADAS 학습 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오 · 이미지</li><li><span class="pk-size"><span class="sr-only">용량 </span>2.8GB</span></li><li>Parquet 4 · ZIP 18</li></ul>
+									</div>
+									<div class="krds-disclosure pk-files active">
+										<button type="button" class="btn-conts-expand">파일 목록 보기<span class="sr-only">: 자율주행 및 ADAS 학습 데이터</span></button>
+										<div class="expand-wrap">
+											<div class="expand-in">
+												<section class="pk-fsec" aria-labelledby="pk1-pq-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk1-pq-tit" class="pk-fsec-tit">Parquet 파일 <span class="cnt">4개 · 2.8GB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: Parquet 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group is-current" aria-current="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>3개 · 2.4GB</span></button></li>
+																<li><button type="button" class="node is-group"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1개 · 420MB</span></button></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cnt">Parquet 3개 · 2.4GB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="Parquet 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">Training Parquet 파일 목록: 파일명, 용량, 행 수, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="size">용량</th><th scope="col" class="rows">행 수</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>images_part01.parquet</td><td class="size">1.2GB</td><td class="rows">48,000행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: images_part01.parquet</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>images_part02.parquet</td><td class="size">1.1GB</td><td class="rows">46,500행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: images_part02.parquet</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>labels.parquet</td><td class="size">86MB</td><td class="rows">94,500행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: labels.parquet</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+												<section class="pk-fsec" aria-labelledby="pk1-zip-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk1-zip-tit" class="pk-fsec-tit">ZIP 파일 <span class="cnt">18개 · 6.7TB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: ZIP 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<p class="dd-path"><span class="lbl">상위 폴더 경로</span><span class="val">10.자율주행 및 ADAS 학습 데이터 / 3.개방데이터 / 2.데이터(NIA)</span></p>
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>5.4TB</span></button><ul><li><button type="button" class="node is-current" aria-current="true"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>12개 · 5.3TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 96GB</span></button></li></ul></li>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1.3TB</span></button><ul><li><button type="button" class="node"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 1.29TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 12GB</span></button></li></ul></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cur">01.원천데이터</span><span class="cnt">ZIP 12개 · 5.3TB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="ZIP 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">01.원천데이터 ZIP 파일 목록: 파일명, 파일키, 용량, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="key">파일키</th><th scope="col" class="size">용량</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_01.zip</td><td class="key"><span>key: 572041</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_01.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_01.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_02.zip</td><td class="key"><span>key: 572042</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_02.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_02.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_03.zip</td><td class="key"><span>key: 572043</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_03.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_03.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_04.zip</td><td class="key"><span>key: 572044</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_04.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_04.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_05.zip</td><td class="key"><span>key: 572045</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_05.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_05.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_06.zip</td><td class="key"><span>key: 572046</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_06.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_06.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_07.zip</td><td class="key"><span>key: 572047</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_07.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_07.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_08.zip</td><td class="key"><span>key: 572048</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_08.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_08.zip</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">독자AI모델 데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 인지 고도화를 위한 라이다 3D 데이터</h3>
+											<p class="pk-st">데이터셋 상세에서 개별 신청</p>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">데이터셋 상세<span class="sr-only">: 자율주행 인지 고도화를 위한 라이다 3D 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>3D</li><li><span class="pk-size"><span class="sr-only">용량 </span>1.3GB</span></li><li>Parquet 3 · ZIP 5</li></ul>
+									</div>
+									<div class="krds-disclosure pk-files">
+										<button type="button" class="btn-conts-expand">파일 목록 보기<span class="sr-only">: 자율주행 인지 고도화를 위한 라이다 3D 데이터</span></button>
+										<div class="expand-wrap">
+											<div class="expand-in">
+												<section class="pk-fsec" aria-labelledby="pk2-pq-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk2-pq-tit" class="pk-fsec-tit">Parquet 파일 <span class="cnt">4개 · 2.8GB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: Parquet 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group is-current" aria-current="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>3개 · 2.4GB</span></button></li>
+																<li><button type="button" class="node is-group"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1개 · 420MB</span></button></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cnt">Parquet 3개 · 2.4GB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="Parquet 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">Training Parquet 파일 목록: 파일명, 용량, 행 수, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="size">용량</th><th scope="col" class="rows">행 수</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>images_part01.parquet</td><td class="size">1.2GB</td><td class="rows">48,000행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: images_part01.parquet</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>images_part02.parquet</td><td class="size">1.1GB</td><td class="rows">46,500행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: images_part02.parquet</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">Parquet</span>labels.parquet</td><td class="size">86MB</td><td class="rows">94,500행</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: labels.parquet</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+												<section class="pk-fsec" aria-labelledby="pk2-zip-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk2-zip-tit" class="pk-fsec-tit">ZIP 파일 <span class="cnt">18개 · 6.7TB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: ZIP 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<p class="dd-path"><span class="lbl">상위 폴더 경로</span><span class="val">10.자율주행 및 ADAS 학습 데이터 / 3.개방데이터 / 2.데이터(NIA)</span></p>
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>5.4TB</span></button><ul><li><button type="button" class="node is-current" aria-current="true"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>12개 · 5.3TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 96GB</span></button></li></ul></li>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1.3TB</span></button><ul><li><button type="button" class="node"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 1.29TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 12GB</span></button></li></ul></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cur">01.원천데이터</span><span class="cnt">ZIP 12개 · 5.3TB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="ZIP 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">01.원천데이터 ZIP 파일 목록: 파일명, 파일키, 용량, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="key">파일키</th><th scope="col" class="size">용량</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_01.zip</td><td class="key"><span>key: 572041</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_01.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_01.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_02.zip</td><td class="key"><span>key: 572042</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_02.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_02.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_03.zip</td><td class="key"><span>key: 572043</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_03.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_03.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_04.zip</td><td class="key"><span>key: 572044</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_04.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_04.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_05.zip</td><td class="key"><span>key: 572045</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_05.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_05.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_06.zip</td><td class="key"><span>key: 572046</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_06.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_06.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_07.zip</td><td class="key"><span>key: 572047</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_07.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_07.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_08.zip</td><td class="key"><span>key: 572048</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_08.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_08.zip</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 야간·악천후 주행 영상 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">데이터셋 상세<span class="sr-only">: 자율주행 야간·악천후 주행 영상 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오</li><li>ZIP 6</li></ul>
+									</div>
+									<div class="krds-disclosure pk-files">
+										<button type="button" class="btn-conts-expand">파일 목록 보기<span class="sr-only">: 자율주행 야간·악천후 주행 영상 데이터</span></button>
+										<div class="expand-wrap">
+											<div class="expand-in">
+												<section class="pk-fsec" aria-labelledby="pk3-zip-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk3-zip-tit" class="pk-fsec-tit">ZIP 파일 <span class="cnt">18개 · 6.7TB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: ZIP 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<p class="dd-path"><span class="lbl">상위 폴더 경로</span><span class="val">10.자율주행 및 ADAS 학습 데이터 / 3.개방데이터 / 2.데이터(NIA)</span></p>
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>5.4TB</span></button><ul><li><button type="button" class="node is-current" aria-current="true"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>12개 · 5.3TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 96GB</span></button></li></ul></li>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1.3TB</span></button><ul><li><button type="button" class="node"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 1.29TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 12GB</span></button></li></ul></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cur">01.원천데이터</span><span class="cnt">ZIP 12개 · 5.3TB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="ZIP 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">01.원천데이터 ZIP 파일 목록: 파일명, 파일키, 용량, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="key">파일키</th><th scope="col" class="size">용량</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_01.zip</td><td class="key"><span>key: 572041</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_01.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_01.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_02.zip</td><td class="key"><span>key: 572042</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_02.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_02.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_03.zip</td><td class="key"><span>key: 572043</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_03.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_03.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_04.zip</td><td class="key"><span>key: 572044</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_04.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_04.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_05.zip</td><td class="key"><span>key: 572045</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_05.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_05.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_06.zip</td><td class="key"><span>key: 572046</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_06.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_06.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_07.zip</td><td class="key"><span>key: 572047</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_07.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_07.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_08.zip</td><td class="key"><span>key: 572048</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_08.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_08.zip</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">도로 노면 상태 인식 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">데이터셋 상세<span class="sr-only">: 도로 노면 상태 인식 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>이미지</li><li>ZIP 4</li></ul>
+									</div>
+									<div class="krds-disclosure pk-files">
+										<button type="button" class="btn-conts-expand">파일 목록 보기<span class="sr-only">: 도로 노면 상태 인식 데이터</span></button>
+										<div class="expand-wrap">
+											<div class="expand-in">
+												<section class="pk-fsec" aria-labelledby="pk4-zip-tit">
+													<div class="pk-fsec-head">
+														<h4 id="pk4-zip-tit" class="pk-fsec-tit">ZIP 파일 <span class="cnt">18개 · 6.7TB</span></h4>
+														<div class="pk-fsec-act"><button type="button" class="krds-btn small secondary" disabled>승인 후 다운로드<span class="sr-only">: ZIP 파일</span></button></div>
+													</div>
+													<div class="dd-box dd-explorer">
+														<p class="dd-path"><span class="lbl">상위 폴더 경로</span><span class="val">10.자율주행 및 ADAS 학습 데이터 / 3.개방데이터 / 2.데이터(NIA)</span></p>
+														<div class="dd-explorer-body">
+														<nav class="dd-tree" aria-label="폴더">
+															<ul>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Training</span><span class="meta"><span class="sr-only">, </span>5.4TB</span></button><ul><li><button type="button" class="node is-current" aria-current="true"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>12개 · 5.3TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 96GB</span></button></li></ul></li>
+																<li><button type="button" class="node is-group" aria-expanded="true"><span class="name">Validation</span><span class="meta"><span class="sr-only">, </span>1.3TB</span></button><ul><li><button type="button" class="node"><span class="name">01.원천데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 1.29TB</span></button></li><li><button type="button" class="node"><span class="name">02.라벨링데이터</span><span class="meta"><span class="sr-only">, </span>2개 · 12GB</span></button></li></ul></li>
+															</ul>
+														</nav>
+														<div class="dd-files">
+															<p class="dd-files-cap"><span class="up">Training</span><span class="cur">01.원천데이터</span><span class="cnt">ZIP 12개 · 5.3TB</span></p>
+															<div class="dd-files-scroll" tabindex="0" role="region" aria-label="ZIP 파일 목록">
+															<table class="dd-files-tbl">
+																<caption class="sr-only">01.원천데이터 ZIP 파일 목록: 파일명, 파일키, 용량, 다운로드</caption>
+																<thead><tr><th scope="col" class="name">파일명</th><th scope="col" class="key">파일키</th><th scope="col" class="size">용량</th><th scope="col" class="act">다운로드</th></tr></thead>
+																<tbody>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_01.zip</td><td class="key"><span>key: 572041</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_01.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_01.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_02.zip</td><td class="key"><span>key: 572042</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_02.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_02.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_03.zip</td><td class="key"><span>key: 572043</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_03.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_03.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_04.zip</td><td class="key"><span>key: 572044</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_04.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_04.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_05.zip</td><td class="key"><span>key: 572045</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_05.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_05.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_06.zip</td><td class="key"><span>key: 572046</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_06.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_06.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_주간_맑음_07.zip</td><td class="key"><span>key: 572047</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_주간_맑음_07.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">450GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_주간_맑음_07.zip</span></button></td></tr>
+																	<tr><td class="name"><span class="krds-badge bg-light-gray">ZIP</span>TS_야간_우천_08.zip</td><td class="key"><span>key: 572048</span><button type="button" class="krds-btn xsmall tertiary">파일키 복사<span class="sr-only">: TS_야간_우천_08.zip</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></td><td class="size">430GB</td><td class="act"><button type="button" class="krds-btn xsmall tertiary" disabled>다운로드<span class="sr-only">: TS_야간_우천_08.zip</span></button></td></tr>
+																</tbody>
+															</table>
+															</div>
+														</div>
+														</div>
+													</div>
+												</section>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">통합 제공 데이터</span><span class="krds-badge bg-success">안심존</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 차량 주행 영상 원본 데이터</h3>
+											<p class="pk-st">다운로드 없이 안심존에서 이용합니다.</p>
+											<a href="javascript:void(0);" class="krds-btn text medium pk-go" target="_blank" title="새 창 열림">안심존 이용안내<span class="sr-only">: 자율주행 차량 주행 영상 원본 데이터</span><i class="svg-icon ico-go" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오</li><li>안심존 전용</li></ul>
+									</div>
+								</li>
+								</ul>
+							</div>
+						</section>
+						<div class="pk-zipinfo">
+							<p class="pk-zipinfo-txt">ZIP 파일은 다운로드 프로그램(이노릭스)으로 내려받습니다. 프로그램이 없으면 [다운로드]를 누를 때 설치 안내가 표시됩니다. 대용량 파일은 아래 API 다운로드로도 받을 수 있습니다.</p>
+								<div class="dd-infobox">
+									<p class="tit">API 다운로드 안내</p>
+									<div class="body">
+										<p>데이터셋 다운로드 승인이 완료된 후 API 다운로드 서비스를 이용할 수 있습니다.</p>
+										<ul class="dd-dash">
+											<li>API 다운로드 파일은 분할 압축되어 다운로드됩니다. 분할 압축 해제를 위해서는 파일 병합이 필요하며 리눅스 명령어를 사용해야 합니다.</li>
+											<li>리눅스 OS 계열에서 다운로드하기를 권장하며, 윈도우에서는 WSL(리눅스용 윈도우 하위 시스템) 설치가 필요합니다.</li>
+										</ul>
+										<p class="sub">파일 병합 리눅스 명령어</p>
+										<div class="dd-code"><code>find "폴더경로" -name "파일명.zip.part*" -print0 | sort -zt'.' -k2V | xargs -0 cat &gt; "파일명.zip"</code><button type="button" class="krds-btn xsmall tertiary">복사<span class="sr-only">: 파일 병합 리눅스 명령어</span><i class="svg-icon ico-copy" aria-hidden="true"></i></button></div>
+										<ul class="dd-dash">
+											<li>명령어를 실행하면 실행 경로에 병합된 압축 파일이 생성됩니다.</li>
+											<li>병합된 파일 용량이 0이면 병합이 제대로 되지 않은 것이니 "폴더경로"를 다시 확인하십시오.</li>
+										</ul>
+									</div>
+								</div>
+						</div>
+						</div>
+						<div class="dd-pcnote">
+							<h2 class="tit">파일 다운로드는 PC에서 이용하십시오</h2>
+							<p class="desc">포함 데이터셋의 Parquet · ZIP 파일 목록과 다운로드는 PC에서 제공합니다. 파일 용량이 커서 PC 환경에서 이용하십시오.</p>
+							<button type="button" class="krds-btn medium tertiary">PC에서 열 링크 복사</button>
+						</div>
+					</section>
+					<section id="dd-panel-2" aria-labelledby="dd-tab-2" class="tab-conts active">
+						<div class="di pk-info">
+						<section id="di-sec-intro" class="dd-sec section-link" aria-labelledby="di-intro-tit">
+							<h2 id="di-intro-tit" class="dd-sec-tit sec-tit">패키지 소개</h2>
+							<div class="di-intro">
+								<div class="di-intro-txt">
+									<p class="di-txt">자율주행 인지 모델 개발에 필요한 주간·야간·악천후 주행 영상, 라이다 3D, 노면 상태 데이터를 한데 모은 패키지입니다. 서로 다른 센서와 주행 환경의 데이터를 함께 학습해 인지 성능을 높일 수 있습니다.</p>
+								</div>
+								<div class="di-img" aria-hidden="true"></div>
+							</div>
+						</section>
+						<section id="di-sec-hist" class="dd-sec section-link" aria-labelledby="di-hist-tit">
+							<h2 id="di-hist-tit" class="dd-sec-tit sec-tit">변경 이력</h2>
+							<div class="dd-sec-body">
+								<p class="dd-sec-desc">최초 개방부터 데이터 · 구성 변경까지의 이력입니다.</p>
+								<div class="krds-table-wrap di-tbl hist">
+									<table class="tbl data">
+										<caption class="sr-only">변경 이력: 버전, 반영일, 변경 유형, 변경 내용</caption>
+										<thead><tr><th scope="col" class="c-ver">버전</th><th scope="col" class="c-date">반영일</th><th scope="col" class="c-type">변경 유형</th><th scope="col" class="c-cont">변경 내용</th></tr></thead>
+										<tbody>
+											<tr><td>v1.1</td><td>2026.03.15</td><td>정보 수정</td><td>패키지 소개 내용 수정</td></tr>
+											<tr><td>-</td><td>2026.03.15</td><td>구성 변경</td><td>포함 데이터셋에 '도로 노면 상태 인식 데이터' 추가</td></tr>
+											<tr><td>-</td><td>2025.11.20</td><td>기타</td><td>포함 데이터셋 이용 안내 문구 보완</td></tr>
+											<tr><td>v1.0</td><td>2025.09.01</td><td>최초 개방</td><td>데이터 패키지 최초 등록 (포함 데이터셋 4개)</td></tr>
+										</tbody>
+									</table>
+								</div>
+								<ul class="di-hist-list" aria-label="변경 이력">
+									<li>
+										<p class="head"><strong class="ver">v1.1</strong><span class="type"><span class="sr-only">, 변경 유형 </span>정보 수정</span><span class="date"><span class="sr-only">, 반영일 </span>2026.03.15</span></p>
+										<p class="cont">패키지 소개 내용 수정</p>
+									</li>
+									<li>
+										<p class="head"><strong class="ver">-</strong><span class="type"><span class="sr-only">, 변경 유형 </span>구성 변경</span><span class="date"><span class="sr-only">, 반영일 </span>2026.03.15</span></p>
+										<p class="cont">포함 데이터셋에 '도로 노면 상태 인식 데이터' 추가</p>
+									</li>
+									<li>
+										<p class="head"><strong class="ver">-</strong><span class="type"><span class="sr-only">, 변경 유형 </span>기타</span><span class="date"><span class="sr-only">, 반영일 </span>2025.11.20</span></p>
+										<p class="cont">포함 데이터셋 이용 안내 문구 보완</p>
+									</li>
+									<li>
+										<p class="head"><strong class="ver">v1.0</strong><span class="type"><span class="sr-only">, 변경 유형 </span>최초 개방</span><span class="date"><span class="sr-only">, 반영일 </span>2025.09.01</span></p>
+										<p class="cont">데이터 패키지 최초 등록 (포함 데이터셋 4개)</p>
+									</li>
+								</ul>
+							</div>
+						</section>
+						<section class="dd-sec pk-sec" aria-labelledby="pk-info-ds-tit">
+							<h2 id="pk-info-ds-tit" class="dd-sec-tit">포함 데이터셋 <span class="num">5</span></h2>
+							<div class="dd-sec-body">
+								<p class="dd-sec-desc">데이터셋을 누르면 각 데이터셋 상세로 이동합니다. 파일은 [파일 다운로드] 탭에서 받을 수 있습니다.</p>
+								<ul class="pk-list pk-list-card">
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 및 ADAS 학습 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">상세 보기<span class="sr-only">: 자율주행 및 ADAS 학습 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오 · 이미지</li><li><span class="pk-size"><span class="sr-only">용량 </span>2.8GB</span></li></ul>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">독자AI모델 데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 인지 고도화를 위한 라이다 3D 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">상세 보기<span class="sr-only">: 자율주행 인지 고도화를 위한 라이다 3D 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>3D</li><li><span class="pk-size"><span class="sr-only">용량 </span>1.3GB</span></li></ul>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 야간·악천후 주행 영상 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">상세 보기<span class="sr-only">: 자율주행 야간·악천후 주행 영상 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오</li></ul>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">AI Hub 구축데이터</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">도로 노면 상태 인식 데이터</h3>
+											<a href="ATD-USER-DATA-001-01.html" class="krds-btn text medium pk-go">상세 보기<span class="sr-only">: 도로 노면 상태 인식 데이터</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>이미지</li></ul>
+									</div>
+								</li>
+								<li class="pk-item">
+									<div class="pk-ds">
+										<div class="krds-badge-wrap"><span class="krds-badge bg-light-primary">AI Hub</span><span class="krds-badge bg-light-gray">통합 제공 데이터</span><span class="krds-badge bg-success">안심존</span></div>
+										<div class="pk-ds-head">
+											<h3 class="pk-ds-tit">자율주행 차량 주행 영상 원본 데이터</h3>
+											<a href="javascript:void(0);" class="krds-btn text medium pk-go" target="_blank" title="새 창 열림">안심존 이용안내<span class="sr-only">: 자율주행 차량 주행 영상 원본 데이터</span><i class="svg-icon ico-go" aria-hidden="true"></i></a>
+										</div>
+										<ul class="pk-meta"><li>교통물류</li><li>비디오</li><li>안심존 전용</li></ul>
+									</div>
+								</li>
+								</ul>
+							</div>
+						</section>
+						</div>
+					</section>
+				</div>
+			</div>
+			<div class="dd-bottom"><a href="../find/ATD-USER-FIND-002.html" class="krds-btn large tertiary">목록으로 돌아가기</a></div>
+			</div>
+	</div>
+</main>
+
+<!-- 탑버튼 -->
+<button type="button" class="page-top-button krds-tooltip" data-tooltip="페이지 상단으로 이동" aria-label="페이지 상단으로 이동"><i class="svg-icon ico-go-top" aria-hidden="true"></i></button>
+
+<!-- 푸터 -->
+<footer id="krds-footer">
+	<div class="foot-quick">
+		<div class="inner">
+			<button type="button" class="link" data-related-toggle aria-expanded="false" aria-controls="related-site" title="관련 누리집 열기">관련 누리집</button>
+		</div>
+	</div>
+	<div class="related-site" id="related-site" hidden>
+		<div class="inner">
+			<ul class="site-list">
+				<li><a href="https://www.msit.go.kr" target="_blank" rel="noopener" title="새 창 열림">과학기술정보통신부 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nia.or.kr" target="_blank" rel="noopener" title="새 창 열림">한국지능정보사회진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nipa.kr" target="_blank" rel="noopener" title="새 창 열림">정보통신산업진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.etri.re.kr" target="_blank" rel="noopener" title="새 창 열림">한국전자통신연구원 <i class="svg-icon ico-go"></i></a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="inner">
+		<div class="f-logo"><span class="sr-only">AI Hub</span></div>
+		<div class="f-cnt">
+			<div class="f-info">
+				<p class="info-addr">(41068) 대구광역시 동구 첨단로 53 한국지능정보사회진흥원</p>
+				<ul class="info-cs">
+					<li><strong class="strong">대표전화</strong> <span class="span">02-6207-5972, 02-6207-5937 (월~금 09시-18시, 공휴일 제외)</span></li>
+					<li><strong class="strong">이메일</strong> <span class="span">aihub@aihub.kr</span></li>
+					<li><strong class="strong">개인정보보호 책임자</strong> <span class="span">양현수 안전경영관리단장</span></li>
+				</ul>
+			</div>
+			<div class="f-link">
+				<div class="link-go">
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<div class="link-sns">
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">페이스북</span><i class="svg-icon ico-facebook"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">유튜브</span><i class="svg-icon ico-youtube"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">네이버 블로그</span><i class="svg-icon ico-blog"></i></a>
+				</div>
+			</div>
+		</div>
+		<div class="f-btm">
+			<div class="f-btm-text">
+				<div class="f-menu">
+					<a href="#">이용약관</a>
+					<a href="#" class="point">개인정보처리방침</a>
+					<a href="#">사이트맵</a>
+				</div>
+				<p class="f-copy">©AI Hub. All rights reserved.</p>
+			</div>
+			<div class="krds-identifier">
+				<span class="logo nia"><span class="sr-only">한국지능정보사회진흥원</span></span>
+				<span class="ban-txt">이 누리집은 한국지능정보사회진흥원 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</footer>
+</div>
+
+<!-- 통합검색 레이어 (ATD-USER-COMM-001) -->
+<section id="sch-layer" class="krds-modal fade sch-layer" role="dialog" aria-modal="true" aria-labelledby="sch-layer-tit">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-conts">
+				<form class="sch-box" role="search" action="#">
+					<h2 class="sch-tit" id="sch-layer-tit"><label for="sch-layer-input">검색어를 입력하십시오</label></h2>
+					<div class="sch-field">
+						<input type="search" id="sch-layer-input" class="sch-input" placeholder="데이터셋, 키워드로 검색하십시오." data-ph-mobile="데이터셋, 키워드 입력" autocomplete="off">
+						<button type="submit" class="sch-submit"><span class="sr-only">검색</span></button>
+					</div>
+				</form>
+				<div class="sch-options">
+					<div class="sch-col">
+						<section class="sch-group" aria-labelledby="sch-recent-tit" data-recent>
+							<div class="sch-group-head">
+								<h3 class="sch-group-tit" id="sch-recent-tit">최근 검색어</h3>
+								<button type="button" class="sch-clear" data-recent-clear>전체 삭제<span class="ico-del" aria-hidden="true"></span></button>
+							</div>
+							<ul class="sch-recent">
+								<li><a href="#">강아지 이미지</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">강아지 이미지 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">한국어 음성</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">한국어 음성 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">의료 영상 CT</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">의료 영상 CT 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">자율주행 라이다</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">자율주행 라이다 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">법률 말뭉치</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">법률 말뭉치 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">OCR 문서</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">OCR 문서 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+							</ul>
+							<p class="sch-empty" hidden>최근 검색어가 없습니다.</p>
+						</section>
+						<section class="sch-group" aria-labelledby="sch-theme-tit">
+							<h3 class="sch-group-tit" id="sch-theme-tit">테마로 둘러보기</h3>
+							<ul class="sch-theme">
+								<li><a href="#">언어모델</a></li>
+								<li><a href="#">로봇·피지컬AI</a></li>
+								<li><a href="#">헬스케어</a></li>
+								<li><a href="#">교통물류</a></li>
+								<li><a href="#">재난안전</a></li>
+								<li><a href="#">환경기상</a></li>
+								<li><a href="#">농축수산식품</a></li>
+								<li><a href="#">문화관광</a></li>
+								<li><a href="#">스포츠</a></li>
+								<li><a href="#">교육</a></li>
+								<li><a href="#">제조</a></li>
+								<li><a href="#">지식재산</a></li>
+								<li><a href="#">법률</a></li>
+								<li><a href="#">금융경제</a></li>
+								<li><a href="#">공공행정</a></li>
+							</ul>
+						</section>
+					</div>
+					<section class="sch-group sch-rec" aria-labelledby="sch-rec-tit">
+						<h3 class="sch-group-tit" id="sch-rec-tit">추천 데이터셋</h3>
+						<ul class="sch-rec-list">
+							<li><a href="#"><span class="krds-badge outline-point">신규 개방</span><strong>캄보디아(크메르어) 규범 문화 말뭉치 데이터</strong><span class="meta">언어모델 · 텍스트</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-primary">API 제공</span><strong>한국어 생성 기반 상식추론 데이터</strong><span class="meta">언어모델 · 텍스트 · 오픈 API</span></a></li>
+							<li><a href="#"><span class="krds-badge bg-primary">안심존</span><strong>피부병리 진단 보조 이미지 데이터</strong><span class="meta">헬스케어 · 이미지 · 안심존 전용</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">리더보드 벤치마크</span><strong>KMMLU-Pro 한국어 LLM 평가 데이터</strong><span class="meta">언어모델 · 텍스트 · K-AI 리더보드</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">원윈도우 연계</span><strong>독자 AI 파운데이션 모델 공동활용 데이터</strong><span class="meta">멀티모달 · 외부 기관</span></a></li>
+						</ul>
+					</section>
+				</div>
+			</div>
+			<button type="button" class="sch-close close-modal"><span class="sr-only">통합검색 레이어 닫기</span></button>
+		</div>
+	</div>
+	<div class="modal-back"></div>
+</section>
+
+<!-- 모달 (#wrap 밖) -->
+<!-- 모달: 로그인 필요 -->
+<section id="modal-login" class="krds-modal fade" role="dialog" aria-labelledby="modal-login-tit" aria-describedby="modal-login-msg" data-auto-open>
+	<div class="modal-dialog modal-sm">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h2 id="modal-login-tit" class="modal-title">로그인이 필요합니다</h2>
+			</div>
+			<div class="modal-conts">
+				<div class="conts-area" id="modal-login-msg">이 기능은 로그인 후 이용할 수 있습니다. 로그인하면 지금 보던 패키지 화면으로 돌아옵니다.</div>
+			</div>
+			<div class="modal-btn btn-wrap">
+				<button type="button" class="krds-btn medium tertiary close-modal">취소</button>
+				<a href="../memb/ATD-USER-MEMB-001.html" class="krds-btn medium primary">로그인</a>
+			</div>
+			<button type="button" class="krds-btn medium icon btn-close close-modal">
+				<span class="sr-only">닫기</span>
+				<i class="svg-icon ico-popup-close"></i>
+			</button>
+		</div>
+	</div>
+	<div class="modal-back"></div>
+</section>
+<script src="../../resources/js/krds/ui-script.js"></script>
+<script src="../../resources/js/motion.js"></script>
+<script src="../../resources/js/aihub-common.js"></script>
+</body>
+</html>

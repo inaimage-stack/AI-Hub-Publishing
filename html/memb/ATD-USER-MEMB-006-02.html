@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>회원가입 · 정보입력(어린이회원) | AI Hub</title>
+<!-- ATD-USER-MEMB-006-02 -->
+<link rel="stylesheet" href="../../resources/css/krds/common.css">
+<link rel="stylesheet" href="../../resources/css/krds/component.css">
+<link rel="stylesheet" href="../../resources/css/aihub-tokens.css">
+<link rel="stylesheet" href="../../resources/css/motion.css">
+<link rel="stylesheet" href="../../resources/css/aihub.css">
+<link rel="stylesheet" href="../../resources/css/aihub-icons.css">
+<link rel="stylesheet" href="../../resources/css/components.css">
+<link rel="stylesheet" href="../../resources/css/member.css">
+</head>
+<body>
+<div id="wrap">
+
+<!-- 건너뛰기 -->
+<div id="krds-skip-link"><a href="#container">본문 바로가기</a></div>
+
+<!-- 공식 누리집 -->
+<div id="krds-masthead" role="region" aria-label="공식 누리집 안내">
+	<div class="toggle-wrap">
+		<div class="toggle-head">
+			<div class="inner">
+				<span class="nuri-txt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- 헤더 -->
+<header id="krds-header">
+	<div class="header-in">
+		<div class="header-container">
+			<div class="inner">
+				<div class="header-branding">
+					<h2 class="logo"><a href="../main/ATD-USER-MAIN-001.html"><span class="sr-only">AI Hub</span></a></h2>
+					<div class="header-actions">
+						<button type="button" class="btn-navi sch open-modal" data-target="sch-layer" aria-haspopup="dialog" title="통합검색 레이어 열기">검색</button>
+						<a href="ATD-USER-MEMB-001.html" class="btn-navi login">로그인</a>
+						<a href="ATD-USER-MEMB-004.html" class="btn-navi join">회원가입</a>
+						<button type="button" class="btn-navi all" aria-controls="mobile-nav">전체메뉴</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- 메인메뉴 : PC -->
+		<nav class="krds-main-menu">
+			<div class="inner">
+				<ul class="gnb-menu">
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">데이터 찾기</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">데이터 찾기
+											<a href="../find/ATD-USER-FIND-001.html" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (데이터 찾기)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="../find/ATD-USER-FIND-001.html">데이터 찾기</a></li>
+											<li><a href="../find/ATD-USER-FIND-002.html">데이터 패키지</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">리더보드</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">리더보드
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (리더보드)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">리더보드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">개발지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">개발지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (개발지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">API 가이드</a></li>
+											<li><a href="#">외부 데이터 플랫폼</a></li>
+											<li><a href="#">저작권 조회</a></li>
+											<li><a href="#">AI 데이터 거래소</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">이용안내</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">이용안내
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (이용안내)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">AI Hub 소개</a></li>
+											<li><a href="#">안심존 안내</a></li>
+											<li><a href="#">데이터 이용정책</a></li>
+											<li><a href="#">연락처 안내</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">고객지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">고객지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (고객지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">FAQ</a></li>
+											<li><a href="#">문의하기</a></li>
+											<li><a href="#">민원접수</a></li>
+											<li><a href="#">데이터 후보 등록신청</a></li>
+											<li><a href="#">성과조사</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">커뮤니티</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">커뮤니티
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (커뮤니티)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">공지사항</a></li>
+											<li><a href="#">이벤트</a></li>
+											<li><a href="#">사업공고</a></li>
+											<li><a href="#">활용사례</a></li>
+											<li><a href="#">품질가이드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</div>
+
+	<!-- 메인메뉴 : 모바일 -->
+	<div id="mobile-nav" class="krds-main-menu-mobile">
+		<div class="gnb-wrap">
+			<div class="gnb-header">
+				<div class="gnb-login">
+					<a href="ATD-USER-MEMB-001.html" class="krds-btn large text"><i class="svg-icon ico-log"></i> 로그인</a>
+					<a href="ATD-USER-MEMB-004.html" class="krds-btn large text"><i class="svg-icon ico-join"></i> 회원가입</a>
+				</div>
+			</div>
+			<div class="gnb-body">
+				<div class="gnb-menu">
+					<div class="menu-wrap">
+						<ul>
+							<li><a href="#mGnb-anchor1" class="gnb-main-trigger">데이터 찾기</a></li>
+							<li><a href="#mGnb-anchor2" class="gnb-main-trigger">리더보드</a></li>
+							<li><a href="#mGnb-anchor3" class="gnb-main-trigger">개발지원</a></li>
+							<li><a href="#mGnb-anchor4" class="gnb-main-trigger">이용안내</a></li>
+							<li><a href="#mGnb-anchor5" class="gnb-main-trigger">고객지원</a></li>
+							<li><a href="#mGnb-anchor6" class="gnb-main-trigger">커뮤니티</a></li>
+						</ul>
+					</div>
+					<div class="submenu-wrap">
+						<div class="gnb-sub-list" id="mGnb-anchor1">
+							<h2 class="sub-title">데이터 찾기</h2>
+							<ul>
+								<li><a href="../find/ATD-USER-FIND-001.html" class="gnb-sub-trigger">데이터 찾기</a></li>
+								<li><a href="../find/ATD-USER-FIND-002.html" class="gnb-sub-trigger">데이터 패키지</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor2">
+							<h2 class="sub-title">리더보드</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">리더보드</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor3">
+							<h2 class="sub-title">개발지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">API 가이드</a></li>
+								<li><a href="#" class="gnb-sub-trigger">외부 데이터 플랫폼</a></li>
+								<li><a href="#" class="gnb-sub-trigger">저작권 조회</a></li>
+								<li><a href="#" class="gnb-sub-trigger">AI 데이터 거래소</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor4">
+							<h2 class="sub-title">이용안내</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">AI Hub 소개</a></li>
+								<li><a href="#" class="gnb-sub-trigger">안심존 안내</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 이용정책</a></li>
+								<li><a href="#" class="gnb-sub-trigger">연락처 안내</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor5">
+							<h2 class="sub-title">고객지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">FAQ</a></li>
+								<li><a href="#" class="gnb-sub-trigger">문의하기</a></li>
+								<li><a href="#" class="gnb-sub-trigger">민원접수</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 후보 등록신청</a></li>
+								<li><a href="#" class="gnb-sub-trigger">성과조사</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor6">
+							<h2 class="sub-title">커뮤니티</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">공지사항</a></li>
+								<li><a href="#" class="gnb-sub-trigger">이벤트</a></li>
+								<li><a href="#" class="gnb-sub-trigger">사업공고</a></li>
+								<li><a href="#" class="gnb-sub-trigger">활용사례</a></li>
+								<li><a href="#" class="gnb-sub-trigger">품질가이드</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="gnb-bottom">
+					<a href="#" class="krds-btn medium text">이용약관 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">개인정보처리방침 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+			</div>
+			<button type="button" class="krds-btn medium icon" id="close-nav">
+				<span class="sr-only">전체메뉴 닫기</span>
+				<i class="svg-icon ico-popup-close"></i>
+			</button>
+		</div>
+	</div>
+</header>
+
+<!-- 본문 -->
+<main id="container">
+	<div class="inner">
+			<nav class="krds-breadcrumb-wrap page-breadcrumb" aria-label="현재 경로">
+				<ol class="breadcrumb">
+					<li class="home"><a href="../main/ATD-USER-MAIN-001.html" class="txt">홈</a></li>
+					<li><a href="#" class="txt" aria-current="page">회원가입</a></li>
+				</ol>
+			</nav>
+
+		<div class="member-wrap is-wide">
+			<div class="page-title reveal">
+				<h1>회원정보 입력</h1>
+				<p>만 14세 미만 회원은 보호자(법정대리인) 동의가 필요합니다.</p>
+			</div>
+			<ol class="krds-step-wrap">
+				<li class="done"><span><i class="step">1단계</i><span class="step-tit">회원구분</span></span></li>
+				<li class="done"><span><i class="step">2단계</i><span class="step-tit">약관동의</span></span></li>
+				<li class="active"><span><em class="sr-only">현재단계</em><i class="step">3단계</i><span class="step-tit">정보입력</span></span></li>
+				<li><span><i class="step">4단계</i><span class="step-tit">가입완료</span></span></li>
+			</ol>
+			<div class="step-head">
+				<p class="step-num"><strong>3단계</strong> / 4단계</p>
+				<h2>정보입력</h2>
+			</div>
+			<form class="signup-form" action="ATD-USER-MEMB-007.html" novalidate>
+				<div class="guard-box">
+					<p class="guard-tit">보호자 휴대전화와 본인 이메일을 인증하면 가입할 수 있습니다</p>
+					<p class="guard-desc">개인정보보호법 제22조 제6항에 따라 만 14세 미만 아동의 개인정보를 수집할 때는 보호자의 동의를 받아야 합니다.</p>
+					<ol class="auth-checklist" aria-label="인증 진행 상황">
+						<li class="done"><span class="sr-only">완료: </span>본인 이메일 인증</li>
+						<li><span class="sr-only">미완료: </span>보호자 휴대전화 인증</li>
+					</ol>
+				</div>
+				<p class="req-note"><span class="req">*</span> 표시는 필수 입력 항목입니다.</p>
+				<div class="form-section" role="group" aria-labelledby="sec-tit-18">
+					<h3 class="sec-tit" id="sec-tit-18">로그인 정보</h3>
+					<div class="field-stack">
+					<div class="form-group">
+						<div class="form-tit"><label for="user-email">아이디(이메일) <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<div class="field-action">
+							<div class="field">
+								<div class="form-conts is-success">
+									<input type="email" id="user-email" class="krds-input large" placeholder="" value="kim@example.com" autocomplete="email" required aria-describedby="user-email-hint">
+								</div>
+								<p class="form-hint-success" id="user-email-hint">이메일 인증을 완료했습니다.</p>
+							</div>
+							<button type="button" class="krds-btn large secondary">인증하기</button>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="form-tit sr-only"><label for="email-code">이메일 인증번호</label></div>
+						<div class="field-action">
+							<div class="field">
+								<div class="form-conts btn-ico-wrap is-information" data-delete="true">
+									<input type="text" id="email-code" class="krds-input large" placeholder="" value="4829" inputmode="numeric" autocomplete="one-time-code" aria-describedby="email-code-hint email-code-timer">
+									<div class="btn-group">
+										<span class="timer" id="email-code-timer"><span class="sr-only">남은 시간</span>04:59</span>
+										<button type="button" class="krds-btn medium icon pure btn-delete-input"><span class="sr-only">입력 내용 지우기</span><i class="svg-icon ico-delete-fill"></i></button>
+									</div>
+								</div>
+								<!-- 웹접근성(KWCAG 2.2.1 시간 조절): 시간제한이 있는 입력은 사용자가 시간을 연장할 수 있어야 함. 현재 숨김(hidden) — 사용 시 hidden 제거 -->
+								<div class="hint-row">
+									<p class="form-hint-information" id="email-code-hint">인증번호를 보냈습니다. 5분 안에 입력해 주십시오.</p>
+									<button type="button" class="krds-btn small tertiary" data-timer-extend="email-code-timer" aria-describedby="email-code-timer" hidden>시간 연장</button>
+								</div>
+								<p class="sr-only" id="email-code-timer-status" aria-live="polite"></p>
+							</div>
+							<button type="button" class="krds-btn large secondary">확인</button>
+						</div>
+					</div>
+					</div>
+					<div class="form-group">
+						<div class="form-tit"><label for="user-pw">비밀번호 <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<p class="form-hint" id="user-pw-guide">영문 · 숫자 · 특수문자를 섞어 9~20자로 입력해 주십시오.</p>
+						<div class="form-conts btn-ico-wrap">
+							<input type="password" id="user-pw" class="krds-input large" placeholder="비밀번호를 입력해 주십시오" autocomplete="new-password" required aria-describedby="user-pw-guide">
+							<button type="button" class="krds-btn medium icon" data-pw-toggle>
+								<span class="sr-only">입력한 비밀번호 보기</span>
+								<i class="svg-icon ico-pw-visible"></i>
+							</button>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="form-tit"><label for="user-pw2">비밀번호 확인 <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<div class="form-conts btn-ico-wrap">
+							<input type="password" id="user-pw2" class="krds-input large" placeholder="비밀번호를 한 번 더 입력해 주십시오" autocomplete="new-password" required>
+							<button type="button" class="krds-btn medium icon" data-pw-toggle>
+								<span class="sr-only">입력한 비밀번호 보기</span>
+								<i class="svg-icon ico-pw-visible"></i>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="form-section" role="group" aria-labelledby="sec-tit-19">
+					<h3 class="sec-tit" id="sec-tit-19">본인 정보</h3>
+					<div class="form-group">
+						<div class="form-tit"><label for="user-name">이름 <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<div class="form-conts btn-ico-wrap" data-delete="true">
+							<input type="text" id="user-name" class="krds-input large" placeholder="이름을 입력해 주십시오" autocomplete="name" required>
+							<button type="button" class="krds-btn medium icon pure btn-delete-input"><span class="sr-only">입력 내용 지우기</span><i class="svg-icon ico-delete-fill" aria-hidden="true"></i></button>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="form-tit"><label for="user-phone">본인 휴대전화 번호 (선택)</label></div>
+						<div class="field-action">
+							<div class="field">
+								<div class="form-conts">
+									<input type="tel" id="user-phone" class="krds-input large" placeholder="숫자만 입력해 주십시오" inputmode="numeric" autocomplete="tel">
+								</div>
+							</div>
+							<button type="button" class="krds-btn large secondary">인증하기</button>
+						</div>
+					</div>
+				</div>
+				<div class="form-section" role="group" aria-labelledby="sec-tit-20">
+					<h3 class="sec-tit" id="sec-tit-20">보호자(법정대리인) 정보</h3>
+					<div class="form-group">
+						<div class="form-tit"><label for="guard-name">보호자 이름 <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<div class="form-conts">
+							<input type="text" id="guard-name" class="krds-input large" placeholder="보호자 휴대전화 인증 시 자동 입력됩니다." required readonly>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="form-tit"><label for="guard-phone">보호자 휴대전화 번호 <span class="req" aria-hidden="true">*</span><span class="sr-only">(필수)</span></label></div>
+						<div class="field-action">
+							<div class="field">
+								<div class="form-conts">
+									<input type="tel" id="guard-phone" class="krds-input large" placeholder="보호자 휴대전화 인증 시 자동 입력됩니다." required readonly>
+								</div>
+							</div>
+							<button type="button" class="krds-btn large secondary">인증하기</button>
+						</div>
+					</div>
+				</div>
+				<div class="form-section" role="group" aria-labelledby="sec-tit-1">
+					<h3 class="sec-tit" id="sec-tit-1">수신 동의 (선택)</h3>
+					<div class="krds-form-check medium"><input type="checkbox" id="agree-email"><label for="agree-email">이메일 수신 동의 (데이터 신청 처리 현황 등 안내 메일 발송)</label></div>
+				</div>
+				<div class="form-section" role="group" aria-labelledby="sec-tit-2">
+					<h3 class="sec-tit" id="sec-tit-2">홈페이지 방문경로 (선택)</h3>
+					<ul class="check-grid">
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-1"><label for="visit-1">공공기관 홈페이지</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-2"><label for="visit-2">신문기사·공고</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-3"><label for="visit-3">방송 프로그램</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-4"><label for="visit-4">검색엔진·온라인 광고</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-5"><label for="visit-5">유튜브 영상</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-6"><label for="visit-6">SNS·커뮤니티</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-7"><label for="visit-7">공모전·경진대회</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-8"><label for="visit-8">학교 게시판</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-9"><label for="visit-9">학회·협회</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-10"><label for="visit-10">전시회·박람회</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-11"><label for="visit-11">지인 소개</label></div></li>
+						<li><div class="krds-form-check medium"><input type="checkbox" id="visit-12" data-enable-check="visit-etc" aria-controls="visit-etc"><label for="visit-12">기타</label></div></li>
+					</ul>
+					<div class="form-conts">
+						<label for="visit-etc" class="sr-only">기타 방문경로</label>
+						<input type="text" id="visit-etc" class="krds-input large" placeholder="기타 경로를 입력해 주십시오" disabled>
+					</div>
+				</div>
+				<div class="step-actions">
+					<a href="ATD-USER-MEMB-005.html" class="krds-btn large tertiary">이전</a>
+					<button type="submit" class="krds-btn large primary">다음</button>
+				</div>
+			</form>
+		</div>
+	</div>
+</main>
+
+<!-- 탑버튼 -->
+<button type="button" class="page-top-button krds-tooltip" data-tooltip="페이지 상단으로 이동" aria-label="페이지 상단으로 이동"><i class="svg-icon ico-go-top" aria-hidden="true"></i></button>
+
+<!-- 푸터 -->
+<footer id="krds-footer">
+	<div class="foot-quick">
+		<div class="inner">
+			<button type="button" class="link" data-related-toggle aria-expanded="false" aria-controls="related-site" title="관련 누리집 열기">관련 누리집</button>
+		</div>
+	</div>
+	<div class="related-site" id="related-site" hidden>
+		<div class="inner">
+			<ul class="site-list">
+				<li><a href="https://www.msit.go.kr" target="_blank" rel="noopener" title="새 창 열림">과학기술정보통신부 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nia.or.kr" target="_blank" rel="noopener" title="새 창 열림">한국지능정보사회진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nipa.kr" target="_blank" rel="noopener" title="새 창 열림">정보통신산업진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.etri.re.kr" target="_blank" rel="noopener" title="새 창 열림">한국전자통신연구원 <i class="svg-icon ico-go"></i></a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="inner">
+		<div class="f-logo"><span class="sr-only">AI Hub</span></div>
+		<div class="f-cnt">
+			<div class="f-info">
+				<p class="info-addr">(41068) 대구광역시 동구 첨단로 53 한국지능정보사회진흥원</p>
+				<ul class="info-cs">
+					<li><strong class="strong">대표전화</strong> <span class="span">02-6207-5972, 02-6207-5937 (월~금 09시-18시, 공휴일 제외)</span></li>
+					<li><strong class="strong">이메일</strong> <span class="span">aihub@aihub.kr</span></li>
+					<li><strong class="strong">개인정보보호 책임자</strong> <span class="span">양현수 안전경영관리단장</span></li>
+				</ul>
+			</div>
+			<div class="f-link">
+				<div class="link-go">
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<div class="link-sns">
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">페이스북</span><i class="svg-icon ico-facebook"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">유튜브</span><i class="svg-icon ico-youtube"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">네이버 블로그</span><i class="svg-icon ico-blog"></i></a>
+				</div>
+			</div>
+		</div>
+		<div class="f-btm">
+			<div class="f-btm-text">
+				<div class="f-menu">
+					<a href="#">이용약관</a>
+					<a href="#" class="point">개인정보처리방침</a>
+					<a href="#">사이트맵</a>
+				</div>
+				<p class="f-copy">©AI Hub. All rights reserved.</p>
+			</div>
+			<div class="krds-identifier">
+				<span class="logo nia"><span class="sr-only">한국지능정보사회진흥원</span></span>
+				<span class="ban-txt">이 누리집은 한국지능정보사회진흥원 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</footer>
+</div>
+
+<!-- 통합검색 레이어 (ATD-USER-COMM-001) -->
+<section id="sch-layer" class="krds-modal fade sch-layer" role="dialog" aria-modal="true" aria-labelledby="sch-layer-tit">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-conts">
+				<form class="sch-box" role="search" action="#">
+					<h2 class="sch-tit" id="sch-layer-tit"><label for="sch-layer-input">검색어를 입력하십시오</label></h2>
+					<div class="sch-field">
+						<input type="search" id="sch-layer-input" class="sch-input" placeholder="데이터셋, 키워드로 검색하십시오." data-ph-mobile="데이터셋, 키워드 입력" autocomplete="off">
+						<button type="submit" class="sch-submit"><span class="sr-only">검색</span></button>
+					</div>
+				</form>
+				<div class="sch-options">
+					<div class="sch-col">
+						<section class="sch-group" aria-labelledby="sch-recent-tit" data-recent>
+							<div class="sch-group-head">
+								<h3 class="sch-group-tit" id="sch-recent-tit">최근 검색어</h3>
+								<button type="button" class="sch-clear" data-recent-clear>전체 삭제<span class="ico-del" aria-hidden="true"></span></button>
+							</div>
+							<ul class="sch-recent">
+								<li><a href="#">강아지 이미지</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">강아지 이미지 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">한국어 음성</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">한국어 음성 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">의료 영상 CT</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">의료 영상 CT 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">자율주행 라이다</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">자율주행 라이다 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">법률 말뭉치</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">법률 말뭉치 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">OCR 문서</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">OCR 문서 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+							</ul>
+							<p class="sch-empty" hidden>최근 검색어가 없습니다.</p>
+						</section>
+						<section class="sch-group" aria-labelledby="sch-theme-tit">
+							<h3 class="sch-group-tit" id="sch-theme-tit">테마로 둘러보기</h3>
+							<ul class="sch-theme">
+								<li><a href="#">언어모델</a></li>
+								<li><a href="#">로봇·피지컬AI</a></li>
+								<li><a href="#">헬스케어</a></li>
+								<li><a href="#">교통물류</a></li>
+								<li><a href="#">재난안전</a></li>
+								<li><a href="#">환경기상</a></li>
+								<li><a href="#">농축수산식품</a></li>
+								<li><a href="#">문화관광</a></li>
+								<li><a href="#">스포츠</a></li>
+								<li><a href="#">교육</a></li>
+								<li><a href="#">제조</a></li>
+								<li><a href="#">지식재산</a></li>
+								<li><a href="#">법률</a></li>
+								<li><a href="#">금융경제</a></li>
+								<li><a href="#">공공행정</a></li>
+							</ul>
+						</section>
+					</div>
+					<section class="sch-group sch-rec" aria-labelledby="sch-rec-tit">
+						<h3 class="sch-group-tit" id="sch-rec-tit">추천 데이터셋</h3>
+						<ul class="sch-rec-list">
+							<li><a href="#"><span class="krds-badge outline-point">신규 개방</span><strong>캄보디아(크메르어) 규범 문화 말뭉치 데이터</strong><span class="meta">언어모델 · 텍스트</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-primary">API 제공</span><strong>한국어 생성 기반 상식추론 데이터</strong><span class="meta">언어모델 · 텍스트 · 오픈 API</span></a></li>
+							<li><a href="#"><span class="krds-badge bg-primary">안심존</span><strong>피부병리 진단 보조 이미지 데이터</strong><span class="meta">헬스케어 · 이미지 · 안심존 전용</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">리더보드 벤치마크</span><strong>KMMLU-Pro 한국어 LLM 평가 데이터</strong><span class="meta">언어모델 · 텍스트 · K-AI 리더보드</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">원윈도우 연계</span><strong>독자 AI 파운데이션 모델 공동활용 데이터</strong><span class="meta">멀티모달 · 외부 기관</span></a></li>
+						</ul>
+					</section>
+				</div>
+			</div>
+			<button type="button" class="sch-close close-modal"><span class="sr-only">통합검색 레이어 닫기</span></button>
+		</div>
+	</div>
+	<div class="modal-back"></div>
+</section>
+<script src="../../resources/js/krds/ui-script.js"></script>
+<script src="../../resources/js/motion.js"></script>
+<script src="../../resources/js/aihub-common.js"></script>
+</body>
+</html>

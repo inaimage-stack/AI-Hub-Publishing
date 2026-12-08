@@ -1,0 +1,106 @@
+/* AI Hub 공통: KRDS 키트 위에 얹는 레이아웃·브랜드 스타일 */
+
+/* 폰트 */
+@font-face { font-family: "Pretendard GOV"; font-weight: 400; font-display: swap; src: url(../fonts/PretendardGOV-Regular.subset.woff2) format("woff2"), url(../fonts/PretendardGOV-Regular.subset.woff) format("woff"); }
+@font-face { font-family: "Pretendard GOV"; font-weight: 500; font-display: swap; src: url(../fonts/PretendardGOV-Medium.subset.woff2) format("woff2"), url(../fonts/PretendardGOV-Medium.subset.woff) format("woff"); }
+@font-face { font-family: "Pretendard GOV"; font-weight: 700; font-display: swap; src: url(../fonts/PretendardGOV-Bold.subset.woff2) format("woff2"), url(../fonts/PretendardGOV-Bold.subset.woff) format("woff"); }
+
+/* 헤더 로고 (Figma 140×40, 모바일 98×28) */
+#krds-header .header-container .logo { width: 14rem; height: 4rem; }
+#krds-header .header-container .logo a { background-image: url(../img/brand/logo-aihub.svg); }
+@media (max-width: 767px) {
+  #krds-header .header-container .logo { width: 9.8rem; height: 2.8rem; }
+}
+/* 모바일 헤더: 검색·전체메뉴만 */
+@media (max-width: 1023px) {
+  #krds-header .header-container .btn-navi.login,
+  #krds-header .header-container .btn-navi.my,
+  #krds-header .header-container .btn-navi.logout { display: none; }
+}
+/* 로그인 상태: 로그아웃 아이콘 (키트에 없음) */
+#krds-header .header-container .btn-navi.logout::before { -webkit-mask: var(--ico-ico-logout) no-repeat center / contain; mask: var(--ico-ico-logout) no-repeat center / contain; }
+
+/* 헤더 상하 여백 16 (Figma header__pc) */
+@media (min-width: 1024px) {
+  #krds-header .header-container .inner { padding-top: var(--krds-padding-6); padding-bottom: var(--krds-padding-6); }
+}
+
+/* 푸터 */
+#krds-footer .f-cnt .f-info .info-cs li { gap: var(--krds-gap-3); }
+#krds-footer .f-logo { width: 18rem; height: 5.2rem; background-image: url(../img/brand/logo-aihub.svg); }
+@media (max-width: 767px) {
+  #krds-footer .f-logo { width: 12.4rem; height: 3.6rem; }
+}
+#krds-footer .foot-quick .inner .link { flex: 0 0 32rem; }
+@media (max-width: 767px) {
+  #krds-footer .foot-quick .inner .link { flex-basis: auto; }
+}
+/* 관련 누리집 펼침: + → − (motion-plus와 같은 회전) */
+#krds-footer .foot-quick .inner .link::after { transition: transform var(--motion-base) var(--motion-ease-out); }
+#krds-footer .foot-quick .inner .link[aria-expanded="true"]::after { transform: rotate(180deg); -webkit-mask-image: var(--ico-ico-minus); mask-image: var(--ico-ico-minus); }
+/* 하단 메뉴: hover·focus 밑줄 */
+#krds-footer .f-btm .f-menu a { text-underline-offset: 0.3rem; }
+#krds-footer .f-btm .f-menu a:hover, #krds-footer .f-btm .f-menu a:focus-visible { text-decoration: underline; }
+#krds-footer .krds-identifier .logo.nia { width: 13.9rem; height: 1.6rem; background: url(../img/brand/logo-nia.svg) no-repeat center / contain; }
+
+/* 관련 누리집 배너 (4개 기관) */
+.related-site { border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); background-color: var(--krds-light-color-surface-white); }
+[hidden] { display: none !important; }
+.related-site .inner { padding-top: var(--krds-padding-8); padding-bottom: var(--krds-padding-8); }
+.related-site .site-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--krds-gap-4); }
+.related-site .site-list a {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--krds-gap-3);
+  min-height: var(--krds-size-height-9); padding: var(--krds-padding-5) var(--krds-padding-6);
+  border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light);
+  border-radius: var(--krds-radius-medium3); background-color: var(--krds-light-color-surface-white);
+  font-size: var(--krds-pc-font-size-body-medium); font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-basic);
+  transition: background-color var(--motion-fast) var(--motion-ease-out), border-color var(--motion-fast) var(--motion-ease-out);
+}
+.related-site .site-list a:hover { background-color: var(--krds-light-color-action-secondary-hover); border-color: var(--krds-light-color-border-secondary); }
+.related-site .site-list a:focus-visible { outline: 0; box-shadow: var(--krds-box-shadow-outline); }
+.related-site .site-list a:active { background-color: var(--krds-light-color-action-secondary-pressed); }
+@media (max-width: 1023px) {
+  .related-site .site-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .related-site .inner { padding-top: var(--krds-padding-6); padding-bottom: var(--krds-padding-6); }
+  .related-site .site-list { grid-template-columns: 1fr; gap: var(--krds-gap-3); }
+  .related-site .site-list a { font-size: var(--krds-mobile-font-size-body-small); }
+}
+
+/* 키트에 없는 아이콘 */
+.svg-icon.ico-volume { -webkit-mask: var(--ico-ico-volume) no-repeat center / contain; mask: var(--ico-ico-volume) no-repeat center / contain; }
+
+/* 본문 공통 */
+#container .inner { width: 100%; }
+.page-breadcrumb { padding: var(--krds-padding-8) 0 var(--krds-padding-9); }
+@media (max-width: 767px) {
+  .page-breadcrumb { padding: var(--krds-padding-6) 0 var(--krds-padding-8); }
+}
+.sr-only-focusable:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+
+/* 공식 누리집 문구: 모바일 한 줄 (Figma 13) */
+@media (max-width: 767px) {
+  #krds-masthead .toggle-head .nuri-txt { font-size: var(--krds-mobile-font-size-body-xsmall); }
+}
+
+/* 푸터 좌우 여백: 헤더·본문과 같은 콘텐츠 기준선 (키트는 1200 기준이라 1280~1327 구간에서 0이 됨) */
+@media (min-width: 1024px) {
+  #krds-footer > .inner { padding-left: var(--krds-contents-padding-x); padding-right: var(--krds-contents-padding-x); }
+}
+@media (min-width: 768px) {
+  #krds-footer .foot-quick .inner { padding-left: var(--krds-contents-padding-x); padding-right: var(--krds-contents-padding-x); }
+}
+
+/* 1depth 메뉴 한 줄 (좌우 여백 24→16) */
+.krds-main-menu-mobile .gnb-wrap .gnb-body .gnb-menu .menu-wrap .gnb-main-trigger { padding: 0 var(--krds-padding-6); white-space: nowrap; }
+
+/* 아이콘+텍스트 text 버튼: 아이콘 뒤 4px (Figma button_text gap) — KRDS는 inline-block이라 gap 미적용 */
+:where(.krds-btn.text:not(.icon)) > .svg-icon:where(:first-child:not(.right)) { margin-right: var(--krds-gap-2); }
+
+/* 텍스트 뒤 아이콘 간격 — .icon-end(aihub-common.js가 부여): 일반 아이콘 8px, 화살표(.right)는 글리프 여백이 있어 4px, 작은 버튼 4px */
+.krds-btn.icon-end:not(.icon):not(.text):not(.link) { gap: var(--krds-gap-3); }
+.krds-btn.icon-end.icon-end:is(.xsmall, .small):not(.text):not(.link):not(.icon), .krds-btn.icon-end:not(.icon):not(.text):not(.link):has(> .svg-icon.right) { gap: var(--krds-gap-2); }
+.krds-btn.icon-end:is(.text, .link):not(.icon) > .svg-icon { margin-right: 0; margin-left: var(--krds-gap-3); }
+.krds-btn.icon-end:is(.text, .link):not(.icon) > .svg-icon.right { margin-left: var(--krds-gap-2); }
