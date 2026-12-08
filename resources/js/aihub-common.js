@@ -426,6 +426,70 @@
     }, true);
   }
 
+
+  // 공지 팝업(#modal-notice): 슬라이드 2개 이상이면 컨트롤 · 오늘 하루 보지 않기 · ESC/닫기
+  function noticePopup() {
+    var m = document.getElementById('modal-notice');
+    if (!m) return;
+    var KEY = 'aihub-notice-hide:' + m.id;
+    var d = new Date(), today = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+    if (/[?&]reset/.test(location.search)) localStorage.removeItem(KEY);
+    // 오늘 이미 닫기로 한 팝업은 열지 않음
+    if (localStorage.getItem(KEY) === String(today)) { m.removeAttribute('data-auto-open'); return; }
+
+    var chk = m.querySelector('#notice-today');
+    function save() { if (chk && chk.checked) localStorage.setItem(KEY, String(today)); }
+    function close() { save(); if (m.classList.contains('in') && typeof krds_modal !== 'undefined') krds_modal.closeModal(m.id); }
+    m.querySelectorAll('.close-modal').forEach(function (b) { b.addEventListener('click', save, true); });
+    // ESC: 키트는 팝업 안에 초점이 있을 때만 닫으므로 직접 처리 (오늘 하루 보지 않기 반영 후 닫기)
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' && e.key !== 'Esc') return;
+      if (!m.classList.contains('in')) return;
+      e.stopPropagation();
+      close();
+    }, true);
+    // 초점 순환: 숨은 슬라이드(inert)를 건너뛰고 보이는 요소만 순환
+    m.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var list = [].slice.call(m.querySelectorAll('a, button, input')).filter(function (el) { return !el.closest('[inert]') && el.offsetParent !== null; });
+      if (!list.length) return;
+      var first = list[0], last = list[list.length - 1], cur = document.activeElement;
+      if (e.shiftKey && cur === first) { e.preventDefault(); e.stopPropagation(); last.focus(); }
+      else if (!e.shiftKey && cur === last) { e.preventDefault(); e.stopPropagation(); first.focus(); }
+    }, true);
+
+    var slides = [].slice.call(m.querySelectorAll('.notice-slide'));
+    var ctrl = m.querySelector('.notice-ctrl');
+    if (slides.length < 2 || !ctrl) return;
+    var track = m.querySelector('.notice-track'), cur = m.querySelector('.notice-num .cur');
+    var toggle = ctrl.querySelector('.toggle'), idx = 0, timer = null;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var playing = !reduce, hold = false;
+
+    function show(i) {
+      idx = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + idx * 100 + '%)';
+      slides.forEach(function (s, n) { if (n === idx) { s.removeAttribute('inert'); s.removeAttribute('aria-hidden'); } else { s.setAttribute('inert', ''); s.setAttribute('aria-hidden', 'true'); } });
+      cur.textContent = idx + 1;
+    }
+    function tick() { clearInterval(timer); timer = null; if (playing && !hold) timer = setInterval(function () { show(idx + 1); }, 5000); }
+    function setPlaying(on) {
+      playing = on;
+      toggle.classList.toggle('is-paused', !on);
+      toggle.setAttribute('aria-label', on ? '자동 전환 정지' : '자동 전환 재생');
+      track.setAttribute('aria-live', on ? 'off' : 'polite');
+      tick();
+    }
+    ctrl.querySelector('.prev').addEventListener('click', function () { show(idx - 1); });
+    ctrl.querySelector('.next').addEventListener('click', function () { show(idx + 1); });
+    toggle.addEventListener('click', function () { setPlaying(!playing); });
+    // 마우스를 올리거나 초점이 있는 동안에는 전환하지 않음
+    ['mouseenter', 'focusin'].forEach(function (t) { m.querySelector('.notice-view').addEventListener(t, function () { hold = true; tick(); }); });
+    ['mouseleave', 'focusout'].forEach(function (t) { m.querySelector('.notice-view').addEventListener(t, function () { hold = false; tick(); }); });
+    show(0);
+    setPlaying(playing);
+  }
+
   // 필터 레이어 적용된 필터 줄: 한 줄을 넘칠 때만 펼침 버튼 노출, 누르면 전체 줄바꿈
   function filterTagsMore() {
     document.querySelectorAll('.find-sheet-applied.has-tags').forEach(function (wrap) {
@@ -470,6 +534,7 @@
     timerExtend();
     relatedSite();
     passwordToggle();
+    noticePopup();
     autoOpenModal();
     enableOnInput();
     checkAll();

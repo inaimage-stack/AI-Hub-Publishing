@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공지 팝업 | AI Hub</title>
+<!-- ATD-USER-COMM-008 -->
+<link rel="stylesheet" href="../../resources/css/krds/common.css">
+<link rel="stylesheet" href="../../resources/css/krds/component.css">
+<link rel="stylesheet" href="../../resources/css/aihub-tokens.css">
+<link rel="stylesheet" href="../../resources/css/motion.css">
+<link rel="stylesheet" href="../../resources/css/aihub.css">
+<link rel="stylesheet" href="../../resources/css/aihub-icons.css">
+<link rel="stylesheet" href="../../resources/css/components.css">
+<link rel="stylesheet" href="../../resources/css/main.css">
+</head>
+<body>
+<div id="wrap">
+
+<!-- 건너뛰기 -->
+<div id="krds-skip-link"><a href="#container">본문 바로가기</a></div>
+
+<!-- 공식 누리집 -->
+<div id="krds-masthead" role="region" aria-label="공식 누리집 안내">
+	<div class="toggle-wrap">
+		<div class="toggle-head">
+			<div class="inner">
+				<span class="nuri-txt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- 헤더 -->
+<header id="krds-header">
+	<div class="header-in">
+		<div class="header-container">
+			<div class="inner">
+				<div class="header-branding">
+					<h2 class="logo"><a href="../main/ATD-USER-MAIN-001.html"><span class="sr-only">AI Hub</span></a></h2>
+					<div class="header-actions">
+						<button type="button" class="btn-navi sch open-modal" data-target="sch-layer" aria-haspopup="dialog" title="통합검색 레이어 열기">검색</button>
+						<a href="../memb/ATD-USER-MEMB-001.html" class="btn-navi login">로그인</a>
+						<a href="../memb/ATD-USER-MEMB-004.html" class="btn-navi join">회원가입</a>
+						<button type="button" class="btn-navi all" aria-controls="mobile-nav">전체메뉴</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- 메인메뉴 : PC -->
+		<nav class="krds-main-menu">
+			<div class="inner">
+				<ul class="gnb-menu">
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">데이터 찾기</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">데이터 찾기
+											<a href="../find/ATD-USER-FIND-001.html" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (데이터 찾기)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="../find/ATD-USER-FIND-001.html">데이터 찾기</a></li>
+											<li><a href="../find/ATD-USER-FIND-002.html">데이터 패키지</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">리더보드</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">리더보드
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (리더보드)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">리더보드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">개발지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">개발지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (개발지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">API 가이드</a></li>
+											<li><a href="#">외부 데이터 플랫폼</a></li>
+											<li><a href="#">저작권 조회</a></li>
+											<li><a href="#">AI 데이터 거래소</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">이용안내</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">이용안내
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (이용안내)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">AI Hub 소개</a></li>
+											<li><a href="#">안심존 안내</a></li>
+											<li><a href="#">데이터 이용정책</a></li>
+											<li><a href="#">연락처 안내</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">고객지원</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">고객지원
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (고객지원)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">FAQ</a></li>
+											<li><a href="#">문의하기</a></li>
+											<li><a href="#">민원접수</a></li>
+											<li><a href="#">데이터 후보 등록신청</a></li>
+											<li><a href="#">성과조사</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+					<li>
+						<button type="button" class="gnb-main-trigger" data-trigger="gnb">커뮤니티</button>
+						<div class="gnb-toggle-wrap">
+							<div class="gnb-main-list">
+								<div class="gnb-sub-list single-list">
+									<div class="gnb-sub-content">
+										<h2 class="sub-title">커뮤니티
+											<a href="#" class="krds-btn link basic small"><span class="underline">바로가기</span><span class="sr-only"> (커뮤니티)</span><i class="svg-icon ico-angle right"></i></a>
+										</h2>
+										<ul>
+											<li><a href="#">공지사항</a></li>
+											<li><a href="#">이벤트</a></li>
+											<li><a href="#">사업공고</a></li>
+											<li><a href="#">활용사례</a></li>
+											<li><a href="#">품질가이드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</div>
+
+	<!-- 메인메뉴 : 모바일 -->
+	<div id="mobile-nav" class="krds-main-menu-mobile">
+		<div class="gnb-wrap">
+			<div class="gnb-header">
+				<div class="gnb-login">
+					<a href="../memb/ATD-USER-MEMB-001.html" class="krds-btn large text"><i class="svg-icon ico-log"></i> 로그인</a>
+					<a href="../memb/ATD-USER-MEMB-004.html" class="krds-btn large text"><i class="svg-icon ico-join"></i> 회원가입</a>
+				</div>
+			</div>
+			<div class="gnb-body">
+				<div class="gnb-menu">
+					<div class="menu-wrap">
+						<ul>
+							<li><a href="#mGnb-anchor1" class="gnb-main-trigger">데이터 찾기</a></li>
+							<li><a href="#mGnb-anchor2" class="gnb-main-trigger">리더보드</a></li>
+							<li><a href="#mGnb-anchor3" class="gnb-main-trigger">개발지원</a></li>
+							<li><a href="#mGnb-anchor4" class="gnb-main-trigger">이용안내</a></li>
+							<li><a href="#mGnb-anchor5" class="gnb-main-trigger">고객지원</a></li>
+							<li><a href="#mGnb-anchor6" class="gnb-main-trigger">커뮤니티</a></li>
+						</ul>
+					</div>
+					<div class="submenu-wrap">
+						<div class="gnb-sub-list" id="mGnb-anchor1">
+							<h2 class="sub-title">데이터 찾기</h2>
+							<ul>
+								<li><a href="../find/ATD-USER-FIND-001.html" class="gnb-sub-trigger">데이터 찾기</a></li>
+								<li><a href="../find/ATD-USER-FIND-002.html" class="gnb-sub-trigger">데이터 패키지</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor2">
+							<h2 class="sub-title">리더보드</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">리더보드</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor3">
+							<h2 class="sub-title">개발지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">API 가이드</a></li>
+								<li><a href="#" class="gnb-sub-trigger">외부 데이터 플랫폼</a></li>
+								<li><a href="#" class="gnb-sub-trigger">저작권 조회</a></li>
+								<li><a href="#" class="gnb-sub-trigger">AI 데이터 거래소</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor4">
+							<h2 class="sub-title">이용안내</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">AI Hub 소개</a></li>
+								<li><a href="#" class="gnb-sub-trigger">안심존 안내</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 이용정책</a></li>
+								<li><a href="#" class="gnb-sub-trigger">연락처 안내</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor5">
+							<h2 class="sub-title">고객지원</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">FAQ</a></li>
+								<li><a href="#" class="gnb-sub-trigger">문의하기</a></li>
+								<li><a href="#" class="gnb-sub-trigger">민원접수</a></li>
+								<li><a href="#" class="gnb-sub-trigger">데이터 후보 등록신청</a></li>
+								<li><a href="#" class="gnb-sub-trigger">성과조사</a></li>
+							</ul>
+						</div>
+						<div class="gnb-sub-list" id="mGnb-anchor6">
+							<h2 class="sub-title">커뮤니티</h2>
+							<ul>
+								<li><a href="#" class="gnb-sub-trigger">공지사항</a></li>
+								<li><a href="#" class="gnb-sub-trigger">이벤트</a></li>
+								<li><a href="#" class="gnb-sub-trigger">사업공고</a></li>
+								<li><a href="#" class="gnb-sub-trigger">활용사례</a></li>
+								<li><a href="#" class="gnb-sub-trigger">품질가이드</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="gnb-bottom">
+					<a href="#" class="krds-btn medium text">이용약관 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">개인정보처리방침 <i class="svg-icon ico-angle right"></i></a>
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+			</div>
+			<button type="button" class="krds-btn medium icon" id="close-nav">
+				<span class="sr-only">전체메뉴 닫기</span>
+				<i class="svg-icon ico-popup-close"></i>
+			</button>
+		</div>
+	</div>
+</header>
+
+<!-- 본문 -->
+<main id="container" class="main-page">
+
+	<!-- 1. 상단: 소개·수치·분야·바로가기 + 지금 많이 찾는 데이터 -->
+	<section class="main-sec main-hero" aria-labelledby="main-tit">
+		<div class="inner">
+			<div class="hero-col reveal-stagger">
+				<div class="hero-banner">
+					<p class="eyebrow">AI 혁신을 연결하는 데이터 플랫폼</p>
+					<h1 id="main-tit">AI 허브의 데이터를<br>분야와 유형으로 찾아보십시오</h1>
+					<p class="lead">아이디어가 기술이 되고, 데이터가 가능성이 되는 곳.<br class="pc-br"> AI 허브의 고품질 데이터로 새로운 AI를 만들어 보십시오.</p>
+				</div>
+
+				<dl class="hero-stats">
+					<div><dt>AI 학습용 데이터</dt><dd><strong data-roll="977">977</strong>건</dd></div>
+					<div><dt>데이터 분야</dt><dd><strong data-roll="14">14</strong>개</dd></div>
+					<div><dt>데이터패키지</dt><dd><strong data-roll="6">6</strong>건</dd></div>
+				</dl>
+
+				<div class="hero-fields">
+					<h2 class="sub-tit">분야별로 바로 보기</h2>
+					<!-- 분야 태그: 누르면 데이터 찾기(해당 분야)로 이동 -->
+					<div class="krds-tag-wrap large">
+						<a href="#" class="krds-btn-tag link">한국어 191</a>
+						<a href="#" class="krds-btn-tag link">영상이미지·멀티모달 191</a>
+						<a href="#" class="krds-btn-tag link">로봇·피지컬AI 19</a>
+						<a href="#" class="krds-btn-tag link">헬스케어 132</a>
+						<a href="#" class="krds-btn-tag link">교통물류 113</a>
+						<a href="#" class="krds-btn-tag link">재난안전환경 121</a>
+						<a href="#" class="krds-btn-tag link">농축수산 98</a>
+						<a href="#" class="krds-btn-tag link">문화관광 36</a>
+						<a href="#" class="krds-btn-tag link">스포츠 15</a>
+						<a href="#" class="krds-btn-tag link">교육 23</a>
+						<a href="#" class="krds-btn-tag link">제조 17</a>
+						<a href="#" class="krds-btn-tag link">지식재산 11</a>
+						<a href="#" class="krds-btn-tag link">법률 12</a>
+						<a href="#" class="krds-btn-tag link">금융 7</a>
+					</div>
+				</div>
+
+				<div class="hero-links">
+					<ul class="quick-links">
+						<li><a href="#"><i class="ico find" aria-hidden="true"></i>데이터 찾기</a></li>
+						<li><a href="#"><i class="ico package" aria-hidden="true"></i>데이터 패키지</a></li>
+						<li><a href="#"><i class="ico safezone" aria-hidden="true"></i>안심존 안내</a></li>
+						<li><a href="#"><i class="ico api" aria-hidden="true"></i>API 가이드</a></li>
+					</ul>
+					<p class="first-guide"><i class="ico help" aria-hidden="true"></i>데이터 이용이 처음이십니까? <a href="#" class="krds-btn text small">이용방법 알아보기<i class="svg-icon ico-angle right"></i></a></p>
+				</div>
+			</div>
+
+			<section class="pop-panel reveal reveal-seq-2" aria-labelledby="pop-tit">
+				<div class="sec-head">
+					<h2 id="pop-tit" class="panel-tit">지금 많이 찾는 데이터</h2>
+					<a href="#" class="krds-btn text medium more">전체보기<span class="sr-only"> (지금 많이 찾는 데이터)</span><i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<div class="krds-tab-area layer">
+					<div class="tab line full">
+						<ul role="tablist">
+							<li id="pop-tab-1" role="tab" aria-selected="true" aria-controls="pop-panel-1" class="active"><button type="button" class="btn-tab">인기 데이터</button></li>
+							<li id="pop-tab-2" role="tab" aria-selected="false" aria-controls="pop-panel-2"><button type="button" class="btn-tab">다운로드 많은 데이터</button></li>
+							<li id="pop-tab-3" role="tab" aria-selected="false" aria-controls="pop-panel-3"><button type="button" class="btn-tab">신규 데이터</button></li>
+						</ul>
+					</div>
+					<div class="tab-conts-wrap">
+						<section id="pop-panel-1" aria-labelledby="pop-tab-1" class="tab-conts active">
+							<h3 class="sr-only">인기 데이터</h3>
+							<div class="carousel" data-carousel="pop-1" data-stagger>
+								<div class="carousel-track">
+									<ol class="rank-list carousel-page">
+								<li>
+									<span class="rank top">1</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong class="key">558,115</strong></li>
+											<li>다운로드 <strong>3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">2</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong class="key">165,339</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">3</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong class="key">156,024</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">4</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong class="key">133,734</strong></li>
+											<li>다운로드 <strong>7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">5</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong class="key">127,355</strong></li>
+											<li>다운로드 <strong>2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+									<ol class="rank-list carousel-page" start="6">
+								<li>
+									<span class="rank">6</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong class="key">558,115</strong></li>
+											<li>다운로드 <strong>3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">7</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong class="key">165,339</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">8</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong class="key">156,024</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">9</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong class="key">133,734</strong></li>
+											<li>다운로드 <strong>7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">10</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong class="key">127,355</strong></li>
+											<li>다운로드 <strong>2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+								</div>
+			<div class="main-pager" data-pager="pop-1">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">인기 데이터 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">인기 데이터 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">인기 데이터 2번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">인기 데이터 다음</span></button>
+			</div>
+							</div>
+						</section>
+						<section id="pop-panel-2" aria-labelledby="pop-tab-2" class="tab-conts">
+							<h3 class="sr-only">다운로드 많은 데이터</h3>
+							<div class="carousel" data-carousel="pop-2" data-stagger>
+								<div class="carousel-track">
+									<ol class="rank-list carousel-page">
+								<li>
+									<span class="rank top">1</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong>558,115</strong></li>
+											<li>다운로드 <strong class="key">3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">2</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong>165,339</strong></li>
+											<li>다운로드 <strong class="key">15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">3</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong>156,024</strong></li>
+											<li>다운로드 <strong class="key">15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">4</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong>133,734</strong></li>
+											<li>다운로드 <strong class="key">7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">5</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong>127,355</strong></li>
+											<li>다운로드 <strong class="key">2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+									<ol class="rank-list carousel-page" start="6">
+								<li>
+									<span class="rank">6</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong>558,115</strong></li>
+											<li>다운로드 <strong class="key">3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">7</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong>165,339</strong></li>
+											<li>다운로드 <strong class="key">15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">8</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong>156,024</strong></li>
+											<li>다운로드 <strong class="key">15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">9</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong>133,734</strong></li>
+											<li>다운로드 <strong class="key">7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">10</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong>127,355</strong></li>
+											<li>다운로드 <strong class="key">2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+								</div>
+			<div class="main-pager" data-pager="pop-2">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">다운로드 많은 데이터 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">다운로드 많은 데이터 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">다운로드 많은 데이터 2번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">다운로드 많은 데이터 다음</span></button>
+			</div>
+							</div>
+						</section>
+						<section id="pop-panel-3" aria-labelledby="pop-tab-3" class="tab-conts">
+							<h3 class="sr-only">신규 데이터</h3>
+							<div class="carousel" data-carousel="pop-3" data-stagger>
+								<div class="carousel-track">
+									<ol class="rank-list carousel-page">
+								<li>
+									<span class="rank top">1</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong>558,115</strong></li>
+											<li>다운로드 <strong>3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">2</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong>165,339</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank top">3</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong>156,024</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">4</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong>133,734</strong></li>
+											<li>다운로드 <strong>7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">5</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong>127,355</strong></li>
+											<li>다운로드 <strong>2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+									<ol class="rank-list carousel-page" start="6">
+								<li>
+									<span class="rank">6</span>
+									<div class="data-txt">
+										<a href="#" class="tit">딥페이크 변조 영상</a>
+										<p class="desc">신경망 기반의 변조 알고리즘을 통해 생성된 변조 영상(딥페이크)을 탐지·검출하는 AI 기술 개발을 위해 다양한 탐지 방해의 가능성을 고려하여 학습용 변조영상 데이터 구축</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">영상이미지·멀티모달</span></li>
+											<li>2020</li>
+											<li>2.7TB</li>
+											<li>조회 <strong>558,115</strong></li>
+											<li>다운로드 <strong>3,980</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">7</span>
+									<div class="data-txt">
+										<a href="#" class="tit">감성 대화 말뭉치</a>
+										<p class="desc">크라우드 소싱 수행으로 일반인 1,500명을 대상으로 하여 음성 15,700문장 및</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2020</li>
+											<li>20.4MB</li>
+											<li>조회 <strong>165,339</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">8</span>
+									<div class="data-txt">
+										<a href="#" class="tit">한국어 음성</a>
+										<p class="desc">대화형 음성 인식 성능 개선을 위한 음향 모델용 한국어 자유 발화 음성 데이터</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">한국어</span></li>
+											<li>2018</li>
+											<li>72GB</li>
+											<li>조회 <strong>156,024</strong></li>
+											<li>다운로드 <strong>15,272</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">9</span>
+									<div class="data-txt">
+										<a href="#" class="tit">OCR 데이터(금융 및 물류)</a>
+										<p class="desc">금융과 물류 산업에서 많이 활용되는 서식 기반의 문서들을 인공지능이 자동으로</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">금융</span></li>
+											<li>2022</li>
+											<li>164.4GB</li>
+											<li>조회 <strong>133,734</strong></li>
+											<li>다운로드 <strong>7,163</strong></li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<span class="rank">10</span>
+									<div class="data-txt">
+										<a href="#" class="tit">금융, 법률 문서 기계독해 데이터</a>
+										<p class="desc">금융, 법률(ODT, HWP, PDF, 등) 포함, 다양한 영역의 복합데이터(텍스트,</p>
+										<ul class="meta">
+											<li><span class="krds-badge bg-light-primary">법률</span></li>
+											<li>2022</li>
+											<li>125.9MB</li>
+											<li>조회 <strong>127,355</strong></li>
+											<li>다운로드 <strong>2,728</strong></li>
+										</ul>
+									</div>
+								</li>
+									</ol>
+								</div>
+			<div class="main-pager" data-pager="pop-3">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">신규 데이터 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">신규 데이터 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">신규 데이터 2번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">신규 데이터 다음</span></button>
+			</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</section>
+		</div>
+	</section>
+	<!-- 2. 데이터 패키지 (배경·카드 색은 확정색) -->
+	<section class="main-sec main-pkg" aria-labelledby="pkg-tit">
+		<div class="inner">
+			<div class="sec-head reveal">
+				<h2 id="pkg-tit">데이터 패키지</h2>
+				<a href="#" class="krds-btn text medium more inverse">전체보기<span class="sr-only"> (데이터 패키지)</span><i class="svg-icon ico-angle right"></i></a>
+			</div>
+			<p class="sec-desc reveal">다수의 이용자가 함께 다운로드 받아 활용하는 데이터들을 묶어 편하게 다운로드 받을 수 있도록 제공하는 맞춤형 서비스입니다.</p>
+			<div class="carousel" data-carousel="pkg" data-drag>
+				<ul class="carousel-track pkg-list reveal-stagger">
+					<li class="pkg-card">
+						<a href="#">
+							<p class="pkg-count"><strong data-roll="8">8</strong>개 데이터셋 묶음</p>
+							<div class="pkg-body">
+								<p class="cat">문화관광 · 이미지·텍스트</p>
+								<p class="tit">요약, 기계독해를 위한 말뭉치 데이터</p>
+								<ul class="sets">
+									<li><span class="name">국내 여행로그 데이터 (수도권)</span><span class="year">2022</span></li>
+									<li><span class="name">국내 여행로그 데이터 (서부권)</span><span class="year">2022</span></li>
+									<li><span class="name">국내 여행로그 데이터 (동부권)</span><span class="year">2022</span></li>
+								</ul>
+								<p class="etc">외 5개 데이터셋</p>
+								<dl class="pkg-spec"><div><dt>용량</dt><dd>2.3TB</dd></div><div><dt>다운로드</dt><dd>90</dd></div></dl>
+							</div>
+						</a>
+					</li>
+					<li class="pkg-card">
+						<a href="#">
+							<p class="pkg-count"><strong data-roll="7">7</strong>개 데이터셋 묶음</p>
+							<div class="pkg-body">
+								<p class="cat">한국어·텍스트</p>
+								<p class="tit">한-다국어 번역 말뭉치</p>
+								<ul class="sets">
+									<li><span class="name">한국어-중국어 번역 말뭉치(사회과학)</span><span class="year">2022</span></li>
+									<li><span class="name">한국어-영어 번역 말뭉치(기술과학)</span><span class="year">2022</span></li>
+									<li><span class="name">한국어-중국어 번역 말뭉치(기술과학)</span><span class="year">2022</span></li>
+								</ul>
+								<p class="etc">외 5개 데이터셋</p>
+								<dl class="pkg-spec"><div><dt>용량</dt><dd>2.5GB</dd></div><div><dt>다운로드</dt><dd>614</dd></div></dl>
+							</div>
+						</a>
+					</li>
+					<li class="pkg-card">
+						<a href="#">
+							<p class="pkg-count"><strong data-roll="12">12</strong>개 데이터셋 묶음</p>
+							<div class="pkg-body">
+								<p class="cat">한국어·텍스트</p>
+								<p class="tit">한-영 번역 말뭉치</p>
+								<ul class="sets">
+									<li><span class="name">한국어-다국어 번역 말뭉치 (인문학)</span><span class="year">2022</span></li>
+									<li><span class="name">한국어-영어 번역 말뭉치(기술과학)</span><span class="year">2022</span></li>
+									<li><span class="name">방송콘텐츠 한국어-영어 번역 말뭉치</span><span class="year">2022</span></li>
+								</ul>
+								<p class="etc">외 5개 데이터셋</p>
+								<dl class="pkg-spec"><div><dt>용량</dt><dd>8.2GB</dd></div><div><dt>다운로드</dt><dd>1,022</dd></div></dl>
+							</div>
+						</a>
+					</li>
+				</ul>
+			<div class="main-pager" data-pager="pkg">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">데이터 패키지 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">데이터 패키지 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">데이터 패키지 2번째 묶음</span></button><button type="button" class="dot" data-pager-dot="2"><span class="sr-only">데이터 패키지 3번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">데이터 패키지 다음</span></button>
+			</div>
+			</div>
+		</div>
+	</section>
+	<!-- 3. 분야별 신규 데이터: 칩으로 분야 선택 → 목록 갱신 (예시 목록은 같은 데이터 반복) -->
+	<section class="main-sec main-new" aria-labelledby="new-tit">
+		<div class="inner">
+			<div class="sec-head reveal">
+				<h2 id="new-tit">분야별 신규 데이터</h2>
+				<a href="#" class="krds-btn text medium more">전체보기<span class="sr-only"> (분야별 신규 데이터)</span><i class="svg-icon ico-angle right"></i></a>
+			</div>
+			<p class="sec-desc reveal">분야를 선택하면 그 분야에서 최근 개방된 AI 학습용 데이터를 최신순으로 보여 드립니다.</p>
+			<fieldset class="field-chips reveal">
+				<legend>분야 선택</legend>
+				<div class="krds-check-area chip-row">
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-0" checked><label class="krds-form-chip-outline" for="new-field-0">전체 977</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-1"><label class="krds-form-chip-outline" for="new-field-1">한국어 191</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-2"><label class="krds-form-chip-outline" for="new-field-2">영상이미지·멀티모달 191</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-3"><label class="krds-form-chip-outline" for="new-field-3">로봇·피지컬AI 19</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-4"><label class="krds-form-chip-outline" for="new-field-4">헬스케어 132</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-5"><label class="krds-form-chip-outline" for="new-field-5">교통물류 113</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-6"><label class="krds-form-chip-outline" for="new-field-6">재난안전환경 121</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-7"><label class="krds-form-chip-outline" for="new-field-7">농축수산 98</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-8"><label class="krds-form-chip-outline" for="new-field-8">문화관광 36</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-9"><label class="krds-form-chip-outline" for="new-field-9">스포츠 15</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-10"><label class="krds-form-chip-outline" for="new-field-10">교육 23</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-11"><label class="krds-form-chip-outline" for="new-field-11">제조 17</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-12"><label class="krds-form-chip-outline" for="new-field-12">지식재산 11</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-13"><label class="krds-form-chip-outline" for="new-field-13">법률 12</label></div>
+					<div class="krds-form-chip"><input type="radio" class="radio" name="new-field" id="new-field-14"><label class="krds-form-chip-outline" for="new-field-14">금융 7</label></div>
+				</div>
+			</fieldset>
+			<div class="carousel reveal" data-carousel="new" data-stagger>
+				<div class="carousel-track" aria-live="polite">
+					<ul class="new-list carousel-page">
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+					</ul>
+					<ul class="new-list carousel-page">
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+					</ul>
+					<ul class="new-list carousel-page">
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+					</ul>
+					<ul class="new-list carousel-page">
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+					</ul>
+					<ul class="new-list carousel-page">
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+						<li>
+							<div class="data-txt">
+								<a href="#" class="tit">네일 및 페디큐어 데이터</a>
+								<p class="desc">네일·페디큐어 가상 피팅 및 큐레이션 서비스 구현을 위해 손·발 3D모델링 데이터와 네일·페디큐어 디자인 데이터를 구축한 초거대 AI 학습용 데이터셋</p>
+								<ul class="meta">
+									<li><span class="krds-badge bg-light-primary">헬스케어</span></li>
+									<li>2025</li>
+									<li>228.3GB</li>
+								</ul>
+							</div>
+							<div class="row-acts">
+								<a href="#" class="round-btn down"><span class="sr-only">네일 및 페디큐어 데이터 다운로드</span></a>
+								<a href="#" class="round-btn view"><span class="sr-only">네일 및 페디큐어 데이터 상세보기</span></a>
+							</div>
+						</li>
+					</ul>
+				</div>
+			<div class="main-pager" data-pager="new">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">분야별 신규 데이터 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">분야별 신규 데이터 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">분야별 신규 데이터 2번째 묶음</span></button><button type="button" class="dot" data-pager-dot="2"><span class="sr-only">분야별 신규 데이터 3번째 묶음</span></button><button type="button" class="dot" data-pager-dot="3"><span class="sr-only">분야별 신규 데이터 4번째 묶음</span></button><button type="button" class="dot" data-pager-dot="4"><span class="sr-only">분야별 신규 데이터 5번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">분야별 신규 데이터 다음</span></button>
+			</div>
+			</div>
+		</div>
+	</section>
+	<!-- 4. 데이터가 만드는 새로운 가능성 (활용 사례) -->
+	<section class="main-sec main-use" aria-labelledby="use-tit">
+		<div class="inner">
+			<div class="sec-head reveal">
+				<h2 id="use-tit">데이터가 만드는 새로운 가능성</h2>
+				<a href="#" class="krds-btn text medium more">전체보기<span class="sr-only"> (활용 사례)</span><i class="svg-icon ico-angle right"></i></a>
+			</div>
+			<p class="sec-desc reveal">AI 허브 데이터로 만든 성과와, 그 성과에 쓰인 데이터를 함께 확인하십시오.</p>
+			<div class="carousel" data-carousel="use" data-drag>
+				<ul class="carousel-track use-list reveal-stagger">
+					<li class="use-card">
+						<div class="thumb"><img src="../../resources/img/main/usecase-01.jpg" alt="서버실 모니터 앞에서 뇌 영상을 확인하는 연구진" draggable="false"></div>
+						<div class="use-body">
+							<p class="org">FAST팀(고려대학교)</p>
+							<p class="tit"><a href="#" class="card-link">여러 신호를 하나로 읽는 AI, 뇌졸중을 조기에 감지하다</a></p>
+							<div class="used-sets">
+								<p class="cap">사용된 데이터셋 3건</p>
+								<ul>
+									<li><span class="name">구음장애 음성인식 데이터</span><span class="year">2021</span></li>
+									<li><span class="name">한국인 안면 이미지 데이터</span><span class="year">2021</span></li>
+								</ul>
+							</div>
+							<div class="use-foot">
+								<dl class="spec"><div><dt>갱신</dt><dd>2026.03</dd></div><div><dt>유형</dt><dd>46,734</dd></div></dl>
+								<span class="krds-btn text small detail" aria-hidden="true"><span class="txt">자세히보기</span><i class="svg-icon ico-angle right"></i></span>
+							</div>
+						</div>
+					</li>
+					<li class="use-card">
+						<div class="thumb"><img src="../../resources/img/main/usecase-02.jpg" alt="위에서 내려다본 도로와 차량" draggable="false"></div>
+						<div class="use-body">
+							<p class="org">큐빅웨어</p>
+							<p class="tit"><a href="#" class="card-link">도로 위 질서를 지키는 CCTV 기반 차량 법규 위반 판별 AI</a></p>
+							<div class="used-sets">
+								<p class="cap">사용된 데이터셋 1건</p>
+								<ul>
+									<li><span class="name">국도 CCTV 영상을 통한 비정상주행 판별 데이터</span><span class="year">2021</span></li>
+								</ul>
+							</div>
+							<div class="use-foot">
+								<dl class="spec"><div><dt>갱신</dt><dd>2025.12</dd></div><div><dt>유형</dt><dd>982</dd></div></dl>
+								<span class="krds-btn text small detail" aria-hidden="true"><span class="txt">자세히보기</span><i class="svg-icon ico-angle right"></i></span>
+							</div>
+						</div>
+					</li>
+					<li class="use-card">
+						<div class="thumb"><img src="../../resources/img/main/usecase-03.jpg" alt="데이터 처리에 사용되는 서버와 네트워크 장비" draggable="false"></div>
+						<div class="use-body">
+							<p class="org">써로마인드</p>
+							<p class="tit"><a href="#" class="card-link">지식 활용력을 높이는 RAG 특화 LLM</a></p>
+							<div class="used-sets">
+								<p class="cap">사용된 데이터셋 1건</p>
+								<ul>
+									<li><span class="name">금융·법률 문서 기계독해 데이터</span><span class="year">2021</span></li>
+								</ul>
+							</div>
+							<div class="use-foot">
+								<dl class="spec"><div><dt>갱신</dt><dd>2026.03</dd></div><div><dt>유형</dt><dd>46,734</dd></div></dl>
+								<span class="krds-btn text small detail" aria-hidden="true"><span class="txt">자세히보기</span><i class="svg-icon ico-angle right"></i></span>
+							</div>
+						</div>
+					</li>
+					<li class="use-card">
+						<div class="thumb"><img src="../../resources/img/main/usecase-04.jpg" alt="판에 담긴 계란" draggable="false"></div>
+						<div class="use-body">
+							<p class="org">한밭아이오티</p>
+							<p class="tit"><a href="#" class="card-link">계란 이미지를 읽는 AI, 품질평가를 자동화하다</a></p>
+							<div class="used-sets">
+								<p class="cap">사용된 데이터셋 1건</p>
+								<ul>
+									<li><span class="name">계란데이터</span><span class="year">2021</span></li>
+								</ul>
+							</div>
+							<div class="use-foot">
+								<dl class="spec"><div><dt>갱신</dt><dd>2026.03</dd></div><div><dt>유형</dt><dd>46,734</dd></div></dl>
+								<span class="krds-btn text small detail" aria-hidden="true"><span class="txt">자세히보기</span><i class="svg-icon ico-angle right"></i></span>
+							</div>
+						</div>
+					</li>
+					<li class="use-card">
+						<div class="thumb"><img src="../../resources/img/main/usecase-05.jpg" alt="보행 동영상을 촬영하는 의료 장비" draggable="false"></div>
+						<div class="use-body">
+							<p class="org">경기대학교</p>
+							<p class="tit"><a href="#" class="card-link">데이터 기반 의료 AI, 임상 진단과 학술 성과를 동시에 달성</a></p>
+							<div class="used-sets">
+								<p class="cap">사용된 데이터셋 1건</p>
+								<ul>
+									<li><span class="name">족부질환 및 재활 경과 판단을 위한 보행 동영상 데이터</span><span class="year">2021</span></li>
+								</ul>
+							</div>
+							<div class="use-foot">
+								<dl class="spec"><div><dt>갱신</dt><dd>2026.03</dd></div><div><dt>유형</dt><dd>550</dd></div></dl>
+								<span class="krds-btn text small detail" aria-hidden="true"><span class="txt">자세히보기</span><i class="svg-icon ico-angle right"></i></span>
+							</div>
+						</div>
+					</li>
+				</ul>
+			<div class="main-pager" data-pager="use">
+				<button type="button" class="pager-btn prev" data-pager-prev disabled><span class="sr-only">활용 사례 이전</span></button>
+				<div class="pager-dots"><button type="button" class="dot active" data-pager-dot="0" aria-current="true"><span class="sr-only">활용 사례 1번째 묶음</span></button><button type="button" class="dot" data-pager-dot="1"><span class="sr-only">활용 사례 2번째 묶음</span></button></div>
+				<button type="button" class="pager-btn next" data-pager-next><span class="sr-only">활용 사례 다음</span></button>
+			</div>
+			</div>
+		</div>
+	</section>
+	<!-- 5. 리더보드 배너 -->
+	<section class="main-sec main-banner" aria-labelledby="lb-tit">
+		<div class="inner">
+			<div class="lb-box reveal">
+				<div class="lb-copy">
+					<h2 id="lb-tit">K-AI Leaderboard <span class="krds-badge bg-light-primary">시범운영</span></h2>
+					<p>대한민국 AI의 가능성, 함께 평가하고 더 높이 도약하십시오.</p>
+				</div>
+				<img class="lb-graph" src="../../resources/img/main/leaderboard-graph.svg" alt="">
+				<a href="#" class="krds-btn primary medium">리더보드 알아보기</a>
+			</div>
+		</div>
+	</section>
+	<!-- 6. 뉴스 · 자주 찾는 질문 -->
+	<section class="main-sec main-board" aria-label="뉴스와 자주 찾는 질문">
+		<div class="inner">
+			<section class="news reveal" aria-labelledby="news-tit">
+				<div class="sec-head">
+					<h2 id="news-tit">뉴스</h2>
+					<a href="#" class="krds-btn text medium more">전체보기<span class="sr-only"> (뉴스)</span><i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<div class="krds-tab-area layer">
+					<div class="tab line">
+						<ul role="tablist">
+							<li id="news-tab-1" role="tab" aria-selected="true" aria-controls="news-panel-1" class="active"><button type="button" class="btn-tab">사업공고</button></li>
+							<li id="news-tab-2" role="tab" aria-selected="false" aria-controls="news-panel-2"><button type="button" class="btn-tab">공지</button></li>
+							<li id="news-tab-3" role="tab" aria-selected="false" aria-controls="news-panel-3"><button type="button" class="btn-tab">품질가이드</button></li>
+						</ul>
+					</div>
+					<div class="tab-conts-wrap">
+						<section id="news-panel-1" aria-labelledby="news-tab-1" class="tab-conts active">
+							<h3 class="sr-only">사업공고</h3>
+							<ul class="news-list">
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2027년 AI 성능강화 데이터 구축 수요조사</span></a><span class="date">2026.11.09</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">NIA 미션·비전 아이디어 응모 설문조사</span></a><span class="date">2026.10.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 AI 허브 데이터 및 서비스 성과조사 실시</span></a><span class="date">2026.09.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">대학 부문 AI 학습용데이터 제공·등록 수요조사</span></a><span class="date">2026.09.04</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 초거대 AI 학습용 데이터 구축 사업 공모</span></a><span class="date">2026.08.18</span></li>
+							</ul>
+						</section>
+						<section id="news-panel-2" aria-labelledby="news-tab-2" class="tab-conts">
+							<h3 class="sr-only">공지</h3>
+							<ul class="news-list">
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2027년 AI 성능강화 데이터 구축 수요조사</span></a><span class="date">2026.11.09</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">NIA 미션·비전 아이디어 응모 설문조사</span></a><span class="date">2026.10.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 AI 허브 데이터 및 서비스 성과조사 실시</span></a><span class="date">2026.09.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">대학 부문 AI 학습용데이터 제공·등록 수요조사</span></a><span class="date">2026.09.04</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 초거대 AI 학습용 데이터 구축 사업 공모</span></a><span class="date">2026.08.18</span></li>
+							</ul>
+						</section>
+						<section id="news-panel-3" aria-labelledby="news-tab-3" class="tab-conts">
+							<h3 class="sr-only">품질가이드</h3>
+							<ul class="news-list">
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2027년 AI 성능강화 데이터 구축 수요조사</span></a><span class="date">2026.11.09</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">NIA 미션·비전 아이디어 응모 설문조사</span></a><span class="date">2026.10.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 AI 허브 데이터 및 서비스 성과조사 실시</span></a><span class="date">2026.09.21</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">대학 부문 AI 학습용데이터 제공·등록 수요조사</span></a><span class="date">2026.09.04</span></li>
+								<li><a href="#"><span class="krds-badge outline-primary">공고</span><span class="tit">2026년 초거대 AI 학습용 데이터 구축 사업 공모</span></a><span class="date">2026.08.18</span></li>
+							</ul>
+						</section>
+					</div>
+				</div>
+			</section>
+			<section class="faq reveal reveal-seq-2" aria-labelledby="faq-tit">
+				<div class="sec-head">
+					<h2 id="faq-tit">자주 찾는 질문</h2>
+					<a href="#" class="krds-btn text medium more">전체보기<span class="sr-only"> (자주 찾는 질문)</span><i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<ul class="faq-list">
+					<li><a href="#"><span class="q" aria-hidden="true">Q</span><span class="tit">기존 ‘외부기관 데이터’는 어디에서 확인할 수 있습니까?</span></a></li>
+					<li><a href="#"><span class="q" aria-hidden="true">Q</span><span class="tit">AI 허브 MCP는 무엇이며, 어떻게 이용합니까?</span></a></li>
+					<li><a href="#"><span class="q" aria-hidden="true">Q</span><span class="tit">보유하고 있는 AI 데이터를 공개하고 싶습니다.</span></a></li>
+					<li><a href="#"><span class="q" aria-hidden="true">Q</span><span class="tit">‘안심존’ 데이터는 어떻게 신청합니까?</span></a></li>
+					<li><a href="#"><span class="q" aria-hidden="true">Q</span><span class="tit">공개된 데이터 외에 추가자료를 받을 수 있습니까?</span></a></li>
+				</ul>
+			</section>
+		</div>
+	</section>
+
+		<!-- 공지 팝업 (메인 진입 시 자동 표시) -->
+</main>
+
+<!-- 탑버튼 -->
+<button type="button" class="page-top-button krds-tooltip" data-tooltip="페이지 상단으로 이동" aria-label="페이지 상단으로 이동"><i class="svg-icon ico-go-top" aria-hidden="true"></i></button>
+
+<!-- 푸터 -->
+<footer id="krds-footer">
+	<div class="foot-quick">
+		<div class="inner">
+			<button type="button" class="link" data-related-toggle aria-expanded="false" aria-controls="related-site" title="관련 누리집 열기">관련 누리집</button>
+		</div>
+	</div>
+	<div class="related-site" id="related-site" hidden>
+		<div class="inner">
+			<ul class="site-list">
+				<li><a href="https://www.msit.go.kr" target="_blank" rel="noopener" title="새 창 열림">과학기술정보통신부 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nia.or.kr" target="_blank" rel="noopener" title="새 창 열림">한국지능정보사회진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.nipa.kr" target="_blank" rel="noopener" title="새 창 열림">정보통신산업진흥원 <i class="svg-icon ico-go"></i></a></li>
+				<li><a href="https://www.etri.re.kr" target="_blank" rel="noopener" title="새 창 열림">한국전자통신연구원 <i class="svg-icon ico-go"></i></a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="inner">
+		<div class="f-logo"><span class="sr-only">AI Hub</span></div>
+		<div class="f-cnt">
+			<div class="f-info">
+				<p class="info-addr">(41068) 대구광역시 동구 첨단로 53 한국지능정보사회진흥원</p>
+				<ul class="info-cs">
+					<li><strong class="strong">대표전화</strong> <span class="span">02-6207-5972, 02-6207-5937 (월~금 09시-18시, 공휴일 제외)</span></li>
+					<li><strong class="strong">이메일</strong> <span class="span">aihub@aihub.kr</span></li>
+					<li><strong class="strong">개인정보보호 책임자</strong> <span class="span">양현수 안전경영관리단장</span></li>
+				</ul>
+			</div>
+			<div class="f-link">
+				<div class="link-go">
+					<a href="#" class="krds-btn medium text">다운로드 프로그램 설치 <i class="svg-icon ico-angle right"></i></a>
+				</div>
+				<div class="link-sns">
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">페이스북</span><i class="svg-icon ico-facebook"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">유튜브</span><i class="svg-icon ico-youtube"></i></a>
+					<a href="#" class="krds-btn xlarge icon border" target="_blank" title="새 창 열림"><span class="sr-only">네이버 블로그</span><i class="svg-icon ico-blog"></i></a>
+				</div>
+			</div>
+		</div>
+		<div class="f-btm">
+			<div class="f-btm-text">
+				<div class="f-menu">
+					<a href="#">이용약관</a>
+					<a href="#" class="point">개인정보처리방침</a>
+					<a href="#">사이트맵</a>
+				</div>
+				<p class="f-copy">©AI Hub. All rights reserved.</p>
+			</div>
+			<div class="krds-identifier">
+				<span class="logo nia"><span class="sr-only">한국지능정보사회진흥원</span></span>
+				<span class="ban-txt">이 누리집은 한국지능정보사회진흥원 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</footer>
+</div>
+
+<!-- 통합검색 레이어 (ATD-USER-COMM-001) -->
+<section id="sch-layer" class="krds-modal fade sch-layer" role="dialog" aria-modal="true" aria-labelledby="sch-layer-tit">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-conts">
+				<form class="sch-box" role="search" action="#">
+					<h2 class="sch-tit" id="sch-layer-tit"><label for="sch-layer-input">검색어를 입력하십시오</label></h2>
+					<div class="sch-field">
+						<input type="search" id="sch-layer-input" class="sch-input" placeholder="데이터셋, 키워드로 검색하십시오." data-ph-mobile="데이터셋, 키워드 입력" autocomplete="off">
+						<button type="submit" class="sch-submit"><span class="sr-only">검색</span></button>
+					</div>
+				</form>
+				<div class="sch-options">
+					<div class="sch-col">
+						<section class="sch-group" aria-labelledby="sch-recent-tit" data-recent>
+							<div class="sch-group-head">
+								<h3 class="sch-group-tit" id="sch-recent-tit">최근 검색어</h3>
+								<button type="button" class="sch-clear" data-recent-clear>전체 삭제<span class="ico-del" aria-hidden="true"></span></button>
+							</div>
+							<ul class="sch-recent">
+								<li><a href="#">강아지 이미지</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">강아지 이미지 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">한국어 음성</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">한국어 음성 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">의료 영상 CT</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">의료 영상 CT 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">자율주행 라이다</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">자율주행 라이다 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">법률 말뭉치</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">법률 말뭉치 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+								<li><a href="#">OCR 문서</a><button type="button" class="sch-del" data-recent-del><span class="sr-only">OCR 문서 검색어 삭제</span><span class="ico-del" aria-hidden="true"></span></button></li>
+							</ul>
+							<p class="sch-empty" hidden>최근 검색어가 없습니다.</p>
+						</section>
+						<section class="sch-group" aria-labelledby="sch-theme-tit">
+							<h3 class="sch-group-tit" id="sch-theme-tit">테마로 둘러보기</h3>
+							<ul class="sch-theme">
+								<li><a href="#">언어모델</a></li>
+								<li><a href="#">로봇·피지컬AI</a></li>
+								<li><a href="#">헬스케어</a></li>
+								<li><a href="#">교통물류</a></li>
+								<li><a href="#">재난안전</a></li>
+								<li><a href="#">환경기상</a></li>
+								<li><a href="#">농축수산식품</a></li>
+								<li><a href="#">문화관광</a></li>
+								<li><a href="#">스포츠</a></li>
+								<li><a href="#">교육</a></li>
+								<li><a href="#">제조</a></li>
+								<li><a href="#">지식재산</a></li>
+								<li><a href="#">법률</a></li>
+								<li><a href="#">금융경제</a></li>
+								<li><a href="#">공공행정</a></li>
+							</ul>
+						</section>
+					</div>
+					<section class="sch-group sch-rec" aria-labelledby="sch-rec-tit">
+						<h3 class="sch-group-tit" id="sch-rec-tit">추천 데이터셋</h3>
+						<ul class="sch-rec-list">
+							<li><a href="#"><span class="krds-badge outline-point">신규 개방</span><strong>캄보디아(크메르어) 규범 문화 말뭉치 데이터</strong><span class="meta">언어모델 · 텍스트</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-primary">API 제공</span><strong>한국어 생성 기반 상식추론 데이터</strong><span class="meta">언어모델 · 텍스트 · 오픈 API</span></a></li>
+							<li><a href="#"><span class="krds-badge bg-primary">안심존</span><strong>피부병리 진단 보조 이미지 데이터</strong><span class="meta">헬스케어 · 이미지 · 안심존 전용</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">리더보드 벤치마크</span><strong>KMMLU-Pro 한국어 LLM 평가 데이터</strong><span class="meta">언어모델 · 텍스트 · K-AI 리더보드</span></a></li>
+							<li><a href="#"><span class="krds-badge outline-secondary">원윈도우 연계</span><strong>독자 AI 파운데이션 모델 공동활용 데이터</strong><span class="meta">멀티모달 · 외부 기관</span></a></li>
+						</ul>
+					</section>
+				</div>
+			</div>
+			<button type="button" class="sch-close close-modal"><span class="sr-only">통합검색 레이어 닫기</span></button>
+		</div>
+	</div>
+	<div class="modal-back"></div>
+</section>
+
+<!-- 모달 (#wrap 밖) -->
+<section id="modal-notice" class="krds-modal fade notice-popup" role="dialog" aria-label="공지" data-auto-open>
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-conts">
+				<div class="notice-view" aria-roledescription="carousel" aria-label="공지 팝업">
+					<ul class="notice-track" aria-live="off">
+						<li class="notice-slide" role="group" aria-roledescription="slide" aria-label="1 / 3"><a href="ATD-USER-COMM-010.html"><img src="../../resources/img/comm/notice-placeholder.svg" alt="새로운 AI Hub를 이용해 보신 의견을 남겨 주십시오. 보내 주신 의견은 정식 오픈 전 서비스 개선에 반영하겠습니다. 시범 운영 기간 2026.12.28부터 2027.02.28까지" width="472" height="360"></a></li>
+						<li class="notice-slide" role="group" aria-roledescription="slide" aria-label="2 / 3"><a href="#"><img src="../../resources/img/comm/notice-placeholder.svg" alt="공지 이미지 2 (예시)" width="472" height="360"></a></li>
+						<li class="notice-slide" role="group" aria-roledescription="slide" aria-label="3 / 3"><a href="#"><img src="../../resources/img/comm/notice-placeholder.svg" alt="공지 이미지 3 (예시)" width="472" height="360"></a></li>
+					</ul>
+					<div class="notice-ctrl">
+						<span class="notice-num"><span class="sr-only">현재 공지 </span><strong class="cur">1</strong>&nbsp;/ 3</span>
+						<button type="button" class="toggle"><span class="sr-only">자동 전환 정지</span></button>
+						<button type="button" class="prev"><span class="sr-only">이전 공지</span></button>
+						<button type="button" class="next"><span class="sr-only">다음 공지</span></button>
+					</div>
+				</div>
+			</div>
+			<div class="notice-foot">
+				<div class="krds-form-check medium"><input type="checkbox" id="notice-today"><label for="notice-today">오늘 하루 보지 않기</label></div>
+				<button type="button" class="krds-btn medium tertiary close-modal">닫기</button>
+			</div>
+		</div>
+	</div>
+	<div class="modal-back"></div>
+</section>
+<script src="../../resources/js/krds/ui-script.js"></script>
+<script src="../../resources/js/motion.js"></script>
+<script src="../../resources/js/aihub-common.js"></script>
+</body>
+</html>

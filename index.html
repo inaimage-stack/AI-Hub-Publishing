@@ -23,7 +23,7 @@ th, td { padding: 14px 16px; border-bottom: 1px solid var(--line); text-align: l
 thead th { background: var(--soft); white-space: nowrap; }
 tbody th { font-weight: 700; }
 td { color: var(--sub); }
-.c-no { width: 64px; } .c-grp { width: 120px; } .c-id { width: 232px; } .c-date { width: 110px; } .c-name { width: 22.5%; } .c-case { width: 33.75%; } /* 화면명 : 케이스 = 4 : 6 */
+.c-no { width: 64px; } .c-grp { width: 120px; } .c-id { width: 232px; } .c-date { width: 110px; } .c-name { width: 22.5%; } .c-case { width: 33.75%; } /* 화면명 : 케이스 = 4 : 6 */ .c-case { width: 260px; } /* 화면명 칸을 넓히려고 케이스 칸은 고정 */
 a { color: var(--blue); text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
 a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
@@ -58,11 +58,11 @@ tbody tr:hover { background: var(--soft); }
     <label class="sr-only" for="q">화면 검색</label>
     <input id="q" type="search" placeholder="화면 ID·화면명으로 찾기" autocomplete="off">
     <label class="sr-only" for="g">구분</label>
-    <select id="g"><option value="">전체 구분</option><option value="main">메인 (1)</option><option value="find">데이터 찾기 (3)</option><option value="data">데이터 상세 (5)</option><option value="memb">회원 (8)</option><option value="mypg">마이페이지 (11)</option><option value="comm">커뮤니티 (3)</option></select>
+    <select id="g"><option value="">전체 구분</option><option value="main">메인 (1)</option><option value="find">데이터 찾기 (3)</option><option value="data">데이터 상세 (5)</option><option value="memb">회원 (8)</option><option value="mypg">마이페이지 (11)</option><option value="comm">커뮤니티 (4)</option></select>
   </div>
 
   <table>
-    <caption>화면 목록 — 총 <span id="n-screens">31</span>개 화면, 케이스 포함 164개 파일 (생성 2026.12.08)</caption>
+    <caption>화면 목록 — 총 <span id="n-screens">32</span>개 화면, 케이스 포함 166개 파일 (생성 2026.12.08)</caption>
     <colgroup><col class="c-no"><col class="c-grp"><col class="c-id"><col class="c-name"><col class="c-case"><col class="c-date"></colgroup>
     <thead>
       <tr><th scope="col">번호</th><th scope="col">구분</th><th scope="col">화면 ID</th><th scope="col">화면명</th><th scope="col">케이스</th><th scope="col">수정일</th></tr>
@@ -237,19 +237,25 @@ tbody tr:hover { background: var(--soft); }
         <td>2026.12.08</td>
       </tr>
       <tr data-grp="comm">
-        <td>29</td><td>커뮤니티</td><td>ATD-USER-COMM-010</td>
+        <td>29</td><td>커뮤니티</td><td>ATD-USER-COMM-008</td>
+        <th scope="row"><a href="html/comm/ATD-USER-COMM-008.html" target="_blank" rel="noopener">공지 팝업<span class="sr-only"> (새 창)</span></a></th>
+        <td class="cases"><a href="html/comm/ATD-USER-COMM-008_case1.html" target="_blank" rel="noopener" title="공지 팝업">케이스 1<span class="sr-only"> (새 창)</span></a></td>
+        <td>2026.12.08</td>
+      </tr>
+      <tr data-grp="comm">
+        <td>30</td><td>커뮤니티</td><td>ATD-USER-COMM-010</td>
         <th scope="row"><a href="html/comm/ATD-USER-COMM-010.html" target="_blank" rel="noopener">시범 운영 의견<span class="sr-only"> (새 창)</span></a></th>
         <td class="cases"><a href="html/comm/ATD-USER-COMM-010_case1.html" target="_blank" rel="noopener" title="시범 운영 의견">케이스 1<span class="sr-only"> (새 창)</span></a><a href="html/comm/ATD-USER-COMM-010_case2.html" target="_blank" rel="noopener" title="시범 운영 의견">케이스 2<span class="sr-only"> (새 창)</span></a><a href="html/comm/ATD-USER-COMM-010_case3.html" target="_blank" rel="noopener" title="시범 운영 의견">케이스 3<span class="sr-only"> (새 창)</span></a></td>
         <td>2026.12.08</td>
       </tr>
       <tr data-grp="comm">
-        <td>30</td><td>커뮤니티</td><td>ATD-USER-COMM-010-01</td>
+        <td>31</td><td>커뮤니티</td><td>ATD-USER-COMM-010-01</td>
         <th scope="row"><a href="html/comm/ATD-USER-COMM-010-01.html" target="_blank" rel="noopener">시범 운영 의견<span class="sr-only"> (새 창)</span></a></th>
         <td class="cases"><span class="none">-</span></td>
         <td>2026.12.08</td>
       </tr>
       <tr data-grp="comm">
-        <td>31</td><td>커뮤니티</td><td>ATD-USER-COMM-011</td>
+        <td>32</td><td>커뮤니티</td><td>ATD-USER-COMM-011</td>
         <th scope="row"><a href="html/comm/ATD-USER-COMM-011.html" target="_blank" rel="noopener">의견 제출 완료<span class="sr-only"> (새 창)</span></a></th>
         <td class="cases"><span class="none">-</span></td>
         <td>2026.12.08</td>

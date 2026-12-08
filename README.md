@@ -12,13 +12,13 @@
   - `html/mypg/` 마이페이지 (로그인 상태 헤더)
   - `html/find/` 데이터 찾기 (FIND-001 목록·`_search` 검색 상태·`_sheet` 모바일 시트, FIND-001-01 상세데이터 검색 레이어, FIND-002 데이터 패키지 목록)
   - `html/data/` 데이터셋 상세·데이터 패키지 상세 (DATA-001 · DATA-002, 이용신청 레이어·Parquet 미리보기 포함)
-  - `html/comm/` 공통 (COMM, 헤더·GNB 펼침·통합검색 레이어 등)
+  - `html/comm/` 공통 (COMM, 헤더·GNB 펼침·통합검색 레이어, 메인 공지 팝업 COMM-008 등)
   - 폴더 안에서 공통 파일은 `../../resources/`, 다른 섹션 화면은 `../섹션/파일.html`
 - `resources/css/` 화면 단위 CSS는 만들지 않고 아래 파일에 영역별로 나눠 관리
   - `krds/` KRDS 키트 원본 (수정 최소: 경로만 보정)
   - `aihub-tokens.css` Figma 변수 중 키트와 다른 값 덮어쓰기
   - `aihub-icons.css` 아이콘 마스크 정의
-  - `components.css` 여러 영역에서 함께 쓰는 컴포넌트 (패키지 링크·배지·토스트·이용 패널 등)
+  - `components.css` 여러 영역에서 함께 쓰는 컴포넌트 (패키지 링크·배지·토스트·이용 패널·공지 팝업 등)
   - `aihub.css` 공통 레이아웃 (헤더·푸터·관련 누리집·알림)
   - `member.css` 로그인·회원가입
   - `mypage.css` 마이페이지 (제목 + 탭 링크, 건수·표→모바일 카드·페이지·빈 상태, 탭별 화면)
@@ -27,7 +27,7 @@
   - `main.css` 메인 (ATD-USER-MAIN-001)
   - `motion.css` 모션 공통
 - `resources/js/` `motion.js` 모션 공통, `aihub-common.js` 키트에 없는 공통 동작, `krds/` KRDS 키트 스크립트
-- `resources/img/` `brand/` 로고, `component/` 컴포넌트 이미지, `main/` 메인, `mypg/` 마이페이지
+- `resources/img/` `brand/` 로고, `comm/` 공지 팝업 자리표시 이미지, `component/` 컴포넌트 이미지, `main/` 메인, `mypg/` 마이페이지
 
 ## 브레이크포인트
 360 / 768 / 1024 / 1280 (KRDS 기준)

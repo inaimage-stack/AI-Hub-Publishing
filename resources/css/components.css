@@ -307,3 +307,27 @@
 
 /* 모달 열림 시 배경 스크롤 잠금 (KRDS JS가 body.scroll-no를 토글) */
 body.scroll-no { overflow: hidden; }
+
+/* 공지 팝업 (COMM-008): 이미지 전체가 링크, 컨트롤은 이미지 위. 슬라이드 2개 이상일 때만 컨트롤 */
+.krds-modal.notice-popup .modal-dialog { width: 47.2rem; max-width: calc(100% - 4rem); }
+.krds-modal.notice-popup .modal-dialog .modal-content { max-height: none; overflow: hidden; }
+.krds-modal.notice-popup .modal-dialog .modal-conts { padding: 0; overflow: hidden; }
+.notice-view { position: relative; width: 100%; overflow: hidden; background-color: var(--krds-light-color-surface-gray-subtler); }
+.notice-track { display: flex; transition: transform var(--motion-slow, .4s); }
+.notice-slide { flex: 0 0 100%; min-width: 0; }
+.notice-slide a { display: block; }
+.notice-slide a:focus-visible { outline: 0; box-shadow: var(--krds-box-shadow-outline-inset); }
+.notice-slide img { display: block; width: 100%; height: auto; aspect-ratio: 472 / 360; }
+.notice-ctrl { position: absolute; left: 50%; bottom: var(--krds-gap-5); display: flex; align-items: center; gap: var(--krds-gap-3); transform: translateX(-50%); }
+.notice-num, .notice-ctrl button { height: 4rem; border: 1px solid var(--krds-light-color-border-gray-light); background-color: var(--krds-light-color-surface-white); }
+.notice-num { display: inline-flex; align-items: center; padding: 0 var(--krds-padding-6); border-radius: 4rem; font-size: var(--krds-pc-font-size-body-medium); color: var(--krds-light-color-text-basic); white-space: nowrap; }
+.notice-num strong { font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-bolder); }
+.notice-ctrl button { position: relative; width: 4rem; border-radius: 50%; }
+.notice-ctrl button::before { content: ""; position: absolute; inset: 0.8rem; background-color: var(--krds-light-color-text-basic); -webkit-mask: no-repeat center / contain; mask: no-repeat center / contain; }
+.notice-ctrl .toggle::before { -webkit-mask-image: var(--ico-ico-swiper-stop); mask-image: var(--ico-ico-swiper-stop); }
+.notice-ctrl .toggle.is-paused::before { -webkit-mask-image: var(--ico-ico-swiper-play); mask-image: var(--ico-ico-swiper-play); }
+.notice-ctrl .prev::before, .notice-ctrl .next::before { -webkit-mask-image: var(--ico-ico-arrow-right); mask-image: var(--ico-ico-arrow-right); }
+.notice-ctrl .prev::before { transform: scaleX(-1); }
+.notice-ctrl button:hover { background-color: var(--krds-light-color-action-secondary-hover); }
+.notice-ctrl button:focus-visible { outline: 0; box-shadow: var(--krds-box-shadow-outline); }
+.notice-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--krds-gap-4); padding: var(--krds-padding-6); }
