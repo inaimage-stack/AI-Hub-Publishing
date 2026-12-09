@@ -96,6 +96,10 @@
 /* 1depth 메뉴 한 줄 (좌우 여백 24→16) */
 .krds-main-menu-mobile .gnb-wrap .gnb-body .gnb-menu .menu-wrap .gnb-main-trigger { padding: 0 var(--krds-padding-6); white-space: nowrap; }
 
+/* 1depth 현재 메뉴 (Figma main_menu_bar Selected): 글자 secondary + 하단 4px 막대 */
+.krds-main-menu .gnb-menu .gnb-main-trigger[aria-current="true"] { color: var(--krds-light-color-text-secondary); }
+.krds-main-menu .gnb-menu .gnb-main-trigger[aria-current="true"]::before { left: 0; width: 100%; }
+
 /* 아이콘+텍스트 text 버튼: 아이콘 뒤 4px (Figma button_text gap) — KRDS는 inline-block이라 gap 미적용 */
 :where(.krds-btn.text:not(.icon)) > .svg-icon:where(:first-child:not(.right)) { margin-right: var(--krds-gap-2); }
 

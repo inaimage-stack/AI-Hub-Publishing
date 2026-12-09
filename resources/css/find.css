@@ -204,10 +204,7 @@
 .find-adv-sch-mo { display: none !important; }
 
 /* ---------- 빈 상태 (검색 전·결과 없음·미입력) ---------- */
-.find-adv-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--krds-gap-8); min-height: 56rem; padding: var(--krds-padding-8) 0 6.4rem; text-align: center; }
-.find-adv-empty .msg { display: flex; flex-direction: column; align-items: center; gap: var(--krds-gap-5); font-size: var(--krds-pc-font-size-heading-small); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); }
-.find-adv-empty .msg::before { content: ""; width: 4.8rem; height: 4.8rem; background: url(../img/mypg/ico-empty.svg) no-repeat center / contain; }
-.find-adv-empty .help { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+.find-adv-empty { justify-content: center; gap: var(--krds-gap-8); min-height: 56rem; padding: var(--krds-padding-8) 0 6.4rem; }
 
 /* ---------- 결과: 파일 목록 300 · 미리보기 · 행 상세 320 ---------- */
 .find-adv-result { display: flex; align-items: stretch; gap: var(--krds-gap-7); }
@@ -236,7 +233,7 @@
 
 /* 표: 마이페이지 표(KRDS .tbl.data) 모양 + 가로·세로 스크롤, 머리 고정 */
 .find-adv-table { max-height: 50.6rem; overflow: auto; border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-light); }
-.find-adv-table .tbl { width: max-content; min-width: 100%; table-layout: fixed; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray); }
+.find-adv-table .tbl { width: max-content; min-width: 100%; table-layout: fixed; }
 .find-adv-table thead th { position: sticky; top: 0; z-index: 1; white-space: nowrap; font-size: var(--krds-pc-font-size-label-small); }
 .find-adv-table th .type { margin-left: var(--krds-gap-2); font-size: var(--krds-pc-font-size-body-xsmall); font-weight: var(--krds-font-weight-regular); color: var(--krds-light-color-text-subtle); }
 .find-adv-table td { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -303,8 +300,6 @@
   .find-adv-sch-mo { display: inline-flex !important; }
 
   .find-adv-empty { min-height: 0; padding: var(--krds-padding-10) 0; }
-  .find-adv-empty .msg { font-size: var(--krds-mobile-font-size-heading-small); }
-  .find-adv-empty .help { font-size: var(--krds-mobile-font-size-body-medium); }
 
   .find-adv-files { flex-basis: 100%; }
   .find-adv-count { font-size: var(--krds-mobile-font-size-body-medium); }
@@ -471,9 +466,7 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
 .find-sheet-applied.has-tags.is-over .find-tag-row { padding-right: 4.8rem; }
 
 /* ---------- 결과 0건 ---------- */
-.find-empty { display: flex; flex-direction: column; align-items: center; gap: var(--krds-gap-8); padding: var(--krds-padding-8) 0 var(--krds-gap-11); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); text-align: center; }
-.find-empty .msg { display: flex; flex-direction: column; align-items: center; gap: var(--krds-gap-5); font-size: var(--krds-pc-font-size-heading-small); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); }
-.find-empty .msg::before { content: ""; width: 4.8rem; height: 4.8rem; background: url(../img/mypg/ico-empty.svg) no-repeat center / contain; }
+.find-empty { gap: var(--krds-gap-8); padding: var(--krds-padding-8) 0 var(--krds-gap-11); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); }
 .find-empty-help { display: flex; flex-direction: column; gap: var(--krds-gap-2); font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
 .find-empty-help li::before { content: "· "; }
 .find-empty-rec { display: flex; align-items: center; gap: var(--krds-gap-5); }
@@ -504,7 +497,6 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
   .find-results:has(.find-empty) .find-toolbar { padding-bottom: 0; }
   .find-results:has(.find-empty) { gap: var(--krds-gap-7); }
   .find-empty { gap: var(--krds-gap-8); padding: var(--krds-padding-8) 0 var(--krds-gap-11); }
-  .find-empty .msg { font-size: var(--krds-mobile-font-size-heading-small); }
   .find-empty-help { font-size: var(--krds-mobile-font-size-body-medium); }
   .find-empty-rec { flex-direction: column; gap: var(--krds-gap-4); }
   .find-empty-rec .tit { font-size: var(--krds-mobile-font-size-label-medium); }
@@ -525,9 +517,7 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
 
 /* 0건: 마이페이지 빈 상태 모양 */
 /* 데이터 찾기 케이스 6과 같게: 선→아이콘 64, 아래 선 */
-.fpkg-empty { display: flex; justify-content: center; padding: var(--krds-gap-11) 0; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); }
-.fpkg-empty .msg { display: flex; flex-direction: column; align-items: center; gap: var(--krds-gap-5); font-size: var(--krds-pc-font-size-heading-small); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); text-align: center; }
-.fpkg-empty .msg::before { content: ""; width: 4.8rem; height: 4.8rem; background: url(../img/mypg/ico-empty.svg) no-repeat center / contain; }
+.fpkg-empty { padding: var(--krds-gap-11) 0; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray); }
 
 /* 모바일: find.css의 카드 간격 축소를 되돌림 (Figma 간격 유지) */
 @media (max-width: 767px) {
@@ -540,5 +530,4 @@ a.fs-tag:hover { background-color: var(--krds-light-color-action-secondary-hover
   .fpkg-item .meta { gap: 0.2rem var(--krds-gap-4); }
   .fpkg .krds-pagination { margin-top: 0; }
   .fpkg-empty { padding-top: var(--krds-gap-10); }
-  .fpkg-empty .msg { font-size: var(--krds-mobile-font-size-heading-small); }
 }

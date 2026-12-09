@@ -1,0 +1,515 @@
+@charset "utf-8";
+/* 고객지원 (ATD-USER-HELP-…): 영역 전용 스타일. 공통 폼·모달·페이지네이션은 components.css */
+
+/* ======================================================================
+   공통 · 제목 · 검색 줄
+   ====================================================================== */
+
+/* 분류 select 208 + 검색어 370 */
+.help-search { display: flex; gap: var(--krds-gap-5); }
+.help-sel { flex: 0 0 20.8rem; }
+.help-sel .krds-form-select { width: 100%; }
+.help-q { position: relative; display: flex; flex: 0 0 37rem; }
+.help-q .krds-input { width: 100%; padding-right: 5.6rem; }
+.help-q-btn { position: absolute; top: 50%; right: var(--krds-gap-5); width: 2.4rem; height: 2.4rem; transform: translateY(-50%); background-color: var(--krds-light-color-icon-gray); -webkit-mask: var(--ico-ico-sch) no-repeat center / contain; mask: var(--ico-ico-sch) no-repeat center / contain; }
+
+/* 결과 없음 */
+/* 회색 막대(카드 행) 목록의 0건: 회색 박스 */
+
+/* ======================================================================
+   help-001 FAQ
+   ====================================================================== */
+/* Figma 1096:26557 · 2669:119241 */
+.help-faq { display: flex; flex-direction: column; gap: var(--krds-gap-9); padding-bottom: var(--krds-gap-12, 6.4rem); }
+.help-faq .mo-only { display: none; }
+
+/* 목록: 키트 기본(위아래 선·여백) 대신 항목 사이 8 */
+.help-faq-list.krds-accordion { --krds-accordion--button-color-action: var(--krds-light-color-surface-gray-subtler); --krds-accordion--button-color-action-hover: var(--krds-light-color-surface-gray-subtle); --krds-accordion--button-color-action-pressed: var(--krds-light-color-surface-gray-subtle); display: flex; flex-direction: column; gap: var(--krds-gap-3); padding: 0 0 var(--krds-padding-3); border: 0; }
+.help-faq-list.krds-accordion .accordion-item { padding: 0; }
+.help-faq-list .btn-accordion { display: flex; align-items: flex-start; gap: var(--krds-gap-8); }
+.help-faq-list .btn-accordion .q { flex: 0 0 auto; font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; }
+.help-faq-list .btn-accordion .q-txt { font-size: var(--krds-pc-font-size-heading-small); line-height: 1.5; }
+.help-faq-list.krds-accordion .accordion-item .accordion-body { display: flex; flex-direction: column; padding: 0 var(--krds-padding-10) var(--krds-padding-9); font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.help-faq-list.krds-accordion .accordion-item .accordion-body p { line-height: 1.5; overflow-wrap: anywhere; }
+.help-faq-list.krds-accordion .accordion-item .accordion-body p.sp { margin-top: 1.5em; }
+.help-faq-list .accordion-body a { color: var(--krds-light-color-text-primary); text-decoration: underline; text-underline-offset: 0.3rem; }
+.help-faq-list.krds-accordion .accordion-item .accordion-body:empty { padding: 0; }
+
+@media (max-width: 767px) {
+  .help-search { flex-direction: column; gap: var(--krds-gap-5); }
+  .help-sel, .help-q { flex: none; width: 100%; }
+  .help-faq { gap: var(--krds-gap-8); padding-bottom: var(--krds-gap-10); }
+  .help-faq .mo-only { display: inline-flex; }
+  /* 모바일: Q 표시 없음 · 위아래 20 · 제목 17 */
+  .help-faq-list .btn-accordion .q { display: none; }
+  .help-faq-list.krds-accordion .accordion-item .btn-accordion { padding: var(--krds-padding-7) 5.6rem var(--krds-padding-7) var(--krds-padding-6); }
+  .help-faq-list .btn-accordion .q-txt { font-size: var(--krds-mobile-font-size-body-medium); }
+  .help-faq-list.krds-accordion .accordion-item .btn-accordion::after { top: var(--krds-padding-7); right: var(--krds-padding-6); }
+  .help-faq-list.krds-accordion .accordion-item .accordion-body { padding: var(--krds-padding-3) var(--krds-padding-6) var(--krds-padding-8); font-size: var(--krds-mobile-font-size-body-medium); }
+}
+
+/* ======================================================================
+   help-002·003 문의하기 목록·상세
+   ====================================================================== */
+/* 고객지원 · 문의하기 목록(HELP-002)·상세(HELP-003) 임시 스타일 — help.css로 합칠 때 :root 아이콘 변수 포함 통째로 옮길 것
+   Figma 목록 1104:27099 · 모바일 2669:120661 / 상세 1108:27465 · 모바일 2671:120039 */
+
+/* 자물쇠 아이콘 (Figma lock 24px) — aihub-icons.css에 없어 여기서 정의. 합칠 때 aihub-icons.css로 이동 가능 */
+:root {
+  --ico-help-lock: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(3 2)'%3E%3Cpath d='M10.7992 11.8C10.7992 12.5061 10.3926 13.1173 9.80078 13.4121V15.2002C9.80078 15.642 9.44261 16.0002 9.00078 16.0002C8.55895 16.0002 8.20078 15.642 8.20078 15.2002V13.4137C7.60725 13.1194 7.19922 12.5074 7.19922 11.8C7.19922 10.8059 8.00511 10 8.99922 10C9.99333 10 10.7992 10.8059 10.7992 11.8Z' fill='%2333363D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M14.7842 6C14.7386 4.91208 14.5644 3.62009 13.9485 2.51149C13.5501 1.79432 12.9673 1.15316 12.1323 0.697683C11.3025 0.245046 10.2683 0 8.99922 0C7.73015 0 6.69597 0.245046 5.86613 0.697683C5.03109 1.15316 4.44832 1.79432 4.04989 2.51149C3.434 3.62009 3.25988 4.91208 3.21425 6H1.8C0.805887 6 0 6.80589 0 7.8V17.2C0 18.1941 0.805888 19 1.8 19H16.1992C17.1933 19 17.9992 18.1941 17.9992 17.2V7.8C17.9992 6.80589 17.1933 6 16.1992 6H14.7842ZM4.81646 6C4.86202 5.04276 5.01352 4.07155 5.44854 3.28851C5.71678 2.80568 6.09234 2.39684 6.6323 2.10232C7.17746 1.80495 7.93495 1.6 8.99922 1.6C10.0635 1.6 10.821 1.80495 11.3661 2.10232C11.9061 2.39684 12.2817 2.80568 12.5499 3.28851C12.9849 4.07155 13.1364 5.04276 13.182 6H4.81646ZM4.0001 7.6H1.8C1.68954 7.6 1.6 7.68954 1.6 7.8V17.2C1.6 17.3105 1.68954 17.4 1.8 17.4H16.1992C16.3097 17.4 16.3992 17.3105 16.3992 17.2V7.8C16.3992 7.68954 16.3097 7.6 16.1992 7.6H14.0001H4.0001Z' fill='%2333363D'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ======================================================================
+   목록 (HELP-002)
+   ====================================================================== */
+.hq { display: flex; flex-direction: column; gap: var(--krds-gap-9); padding-bottom: 6.4rem; }
+.hq .mo-only { display: none; }
+.hq .krds-pagination { margin-top: 0; }
+.hq-search .help-q { flex: 0 1 37rem; min-width: 0; } /* 태블릿: 검색어 칸이 줄어듦 */
+.hq-list { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+.hq-total { font-size: var(--krds-pc-font-size-body-medium); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+.hq-total strong { color: var(--krds-light-color-text-primary); }
+
+/* 문의 행: 구분 150 · 제목 · 상태 72 · 작성일 · 조회 72 */
+.hq-rows { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+.hq-row { position: relative; display: grid; grid-template-columns: 15rem minmax(0, 1fr) auto; align-items: center; gap: var(--krds-gap-7); padding: var(--krds-padding-8); border-radius: var(--krds-radius-large1); background-color: var(--krds-light-color-surface-gray-subtler); font-size: var(--krds-pc-font-size-body-medium); transition: background-color var(--motion-fast, .2s), box-shadow var(--motion-fast, .2s); }
+.hq-row > p { line-height: 2.6rem; } /* 시안 텍스트 높이 26 */
+.hq-row .cate { font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-secondary); }
+.hq-row .tit { min-width: 0; font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-bolder); }
+.hq-row .tit a, .hq-row .tit button { display: flex; align-items: center; gap: var(--krds-gap-2); max-width: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.hq-row .tit > *, .hq-row .tit .t { line-height: 2.6rem; }
+.hq-row .tit .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hq-row .tit a::before, .hq-row .tit button::before { content: ""; position: absolute; inset: 0; border-radius: inherit; } /* 행 전체 클릭 */
+.hq-row .ico-lock { flex: 0 0 auto; width: 2.4rem; height: 2.4rem; background-color: var(--krds-light-color-icon-gray); -webkit-mask: var(--ico-help-lock) no-repeat center / contain; mask: var(--ico-help-lock) no-repeat center / contain; }
+.hq-row .meta { display: flex; align-items: center; gap: var(--krds-gap-7); color: var(--krds-light-color-text-basic); }
+.hq-row .meta .status { display: flex; width: 7.2rem; }
+.hq-row .meta .views { width: 7.2rem; }
+.hq-row:hover { background-color: var(--krds-light-color-surface-secondary-subtler); }
+.hq-row:active, .hq-row:has(.tit a:focus, .tit button:focus) { background-color: var(--krds-light-color-action-secondary-on-pressed); }
+.hq-row .tit a:focus-visible, .hq-row .tit button:focus-visible { outline: 0; box-shadow: none; }
+.hq-row:has(.tit a:focus-visible, .tit button:focus-visible) { box-shadow: var(--krds-box-shadow-outline); }
+
+/* 0건: 회색 박스 (help.css .help-empty) — 아이콘·제목·설명 간격 8, 높이 193 */
+.hq-empty .msg { gap: var(--krds-gap-3); }
+.hq-empty .desc { line-height: 2rem; }
+
+.hq-actions { display: flex; justify-content: flex-end; }
+
+/* 등록 완료 토스트 */
+
+/* ======================================================================
+   상세 (HELP-003)
+   ====================================================================== */
+.page-breadcrumb:has(+ .hq-detail) { padding-bottom: 0; margin-bottom: var(--krds-gap-9); }
+.hq-detail { padding-bottom: 6.4rem; font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hq-head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--krds-gap-3); padding: var(--krds-padding-3) 0 var(--krds-padding-9); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-light); }
+.hq-head .state { display: flex; align-items: center; gap: var(--krds-gap-3); }
+.hq-head .cate { font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-secondary); }
+.hq-head .tit { font-size: var(--krds-pc-font-size-heading-xlarge); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+.hq-head .info { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+
+/* 시안 텍스트 높이 26 (17px 줄간격) */
+.hq-head .cate, .hq-head .meta li, .hq-body .txt p, .hq-answer .txt p, .hq-file .file-name, .hq-file .total { line-height: 2.6rem; }
+
+/* 일시 | 공개 · 테마 | 데이터 (세로 구분선) */
+.hq-detail .meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--krds-gap-4); color: var(--krds-light-color-text-subtle); }
+.hq-detail .meta li { display: flex; align-items: center; gap: var(--krds-gap-4); }
+.hq-detail .meta li + li::before { content: ""; width: 0.1rem; height: 1.6rem; background-color: var(--krds-light-color-divider-gray-light); }
+
+.hq-body { padding-bottom: var(--krds-padding-10); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-light); }
+.hq-body .txt { padding: var(--krds-padding-10) 0; }
+.hq-detail .txt p { overflow-wrap: anywhere; }
+
+/* 첨부파일: KRDS 파일 목록(다운로드 상태). 바로보기는 모바일 시안에만 있음 */
+.hq-file .file-list { gap: var(--krds-gap-5); }
+.hq-file .file-list .total { padding: 0; font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+.hq-file .file-list .upload-list { gap: var(--krds-gap-3); }
+.hq-file .file-list .upload-list > li { padding: var(--krds-padding-6); border-color: var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-medium3); background-color: var(--krds-light-color-surface-white); }
+.hq-file .file-list .upload-list .file-info { gap: var(--krds-gap-5); }
+.hq-file .file-list .upload-list .file-info .file-name { color: var(--krds-light-color-text-bolder); }
+.hq-file .file-list .upload-list .file-info .btn-wrap { display: flex; flex-shrink: 0; gap: var(--krds-gap-5); }
+.hq-file .btn-wrap .krds-btn { height: 3.2rem; }
+.hq-file .mo-view { display: none; }
+
+/* 답변 */
+.hq-answer { display: flex; flex-direction: column; gap: var(--krds-gap-6); margin-top: var(--krds-gap-9); padding: var(--krds-padding-10); border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-gray-subtler); }
+.hq-answer .tit { font-size: var(--krds-pc-font-size-heading-medium); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+.hq-answer .meta { font-size: var(--krds-pc-font-size-body-small); }
+
+/* 하단 버튼: 목록 왼쪽, 삭제·수정 오른쪽 */
+.hq-btns { display: flex; justify-content: space-between; gap: var(--krds-gap-5); padding-top: var(--krds-padding-10); }
+.hq-btns .edit { display: flex; gap: var(--krds-gap-5); }
+
+/* ---------- 1023 이하: 목록 행 줄바꿈 ---------- */
+@media (max-width: 1023px) {
+  .hq-row { grid-template-columns: 12rem minmax(0, 1fr); }
+  .hq-row .meta { grid-column: 2; }
+}
+
+/* ---------- 모바일 ---------- */
+@media (max-width: 767px) {
+  .hq { gap: var(--krds-gap-7); padding-bottom: var(--krds-padding-10); }
+  .hq .mo-only { display: inline-flex; }
+  .hq-search { padding-bottom: var(--krds-padding-3); }
+  .hq-search .help-q { flex: none; }
+  .hq-list { gap: var(--krds-gap-5); }
+  .hq-total { font-size: var(--krds-mobile-font-size-body-medium); }
+
+  /* 시안은 5건만 표시 (정적 샘플) */
+  .hq-rows .pc-only { display: none; }
+  .hq-row { display: flex; flex-direction: column; align-items: flex-start; gap: var(--krds-gap-3); font-size: var(--krds-mobile-font-size-body-medium); }
+  .hq-row .tit { width: 100%; }
+  .hq-row .tit a, .hq-row .tit button { width: 100%; justify-content: space-between; }
+  .hq-row .tit .t { white-space: normal; }
+  .hq-row .meta { gap: var(--krds-gap-4); color: var(--krds-light-color-text-subtle); }
+  .hq-row .meta .status { width: auto; }
+  .hq-row .meta .views { display: none; }
+
+
+  /* 문의하기: 모바일은 xlarge(64) 꽉 채움 */
+  .hq-actions .krds-btn { width: 100%; }
+  .hq-actions .krds-btn.large {
+    --krds-button--gap-large: var(--krds-button--gap-xlarge);
+    --krds-button--size-height-large: var(--krds-button--size-height-xlarge);
+    --krds-button--padding-y-large: var(--krds-button--padding-y-xlarge);
+    --krds-button--padding-x-large: var(--krds-button--padding-x-xlarge);
+    --krds-button--radius-large: var(--krds-button--radius-xlarge);
+    --krds-button--mobile-font-size-large: var(--krds-button--mobile-font-size-xlarge);
+  }
+
+
+  .page-breadcrumb:has(+ .hq-detail) { padding-top: var(--krds-padding-6); margin-bottom: var(--krds-gap-8); }
+  .hq-detail { padding-bottom: var(--krds-padding-10); font-size: var(--krds-mobile-font-size-body-medium); }
+  .hq-head { padding: 0 0 var(--krds-padding-8); }
+  .hq-head .tit { font-size: var(--krds-mobile-font-size-heading-large); }
+  .hq-body .txt { padding: var(--krds-padding-10) 0 var(--krds-padding-8); }
+
+  /* 문의 첨부: 회색 상자 (모바일 시안) */
+  .hq-file.is-box { padding: var(--krds-padding-8); border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-gray-subtle); }
+  .hq-file.is-box .file-list .total { font-size: var(--krds-mobile-font-size-heading-small); font-weight: var(--krds-font-weight-bold); }
+  .hq-file .file-list .total { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hq-file .file-list .upload-list .file-info { flex-direction: column; align-items: stretch; gap: var(--krds-gap-5); }
+  .hq-file .file-list .upload-list .file-info .file-name { display: block; }
+  .hq-file .file-list .upload-list .file-info .btn-wrap { justify-content: flex-end; }
+  .hq-file .mo-view { display: inline-flex; }
+  .hq-answer .hq-file .file-list { gap: var(--krds-gap-3); }
+
+  .hq-answer { gap: var(--krds-gap-4); margin-top: var(--krds-gap-8); padding: var(--krds-padding-8); }
+  .hq-answer .tit { font-size: var(--krds-mobile-font-size-heading-medium); }
+  .hq-answer .meta { font-size: var(--krds-mobile-font-size-body-small); }
+
+  .hq-btns { flex-direction: column; padding-top: var(--krds-padding-8); }
+  .hq-btns .edit { flex-direction: column; }
+  .hq-btns .krds-btn { width: 100%; }
+}
+
+/* ======================================================================
+   help-004·005 문의하기 등록·민원접수
+   ====================================================================== */
+/* 임시: 문의하기 등록(HELP-004) · 민원접수(HELP-005). help.css로 합칠 예정. 바탕은 components.css 고객지원 폼(.comm-*) */
+
+/* ======================================================================
+   틀: 시작하기 전에 · 카드 · 가로 항목 행
+   ====================================================================== */
+/* 시작하기 전에: 목록 위 설명 (민원접수) */
+.comm-guide .desc { font-size: var(--krds-pc-font-size-body-large); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+
+/* 카드: 항목 사이 24 (시범 운영 의견 카드는 32) */
+.hb-card { gap: var(--krds-gap-7); }
+.hb-fields { display: flex; flex-direction: column; gap: var(--krds-gap-7); min-width: 0; }
+
+/* 항목 행: 레이블 180 + 24 + 입력 영역. 레이블은 첫 입력칸(56) 가운데에 맞춤 */
+.hb-row > .form-tit .req { margin-left: 0.4rem; color: var(--krds-light-color-text-danger); }
+.hb-row > .form-hint::before { display: none; }
+.hb-row > .form-hint { font-size: var(--krds-pc-font-size-label-xsmall); }
+.hb-row .form-conts { min-width: 0; }
+.hb-row .krds-form-select { width: 100%; }
+
+/* 라디오 · 안내 문구 */
+.hb-radios { display: flex; flex-wrap: wrap; gap: var(--krds-gap-3) var(--krds-gap-7); }
+.hb-radios .krds-form-check { display: flex; align-items: center; min-height: 3rem; }
+
+/* 시안 줄 높이(글자 크기 x 1.5, 올림)에 맞춤: 13 → 20 · 15 → 23 · 17 → 26 · 19 → 29 */
+.hb-row [class^="form-hint"] { line-height: 2rem; }
+.hb-form .comm-req { line-height: 2.3rem; }
+.hb-radios .krds-form-check label { line-height: 2.9rem; }
+
+/* ======================================================================
+   첨부파일 (KRDS file-upload)
+   ====================================================================== */
+/* 점선 테두리(투명 1) 만큼 안쪽 여백을 줄여 시안의 바깥 크기 · 글줄 너비와 맞춤 */
+
+/* ======================================================================
+   민원접수: 신고 전 확인 알림 (제목 + 본문)
+   ====================================================================== */
+
+/* ======================================================================
+   모바일: 레이블이 입력칸 위로, 항목 사이 24 · 레이블-입력 16
+   ====================================================================== */
+@media (max-width: 767px) {
+  .comm-guide .desc { font-size: var(--krds-mobile-font-size-body-large); }
+  .hb-form { gap: var(--krds-gap-5); }
+  .hb-form .comm-btns { padding-top: var(--krds-gap-3); }
+  .hb-row > .form-hint { font-size: var(--krds-mobile-font-size-label-xsmall); }
+  .hb-radios { gap: var(--krds-gap-3) var(--krds-gap-7); }
+  .hb-row.is-radio .comm-note { margin-top: var(--krds-gap-3); }
+  /* 민원접수 모바일 시안: 끌어놓기 영역 여백 24 */
+}
+
+/* ======================================================================
+   help-006 데이터 후보 등록신청
+   ====================================================================== */
+/* 고객지원 ATD-USER-HELP-006 데이터 후보 등록신청 (임시 파일: help.css 로 합칠 예정) */
+
+/* ======================================================================
+   레이아웃 · 시작하기 전에 · 보완 요청 내용
+   ====================================================================== */
+.hc-guide .desc { font-size: var(--krds-pc-font-size-body-large); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+
+/* 보완 요청 내용: 경고 알림 (본문은 아이콘 폭만큼 들여쓰고 구분선은 전체 폭) */
+.hc-remedy > .cmt, .hc-remedy > .sep, .hc-remedy > .note { flex: 0 0 100%; }
+.hc-remedy .cmt { display: flex; flex-direction: column; gap: var(--krds-gap-3); padding-left: 3.2rem; }
+.hc-remedy .head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--krds-gap-3); font-size: var(--krds-pc-font-size-body-small); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+.hc-remedy .at::before { content: ""; display: inline-block; width: 0.1rem; height: 1.6rem; margin-right: var(--krds-gap-3); vertical-align: -0.2rem; background-color: var(--krds-light-color-divider-gray-light); }
+.hc-remedy .txt { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hc-remedy .sep { height: 0; margin: 0 0 -0.1rem; border: 0; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-warning-light); }
+.hc-remedy .note { padding-left: 3.2rem; font-size: var(--krds-pc-font-size-body-small); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+
+/* ======================================================================
+   폼 · 카드 · 행
+   ====================================================================== */
+.hc-form { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+.hc-card { display: flex; flex-direction: column; gap: var(--krds-gap-7); padding: var(--krds-padding-10); border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-white); }
+.hc-card-head { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+.hc-card-head p { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+.hc-rows { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+
+/* 행: 레이블 180 + 컨트롤 */
+.hc-row > .form-tit label, .hc-row > .form-tit > span[id] { display: inline; font-size: inherit; font-weight: inherit; line-height: inherit; color: inherit; }
+.hc-row > .form-tit .req { color: var(--krds-light-color-text-danger); }
+.hc-row > dd { min-width: 0; }
+.hc-ctl { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--krds-gap-5); }
+.hc-ctl .form-conts { gap: var(--krds-gap-3); }
+.hc-info { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+.hc-info dd { font-size: var(--krds-pc-font-size-body-large); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hc-org { display: flex; align-items: center; gap: var(--krds-gap-4); }
+.hc-org span + span::before { content: ""; display: inline-block; width: 0.1rem; height: 1.6rem; margin-right: var(--krds-gap-4); vertical-align: -0.1rem; background-color: var(--krds-light-color-divider-gray-light); }
+
+/* 한 줄에 컨트롤 여러 개 (담당자 · 구축 상태/기간 · 용량) */
+.hc-line { display: flex; align-items: flex-start; gap: var(--krds-gap-5); }
+.hc-line > .form-conts, .hc-line > .hc-period { flex: 1 1 0; min-width: 0; width: auto; }
+.hc-line > .krds-btn { flex: 0 0 auto; }
+.hc-period { display: flex; align-items: center; gap: var(--krds-gap-3); }
+.hc-period .form-conts { flex: 1 1 0; min-width: 0; }
+.hc-period .tilde { flex: 0 0 auto; font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+/* PC: 구축 상태 · 시작 연도 · 종료 연도 3칸 균등, 용량 입력은 구축 상태 칸, 단위 셀렉트는 시작 연도 칸과 같은 폭 */
+/* 구축 상태 ↔ 연도 그룹 간격 16, 시작·종료 연도 ↔ ~ 간격 8 (~ 글자 폭 1rem) */
+.hc-build, .hc-size { display: grid; grid-template-columns: 1fr var(--krds-gap-5) 1fr calc(1rem + 2 * var(--krds-gap-3)) 1fr; gap: 0; align-items: start; }
+.hc-build > .form-conts:first-child, .hc-size > .form-conts:first-child { grid-column: 1; }
+.hc-size > .form-conts:last-child { grid-column: 3; }
+.hc-build .hc-period { display: contents; }
+.hc-build .hc-period > .form-conts:first-of-type { grid-column: 3; }
+.hc-build .hc-period > .form-conts:last-of-type { grid-column: 5; }
+.hc-build .hc-period .tilde { grid-column: 4; align-self: center; text-align: center; }
+
+/* 안내 · 선택 값이 있을 때 셀렉트 글자색 */
+.hc-form select.krds-form-select:required:valid { color: var(--krds-light-color-text-basic); }
+.hc-form select.krds-form-select:not([required]) { color: var(--krds-light-color-text-basic); }
+.hc-row textarea.krds-input { min-height: 14.4rem; resize: vertical; }
+.hc-ctl .textarea-wrap { gap: var(--krds-gap-3); }
+
+/* 체크 묶음: 줄바꿈 가로 나열 */
+.hc-checks .krds-form-check, .hc-agree .krds-form-check { display: flex; }
+.hc-checks { display: flex; flex-wrap: wrap; gap: var(--krds-gap-5) var(--krds-gap-7); min-width: 0; margin: 0; padding: 0; border: 0; }
+
+/* ======================================================================
+   파일 업로드 (KRDS krds-file-upload)
+   ====================================================================== */
+
+/* ======================================================================
+   확인 사항 및 동의
+   ====================================================================== */
+.hc-terms { display: flex; flex-direction: column; padding: var(--krds-padding-6) 0; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); }
+.hc-terms .hc-row { padding-block: 0.5rem; }
+.hc-terms dd { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hc-deny { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hc-agree { display: flex; flex-direction: column; gap: var(--krds-gap-5); min-width: 0; margin: 0; padding: var(--krds-padding-8); border: 0; border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-primary-subtler); }
+.hc-agree .req { color: var(--krds-light-color-text-danger); }
+
+.hc-actions { display: flex; justify-content: flex-end; gap: var(--krds-gap-5); }
+
+/* ======================================================================
+   모바일 (max-width: 767px): 레이블 위 · 컨트롤 아래, 한 줄 컨트롤은 세로로
+   ====================================================================== */
+@media (max-width: 767px) {
+  .hc-wrap {
+  .hc-build, .hc-size { display: flex; gap: var(--krds-gap-5); }
+  .hc-build .hc-period { display: flex; } gap: var(--krds-gap-5); padding-bottom: var(--krds-padding-10); }
+  .hc-guide .desc { font-size: var(--krds-mobile-font-size-body-large); }
+  .hc-remedy .txt { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hc-remedy .head, .hc-remedy .note { font-size: var(--krds-mobile-font-size-body-small); }
+
+  .hc-form { gap: var(--krds-gap-5); }
+  .hc-card { gap: var(--krds-gap-5); padding: var(--krds-padding-8); }
+  .hc-card.is-agree { gap: var(--krds-gap-7); }
+  .hc-card-head p { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hc-rows { gap: var(--krds-gap-7); }
+  .hc-info dd, .hc-terms dd { font-size: var(--krds-mobile-font-size-body-large); }
+  .hc-terms dd { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hc-line { flex-direction: column; align-items: stretch; gap: var(--krds-gap-5); }
+  .hc-line > .form-conts, .hc-line > .hc-period { flex: none; width: 100%; }
+  .hc-period { flex-direction: column; align-items: stretch; gap: var(--krds-gap-5); }
+  .hc-period .tilde { display: none; }
+  .hc-period .form-conts { flex: none; }
+  .hc-checks { gap: var(--krds-gap-5) var(--krds-gap-7); }
+
+
+  .hc-terms { padding: var(--krds-padding-6) 0; }
+  .hc-deny { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hc-agree { padding: var(--krds-padding-8); }
+
+  .hc-actions { padding-top: var(--krds-padding-3); }
+  .hc-actions .krds-btn { width: 100%; height: var(--krds-button--size-height-xlarge); font-size: var(--krds-button--mobile-font-size-xlarge); }
+  .hc-line > .krds-btn { width: 100%; }
+}
+
+/* ======================================================================
+   줄 높이: Figma 는 150% 를 정수로 올려 계산 (17px→26 · 19px→29 · 15px→23 · 24px→36 · 13px→20) */
+.hc-card-head p, .hc-terms dd, .hc-deny, .hc-remedy .txt, .hc-period .tilde, .hc-guide li, .hc-form .krds-form-check label { line-height: 2.6rem; }
+.hc-info dd, .hc-guide .desc { line-height: 2.9rem; }
+.hc-wrap .textarea-count, .hc-wrap .comm-req, .hc-remedy .head, .hc-remedy .note { line-height: 2.3rem; }
+.hc-guide h2 { line-height: 3.6rem; }
+.hc-wrap .form-hint-invalid { line-height: 2rem; }
+@media (max-width: 767px) {
+  .hc-guide h2 { line-height: 3.3rem; } /* 모바일 22px → 33 */
+}
+
+/* ======================================================================
+   help-007 성과조사·데이터 검색
+   ====================================================================== */
+/* 고객지원 · 성과조사 (ATD-USER-HELP-007 · 007-01): 임시 파일, 나중에 help.css 로 합침
+   Figma PC 1160:29212 · 모바일 2671:120849 · 데이터 검색 PC 2652:120431 · 모바일 2684:128459
+   공통 폼 틀(.comm-wrap · .comm-guide · .comm-card · .comm-btns)은 components.css 의 것을 그대로 씀 */
+
+/* ======================================================================
+   틀 · 안내 · 카드
+   ====================================================================== */
+/* 안내 → 카드 묶음 40, 카드 사이 24 */
+.hd-wrap .comm-form-body { gap: var(--krds-gap-9); }
+.hd-cards { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+
+/* 시작하기 전에: 문단 두 개 (19) */
+.hd-guide .desc { display: flex; flex-direction: column; font-size: var(--krds-pc-font-size-body-large); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hd-guide .desc .sp { margin-top: 1.5em; }
+
+/* 카드: 위 제목 24 → 안내 → 항목 */
+.hd-card { gap: var(--krds-gap-7); }
+.hd-card-head { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+.hd-opt { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+.hd-fields { display: flex; flex-direction: column; gap: var(--krds-gap-7); }
+
+/* 항목 행: 레이블 180 + 입력 (모바일은 위아래) */
+.hd-label { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+.hd-label .lbl { display: block; }
+.hd-label .sub { font-size: var(--krds-pc-font-size-body-small); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+.hd-ctrl { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+.hd-ctrl .form-group, .hd-ctrl .form-conts { width: 100%; margin: 0; }
+.hd-radios { display: flex; align-items: center; flex-wrap: wrap; gap: var(--krds-gap-3) var(--krds-gap-7); min-height: 3rem; }
+.hd-radios .krds-form-check { display: flex; align-items: center; width: auto; min-height: 3rem; }
+
+/* 활용데이터명: 읽기 전용 입력 + [데이터 검색] */
+.hd-data { display: flex; align-items: flex-start; gap: var(--krds-gap-5); }
+.hd-data .form-group { flex: 1 1 0; min-width: 0; }
+.hd-data > .krds-btn { flex: none; }
+
+/* 주요 내용 글자 수: 0자(파랑) / 최소 100자 */
+.hd-card .textarea-wrap { gap: var(--krds-gap-3); }
+.hd-card .textarea-count { gap: 0.4rem; }
+.hd-card .textarea-count .cnt { color: var(--krds-light-color-text-primary); }
+
+/* ======================================================================
+   안내 상자 (KRDS infobox secondary): 제목 + 점선 + 목록
+   ====================================================================== */
+.hd-infobox { display: flex; flex-direction: column; gap: var(--krds-gap-3); padding: var(--krds-padding-6); border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-gray-subtler); }
+.hd-infobox .tit { display: flex; align-items: center; gap: var(--krds-gap-3); font-size: var(--krds-pc-font-size-body-medium); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hd-infobox .tit::before { content: ""; flex: none; width: 2rem; height: 2rem; background-color: var(--krds-light-color-icon-gray-darker, var(--krds-light-color-icon-gray)); -webkit-mask: var(--ico-ico-information-knockout) no-repeat center / contain; mask: var(--ico-ico-information-knockout) no-repeat center / contain; }
+.hd-infobox .body { display: flex; flex-direction: column; gap: var(--krds-gap-4); padding-left: 2.8rem; font-size: var(--krds-pc-font-size-body-small); line-height: 2.3rem; color: var(--krds-light-color-text-subtle); }
+.hd-infobox .sub-list { position: relative; display: flex; flex-direction: column; gap: var(--krds-gap-3); padding-top: var(--krds-gap-4); }
+.hd-infobox .sub-list::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: var(--krds-light-border-width-static-regular) dashed var(--krds-light-color-border-gray); }
+.hd-infobox ul { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
+.hd-infobox li { position: relative; padding-left: 2rem; }
+.hd-infobox li::before { content: ""; position: absolute; top: 1rem; left: 0.8rem; box-sizing: border-box; width: 0.4rem; height: 0.4rem; border: 0.1rem solid var(--krds-light-color-icon-gray); border-radius: 50%; }
+.hd-infobox li strong { font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-bolder); }
+.hd-infobox .lead2 { color: var(--krds-light-color-text-subtle); }
+
+/* ======================================================================
+   첨부 (KRDS file-upload)
+   ====================================================================== */
+
+/* ======================================================================
+   데이터 검색 레이어 (PC 모달 760 · 모바일 전체 화면)
+   ====================================================================== */
+.hd-sch .modal-header { display: flex; flex-direction: column; gap: var(--krds-gap-5); }
+.hd-sch-desc { font-size: var(--krds-pc-font-size-body-medium); line-height: 1.5; color: var(--krds-light-color-text-basic); }
+.hd-sch .modal-conts { display: flex; flex-direction: column; gap: var(--krds-gap-5); }
+.hd-sch-form .form-group, .hd-sch-form .form-conts { width: 100%; margin: 0; }
+.hd-sch-form .form-tit { display: none; }
+.hd-sch-table .tbl { width: 100%; table-layout: fixed; }
+.hd-sch-table td { vertical-align: middle; }
+.hd-sch-cards { display: none; }
+.hd-sch-form .btn-sch::before { content: ""; display: block; width: 2.4rem; height: 2.4rem; background-color: var(--krds-light-color-icon-gray); -webkit-mask: var(--ico-ico-sch) no-repeat center / contain; mask: var(--ico-ico-sch) no-repeat center / contain; }
+
+/* ======================================================================
+   모바일 ≤767
+   ====================================================================== */
+@media (max-width: 767px) {
+  .hd-wrap .comm-form { gap: var(--krds-gap-7); }
+  .hd-wrap .comm-form-body, .hd-cards { gap: var(--krds-gap-5); }
+  .hd-guide .desc { font-size: var(--krds-mobile-font-size-body-large); }
+  .hd-card { gap: var(--krds-gap-5); }
+  .hd-card-head { gap: var(--krds-gap-5); }
+  .hd-opt { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hd-fields { gap: var(--krds-gap-7); }
+  .hd-label .sub { font-size: var(--krds-mobile-font-size-body-small); }
+  .hd-data { flex-direction: column; align-items: stretch; gap: var(--krds-gap-5); }
+  .hd-data > .krds-btn { width: 100%; }
+  .hd-infobox { padding: var(--krds-padding-5); }
+  .hd-infobox .tit { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hd-infobox .body { font-size: var(--krds-mobile-font-size-body-small); }
+
+  /* 데이터 검색: 전체 화면(닫기 ✕ 16, 제목 y48, 아래 [닫기] 전체 폭) · 표 → 카드 목록 */
+  .krds-modal.hd-sch .modal-dialog { height: 100%; min-height: 0; }
+  .krds-modal.hd-sch .modal-dialog .modal-header { padding: 4.8rem var(--krds-padding-6) 0; }
+  .krds-modal.hd-sch .modal-dialog .modal-conts { padding: var(--krds-padding-6) var(--krds-padding-6) 0; }
+  .krds-modal.hd-sch .modal-dialog .modal-btn { padding: var(--krds-padding-8) var(--krds-padding-6) var(--krds-padding-10); }
+  .krds-modal.hd-sch .modal-dialog .modal-btn .krds-btn { width: 100%; }
+  .krds-modal.hd-sch .modal-dialog .btn-close { top: var(--krds-padding-6); right: var(--krds-padding-6); }
+  .hd-sch-desc { font-size: var(--krds-mobile-font-size-body-medium); }
+  .hd-sch-table { display: none; }
+  .hd-sch-cards { display: block; margin-top: var(--krds-gap-5); border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-darker); }
+  .hd-sch-cards > li { display: flex; align-items: center; justify-content: space-between; gap: var(--krds-gap-5); padding: var(--krds-padding-6); border-bottom: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-light); }
+  .hd-sch-cards .txt { display: flex; flex-direction: column; gap: var(--krds-gap-1); min-width: 0; }
+  .hd-sch-cards .tit { font-size: var(--krds-mobile-font-size-body-medium); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+  .hd-sch-cards .meta { font-size: var(--krds-mobile-font-size-body-small); line-height: 1.5; color: var(--krds-light-color-text-subtle); }
+}
+
+/* 모바일 첨부 행(m-column): 파일명 좌측 정렬, 버튼은 우측 */
+@media (max-width: 767px) {
+  .krds-file-upload .file-list .upload-list .file-info.m-column { align-items: stretch; }
+  .krds-file-upload .file-list .upload-list .file-info.m-column .file-name { text-align: left; line-height: 2.6rem; }
+  .krds-file-upload .file-list .upload-list .file-info.m-column .btn-wrap .krds-btn.text { min-height: 0; padding: 0.2rem; }
+}
+
+/* ======================================================================
+   1023 이하: 항목명(레이블)이 입력 영역 위로 (폼 공통 전환 기준 · 글자 크기는 767 이하에서 모바일 값)
+   ====================================================================== */
+@media (max-width: 1023px) {
+  .hc-info .comm-row-tit, .hc-terms .comm-row-tit { margin-bottom: 0; }
+  .hc-row > dd, .hc-ctl { width: 100%; }
+}
+
+/* 768~1199: 요청담당자(이름·이메일·휴대폰·회원정보 수정)가 좁아 값이 잘리므로 한 줄에 둘씩 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hc-line.hc-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--krds-gap-5); }
+  .hc-line.hc-contact > .krds-btn { width: 100%; }
+}

@@ -265,7 +265,7 @@
 .ds-editor.is-video { min-height: 0; aspect-ratio: 16 / 9; }
 
 /* ---------- 표 (KRDS tbl data) ---------- */
-.ds-tbl { position: relative; overflow-x: auto; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray); }
+.ds-tbl { position: relative; overflow-x: auto; }
 .ds-tbl:focus-visible { outline: 0; box-shadow: var(--krds-box-shadow-outline); }
 .ds-tbl .tbl { width: 100%; border-collapse: collapse; }
 .ds-kv .tbl { table-layout: auto; } /* 행 머리글 폭 유지 */
@@ -347,7 +347,6 @@
 .di-img::before { content: ""; width: 18.2rem; height: 5.2rem; background-color: var(--krds-color-light-gray-20); -webkit-mask: var(--ico-logo-aihub) no-repeat center / contain; mask: var(--ico-logo-aihub) no-repeat center / contain; }
 
 /* 표 */
-.di-tbl { border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray); }
 .di-tbl .tbl { width: 100%; table-layout: fixed; }
 .di-tbl td { word-break: keep-all; overflow-wrap: anywhere; }
 .di-tbl td a { color: inherit; }
@@ -468,11 +467,10 @@
 .dc-up-list { display: flex; flex-direction: column; gap: var(--krds-gap-3); }
 
 /* ---------- 관심 토스트: 메시지 + 링크 + 닫기 ---------- */
-.aihub-toast.dc-toast { padding: var(--krds-padding-5) 5.6rem var(--krds-padding-5) var(--krds-padding-7); border-radius: var(--krds-radius-xlarge1); font-size: var(--krds-pc-font-size-body-small); line-height: 1.5; white-space: nowrap; min-height: 5.2rem; align-items: center; box-shadow: 0 0.8rem 1.6rem rgba(0, 0, 0, 0.12), 0 0 0.2rem rgba(0, 0, 0, 0.08); } /* Figma 390:9914 */
-.dc-toast .toast-icon { background: url(../img/component/icon/ico_system_info.svg) no-repeat center / contain; -webkit-mask: none; mask: none; } /* Figma icon/system-info: 흰 i */
+.aihub-toast.dc-toast { width: auto; line-height: 1.5; white-space: nowrap; box-shadow: 0 0.8rem 1.6rem rgba(0, 0, 0, 0.12), 0 0 0.2rem rgba(0, 0, 0, 0.08); } /* Figma 390:9914 */
 .dc-toast .link { margin-left: var(--krds-gap-2); color: inherit; text-decoration: underline; text-underline-offset: 0.3rem; }
-.dc-toast .link:focus-visible, .dc-toast .btn-close:focus-visible { outline: 0.2rem solid var(--krds-light-color-icon-inverse); outline-offset: 0.2rem; }
-.dc-toast .btn-close { position: absolute; top: 50%; right: var(--krds-padding-6); width: 2.4rem; height: 2.4rem; margin-top: -1.2rem; background-color: var(--krds-light-color-icon-inverse); -webkit-mask: var(--ico-ico-close) no-repeat center / 1.6rem; mask: var(--ico-ico-close) no-repeat center / 1.6rem; }
+.dc-toast .link:focus-visible { outline: 0.2rem solid var(--krds-light-color-icon-inverse); outline-offset: 0.2rem; }
+.aihub-toast.dc-toast .btn-close { right: var(--krds-padding-6); }
 
 /* ---------- 모바일 ---------- */
 @media (max-width: 767px) {
@@ -493,7 +491,7 @@
   .aihub-toast.dc-toast { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--krds-gap-1) var(--krds-gap-3); left: var(--krds-padding-6); right: var(--krds-padding-6); max-width: none; font-size: var(--krds-mobile-font-size-body-small); white-space: normal; transform: none; }
   .dc-toast .toast-icon { margin-top: 0.1rem; }
   .dc-toast .link { grid-column: 2; justify-self: start; margin-left: 0; }
-  .dc-toast .btn-close { top: var(--krds-padding-5); margin-top: 0; }
+  .aihub-toast.dc-toast .btn-close { top: var(--krds-padding-5); margin-top: 0; }
 }
 
 /* ======================================================================
@@ -592,7 +590,7 @@
 .df-pq-preview > .head .krds-btn { flex-shrink: 0; }
 
 .df-pq-tablebox { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; }
-.df-pq-table { position: relative; flex: 1; min-height: 0; overflow: auto; border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray); }
+.df-pq-table { position: relative; flex: 1; min-height: 0; overflow: auto; }
 .df-pq-table:focus-visible { outline: 0; box-shadow: var(--krds-box-shadow-outline-inset); }
 .df-pq-table .tbl { width: max-content; min-width: 100%; table-layout: fixed; }
 .df-pq-table thead th { position: sticky; top: 0; z-index: 2; white-space: nowrap; }
