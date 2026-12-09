@@ -431,6 +431,7 @@
    안내 상자 (KRDS infobox secondary): 제목 + 점선 + 목록
    ====================================================================== */
 .hd-infobox { display: flex; flex-direction: column; gap: var(--krds-gap-3); padding: var(--krds-padding-6); border: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-border-gray-light); border-radius: var(--krds-radius-xlarge1); background-color: var(--krds-light-color-surface-gray-subtler); }
+.comm-file > .hd-infobox { align-self: stretch; } /* KRDS .krds-file-upload가 flex-start라 내용 폭으로 줄어드는 것을 방지 */
 .hd-infobox .tit { display: flex; align-items: center; gap: var(--krds-gap-3); font-size: var(--krds-pc-font-size-body-medium); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); }
 .hd-infobox .tit::before { content: ""; flex: none; width: 2rem; height: 2rem; background-color: var(--krds-light-color-icon-gray-darker, var(--krds-light-color-icon-gray)); -webkit-mask: var(--ico-ico-information-knockout) no-repeat center / contain; mask: var(--ico-ico-information-knockout) no-repeat center / contain; }
 .hd-infobox .body { display: flex; flex-direction: column; gap: var(--krds-gap-4); padding-left: 2.8rem; font-size: var(--krds-pc-font-size-body-small); line-height: 2.3rem; color: var(--krds-light-color-text-subtle); }
