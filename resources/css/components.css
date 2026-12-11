@@ -83,6 +83,17 @@
   .terms-list .term .open-modal { min-width: 2rem; padding: 0; gap: 0; margin-top: 0.5rem; } /* 줄바꿈돼도 첫 줄(체크박스 34px) 가운데에 맞춤 */
   .terms-list .term .open-modal .btn-txt { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+/* 필수 약관: 제목 + 회색 박스(동의 문구 · 동의안함/동의함) - KRDS 약관동의 패턴 */
+.terms-list .term-name { font-size: var(--krds-pc-font-size-heading-small); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-bolder); }
+.terms-list .term-agree, .krds-modal .modal-agree { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--krds-gap-4) var(--krds-gap-6); margin-bottom: var(--krds-padding-7); padding: var(--krds-padding-6) var(--krds-padding-7); border-radius: var(--krds-radius-medium3); background-color: var(--krds-light-color-surface-gray-subtler); }
+.terms-list .term-agree .txt { flex: 1; min-width: 0; font-size: var(--krds-pc-font-size-body-medium); color: var(--krds-light-color-text-basic); }
+.terms-list .term-agree .radios, .krds-modal .modal-agree .radios { display: flex; gap: var(--krds-gap-6); }
+.krds-modal .modal-agree { justify-content: center; margin: var(--krds-gap-6) 0 0; }
+@media (max-width: 767px) {
+  .terms-list .term-name { font-size: var(--krds-mobile-font-size-body-medium); }
+  .terms-list .term-agree { margin-bottom: var(--krds-padding-6); padding: var(--krds-padding-5); }
+  .terms-list .term-agree .txt { flex-basis: 100%; font-size: var(--krds-mobile-font-size-body-small); }
+}
 /* 약관 전체 보기 모달 본문 */
 .krds-modal .terms-h { margin-top: var(--krds-gap-6); font-size: var(--krds-pc-font-size-body-medium); font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-bolder); }
 .krds-modal .terms-h:first-child { margin-top: 0; }

@@ -780,8 +780,17 @@ p.pk-st { font-size: var(--krds-pc-font-size-body-small); line-height: 1.5; colo
 .pk-size { display: inline-flex; align-items: center; gap: var(--krds-gap-2); }
 .pk-size::before { content: ""; width: 2rem; height: 2rem; background-color: var(--krds-light-color-icon-gray); -webkit-mask: var(--ico-ico-database) no-repeat center / contain; mask: var(--ico-ico-database) no-repeat center / contain; }
 
-/* 파일 목록 (디스클로저 내용) */
-.pk-files .expand-wrap .expand-in { display: flex; flex-direction: column; gap: var(--krds-gap-9); margin-top: var(--krds-gap-3); padding: var(--krds-padding-9); background-color: var(--krds-light-color-surface-gray-subtler); } /* Figma surface/gray-subtler (KRDS 기본은 gray-subtle) */
+/* 파일 목록: 접힘=회색 바(버튼만), 펼침=회색 박스 + 구분선 + 맨 아래 접기 버튼 */
+.pk-files { overflow: hidden; border-radius: var(--krds-radius-xlarge2); background-color: var(--krds-light-color-surface-gray-subtler); } /* Figma surface/gray-subtler (KRDS 기본은 gray-subtle) */
+.pk-files .expand-wrap .expand-in { display: flex; flex-direction: column; gap: var(--krds-gap-9); margin-top: 0; padding: var(--krds-padding-9); border-radius: 0; background: none; }
+.pk-files .btn-conts-expand { justify-content: center; width: 100%; height: 5.6rem; gap: var(--krds-gap-2); }
+.pk-files .btn-conts-expand::before { display: none; }
+.pk-files .btn-conts-expand::after { content: ""; display: inline-flex; flex-shrink: 0; width: 2rem; height: 2rem; background-color: var(--krds-light-color-icon-gray); -webkit-mask: var(--ico-ico-angle) no-repeat center / contain; mask: var(--ico-ico-angle) no-repeat center / contain; transition: var(--krds-transition-base); }
+.pk-files.active .btn-conts-expand { border-top: var(--krds-light-border-width-static-regular) solid var(--krds-light-color-divider-gray-light); }
+.pk-files.active .btn-conts-expand::after { transform: rotate(180deg); } /* 아래 → 위 */
+.pk-files .btn-conts-expand:focus-visible { outline-offset: -0.4rem; } /* 박스 안쪽에 그려 잘리지 않게 */
+.pk-files .btn-conts-expand .t-hide, .pk-files.active .btn-conts-expand .t-show { display: none; }
+.pk-files.active .btn-conts-expand .t-hide { display: inline; }
 .pk-fsec { display: flex; flex-direction: column; gap: var(--krds-gap-5); }
 .pk-fsec-head { display: flex; flex-direction: column; gap: var(--krds-gap-5); }
 .pk-fsec-tit { font-size: var(--krds-pc-font-size-heading-small); font-weight: var(--krds-font-weight-bold); line-height: 1.5; color: var(--krds-light-color-text-basic); }

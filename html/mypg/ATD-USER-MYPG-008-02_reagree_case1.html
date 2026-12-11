@@ -256,7 +256,7 @@
 			<nav class="krds-breadcrumb-wrap page-breadcrumb" aria-label="현재 경로">
 				<ol class="breadcrumb">
 					<li class="home"><a href="../main/ATD-USER-MAIN-001.html" class="txt">홈</a></li>
-					<li><a href="ATD-USER-MYPG-001.html" class="txt" aria-current="page">마이페이지</a></li>
+					<li><a href="ATD-USER-MYPG-001.html" class="txt">마이페이지</a></li>
 				</ol>
 			</nav>
 
@@ -295,19 +295,33 @@
 										<li>
 											<div class="term">
 												<div class="term-tit">
-													<div class="krds-form-check large"><input type="checkbox" id="chk-terms-use" checked data-check-group="required-only" required><label for="chk-terms-use">이용약관</label></div>
+													<h3 class="term-name">이용약관</h3>
 													<span class="krds-badge bg-light-danger">필수</span>
 												</div>
 												<button type="button" class="krds-btn small text open-modal" data-target="modal-terms-use"><span class="sr-only">이용약관 </span><span class="btn-txt">전체 보기</span> <i class="svg-icon ico-angle right"></i></button>
+											</div>
+											<div class="term-agree" role="radiogroup" aria-labelledby="agr-use-txt">
+												<p class="txt" id="agr-use-txt">이용약관을 읽고 동의합니다.</p>
+												<div class="radios">
+													<div class="krds-form-check medium"><input type="radio" id="agr-use-n" name="agr-use" value="N"><label for="agr-use-n">동의안함</label></div>
+													<div class="krds-form-check medium"><input type="radio" id="agr-use-y" name="agr-use" value="Y" checked data-check-group="required-only" data-agree-yes required><label for="agr-use-y">동의함</label></div>
+												</div>
 											</div>
 										</li>
 										<li>
 											<div class="term">
 												<div class="term-tit">
-													<div class="krds-form-check large"><input type="checkbox" id="chk-terms-privacy" checked data-check-group="required-only" required><label for="chk-terms-privacy">개인정보 수집 및 이용 동의</label></div>
+													<h3 class="term-name">개인정보 수집 및 이용 동의</h3>
 													<span class="krds-badge bg-light-danger">필수</span>
 												</div>
 												<button type="button" class="krds-btn small text open-modal" data-target="modal-terms-privacy"><span class="sr-only">개인정보 수집 및 이용 동의 </span><span class="btn-txt">전체 보기</span> <i class="svg-icon ico-angle right"></i></button>
+											</div>
+											<div class="term-agree" role="radiogroup" aria-labelledby="agr-priv-txt">
+												<p class="txt" id="agr-priv-txt">개인정보 수집 및 이용에 대한 약관을 읽고 동의합니다.</p>
+												<div class="radios">
+													<div class="krds-form-check medium"><input type="radio" id="agr-priv-n" name="agr-priv" value="N"><label for="agr-priv-n">동의안함</label></div>
+													<div class="krds-form-check medium"><input type="radio" id="agr-priv-y" name="agr-priv" value="Y" checked data-check-group="required-only" data-agree-yes required><label for="agr-priv-y">동의함</label></div>
+												</div>
 											</div>
 										</li>
 										<li>
@@ -462,7 +476,7 @@
 						<ul class="sch-rec-list">
 							<li><a href="#"><span class="krds-badge outline-point">신규 개방</span><strong>캄보디아(크메르어) 규범 문화 말뭉치 데이터</strong><span class="meta">언어모델 · 텍스트</span></a></li>
 							<li><a href="#"><span class="krds-badge outline-primary">API 제공</span><strong>한국어 생성 기반 상식추론 데이터</strong><span class="meta">언어모델 · 텍스트 · 오픈 API</span></a></li>
-							<li><a href="#"><span class="krds-badge bg-primary">안심존</span><strong>피부병리 진단 보조 이미지 데이터</strong><span class="meta">헬스케어 · 이미지 · 안심존 전용</span></a></li>
+							<li><a href="#"><span class="krds-badge bg-success">안심존</span><strong>피부병리 진단 보조 이미지 데이터</strong><span class="meta">헬스케어 · 이미지 · 안심존 전용</span></a></li>
 							<li><a href="#"><span class="krds-badge outline-secondary">리더보드 벤치마크</span><strong>KMMLU-Pro 한국어 LLM 평가 데이터</strong><span class="meta">언어모델 · 텍스트 · K-AI 리더보드</span></a></li>
 							<li><a href="#"><span class="krds-badge outline-secondary">원윈도우 연계</span><strong>독자 AI 파운데이션 모델 공동활용 데이터</strong><span class="meta">멀티모달 · 외부 기관</span></a></li>
 						</ul>
@@ -495,6 +509,12 @@
 					<p>(약관 전문 · 기획 확정 문구로 교체)</p>
 				</div>
 			</div>
+			<div class="modal-agree" role="radiogroup" aria-label="이용약관 동의 여부">
+				<div class="radios">
+					<div class="krds-form-check medium"><input type="radio" id="agrm-use-n" name="agrm-use" value="N" data-agree-sync="agr-use"><label for="agrm-use-n">동의안함</label></div>
+					<div class="krds-form-check medium"><input type="radio" id="agrm-use-y" name="agrm-use" value="Y" checked data-agree-sync="agr-use"><label for="agrm-use-y">동의함</label></div>
+				</div>
+			</div>
 			<div class="modal-btn btn-wrap">
 				<button type="button" class="krds-btn medium primary close-modal">확인</button>
 			</div>
@@ -524,6 +544,12 @@
 					<p>회원 탈퇴 시까지. 2년마다 재동의하며, 재동의하지 않으면 휴면 계정으로 바뀌고 6개월 뒤 탈퇴 처리되어 개인정보가 파기됩니다.</p>
 					<h3 class="terms-h">4. 동의를 거부할 권리</h3>
 					<p>동의를 거부할 수 있으나, 필수 항목에 동의하지 않으면 재동의를 할 수 없습니다.</p>
+				</div>
+			</div>
+			<div class="modal-agree" role="radiogroup" aria-label="개인정보 수집 및 이용 동의 동의 여부">
+				<div class="radios">
+					<div class="krds-form-check medium"><input type="radio" id="agrm-priv-n" name="agrm-priv" value="N" data-agree-sync="agr-priv"><label for="agrm-priv-n">동의안함</label></div>
+					<div class="krds-form-check medium"><input type="radio" id="agrm-priv-y" name="agrm-priv" value="Y" checked data-agree-sync="agr-priv"><label for="agrm-priv-y">동의함</label></div>
 				</div>
 			</div>
 			<div class="modal-btn btn-wrap">

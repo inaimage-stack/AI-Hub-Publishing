@@ -41,6 +41,7 @@
 /* 하단 메뉴: hover·focus 밑줄 */
 #krds-footer .f-btm .f-menu a { text-underline-offset: 0.3rem; }
 #krds-footer .f-btm .f-menu a:hover, #krds-footer .f-btm .f-menu a:focus-visible { text-decoration: underline; }
+#krds-footer .f-btm .f-menu a.point { font-weight: var(--krds-font-weight-bold); color: var(--krds-light-color-text-primary); } /* 개인정보처리방침: 다른 고지와 구분 */
 #krds-footer .krds-identifier .logo.nia { width: 13.9rem; height: 1.6rem; background: url(../img/brand/logo-nia.svg) no-repeat center / contain; }
 
 /* 관련 누리집 배너 (4개 기관) */

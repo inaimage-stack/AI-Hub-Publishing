@@ -76,16 +76,55 @@
       var name = all.dataset.checkAll;
       var items = document.querySelectorAll('[data-check-group="' + name + '"]');
       all.addEventListener('change', function () {
-        items.forEach(function (i) { i.checked = all.checked; });
+        items.forEach(function (i) {
+          if (i.type === 'radio') { setAgree(i.name, all.checked ? 'Y' : 'N'); } // 동의함/동의안함 라디오
+          else i.checked = all.checked;
+        });
         syncNext();
       });
       items.forEach(function (i) {
-        i.addEventListener('change', function () {
-          var on = Array.prototype.filter.call(items, function (x) { return x.checked; }).length;
-          // 필수 전체 동의는 모두 체크일 때만, 그 외(수신 채널)는 하나라도 체크면 상위 체크
-          all.checked = name === 'required-only' ? on === items.length : on > 0;
-          syncNext();
+        // 라디오는 '동의안함'을 골라도 전체 동의가 풀리도록 같은 이름의 라디오 모두에 연결
+        var targets = i.type === 'radio' ? document.getElementsByName(i.name) : [i];
+        Array.prototype.forEach.call(targets, function (t) {
+          t.addEventListener('change', function () {
+            var on = Array.prototype.filter.call(items, function (x) { return x.checked; }).length;
+            // 필수 전체 동의는 모두 체크일 때만, 그 외(수신 채널)는 하나라도 체크면 상위 체크
+            all.checked = name === 'required-only' ? on === items.length : on > 0;
+            syncNext();
+          });
         });
+      });
+    });
+  }
+
+  // 약관 동의함/동의안함 라디오: 목록과 전체 보기 모달(data-agree-sync)의 선택을 맞춤
+  function setAgree(name, val) {
+    document.querySelectorAll('input[type=radio][name="' + name + '"], input[type=radio][data-agree-sync="' + name + '"]').forEach(function (r) {
+      r.checked = r.value === val;
+    });
+  }
+  function agreeRadio() {
+    document.querySelectorAll('input[type=radio][data-agree-sync]').forEach(function (m) {
+      m.addEventListener('change', function () {
+        setAgree(m.dataset.agreeSync, m.value);
+        var page = document.querySelector('input[type=radio][name="' + m.dataset.agreeSync + '"]');
+        if (page) page.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+    });
+    document.querySelectorAll('.term-agree input[type=radio]').forEach(function (p) {
+      p.addEventListener('change', function () { setAgree(p.name, p.value); });
+    });
+  }
+
+  // 패키지 파일 목록: 맨 아래 [파일 목록 접기]를 누르면 목록이 줄어 버튼이 화면 밖으로 밀리므로 바 위치로 되돌림
+  function pkFilesCollapse() {
+    document.querySelectorAll('.pk-files > .btn-conts-expand').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setTimeout(function () {
+          if (btn.getAttribute('aria-expanded') === 'true') return; // 펼친 경우는 그대로
+          var r = btn.getBoundingClientRect();
+          if (r.top < 0 || r.bottom > window.innerHeight) btn.scrollIntoView({ block: 'center' });
+        }, 600);
       });
     });
   }
@@ -96,7 +135,8 @@
       var form = btn.form || btn.closest('form');
       if (!form) return;
       var req = form.querySelectorAll('input[type=checkbox][required], select[required]');
-      btn.disabled = Array.prototype.some.call(req, function (c) { return c.type === 'checkbox' ? !c.checked : !c.value; });
+      var noAgree = form.querySelector('input[type=radio][data-agree-yes]:not(:checked)'); // 필수 약관은 '동의함'만 통과
+      btn.disabled = !!noAgree || Array.prototype.some.call(req, function (c) { return c.type === 'checkbox' ? !c.checked : !c.value; });
     });
   }
   // form 밖 [다음](form 속성) 버튼: 입력이 바뀔 때마다 다시 판단
@@ -537,6 +577,8 @@
     noticePopup();
     autoOpenModal();
     enableOnInput();
+    agreeRadio();
+    pkFilesCollapse();
     checkAll();
     showOnSelect();
     enableOnCheck();
